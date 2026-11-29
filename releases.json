@@ -215,6 +215,10 @@
     {
       "version": 1058,
       "commit": "6cefec2f52ee07f3854c5391e32a4c584f9f2ebd"
+    },
+    {
+      "version": 1059,
+      "commit": "d47d7b1fd28aad1d3ade300f4ce0d7699cce7c01"
     }
   ]
 }
