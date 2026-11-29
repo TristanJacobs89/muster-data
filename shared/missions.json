@@ -1,5 +1,5 @@
 {
-  "schema": 56,
+  "schema": 57,
   "source": "Chapter Approved 2026-2027",
   "data_version": "995",
   "limits": {
@@ -46,6 +46,7 @@
             2
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 2,
@@ -68,6 +69,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 3,
@@ -114,6 +116,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 2,
@@ -136,6 +139,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 3,
@@ -182,6 +186,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 4,
@@ -204,6 +209,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 5,
@@ -229,6 +235,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 5,
@@ -267,6 +274,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -288,6 +296,7 @@
             4
           ],
           "end_of_battle": false,
+          "moment": "your_command",
           "lines": [
             {
               "vp": 5,
@@ -307,6 +316,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 5,
@@ -345,6 +355,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -375,6 +386,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -397,6 +409,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -445,6 +458,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 2,
@@ -476,6 +490,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -498,6 +513,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -536,6 +552,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 10,
@@ -555,6 +572,7 @@
             1
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 4,
@@ -575,6 +593,7 @@
             3
           ],
           "end_of_battle": false,
+          "moment": "your_command",
           "lines": [
             {
               "vp": 5,
@@ -595,6 +614,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 6,
@@ -643,6 +663,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 4,
@@ -673,6 +694,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -690,6 +712,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 5,
@@ -728,6 +751,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 2,
@@ -750,6 +774,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -772,6 +797,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -820,6 +846,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 2,
@@ -850,6 +877,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -867,6 +895,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 10,
@@ -915,6 +944,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 4,
@@ -945,6 +975,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -1001,6 +1032,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 4,
@@ -1039,6 +1071,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -1056,6 +1089,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 5,
@@ -1104,6 +1138,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -1134,6 +1169,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -1182,6 +1218,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 2,
@@ -1212,6 +1249,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -1237,6 +1275,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 10,
@@ -1285,6 +1324,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 4,
@@ -1315,6 +1355,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -1332,6 +1373,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 10,
@@ -1370,6 +1412,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -1392,6 +1435,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -1414,6 +1458,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -1431,6 +1476,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 5,
@@ -1469,6 +1515,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "any_turn",
           "lines": [
             {
               "vp": 5,
@@ -1491,6 +1538,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -1516,6 +1564,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 8,
@@ -1554,6 +1603,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -1576,6 +1626,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -1606,6 +1657,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 4,
@@ -1644,6 +1696,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -1666,6 +1719,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -1688,6 +1742,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 5,
@@ -1734,6 +1789,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -1764,6 +1820,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -1789,6 +1846,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 5,
@@ -1827,6 +1885,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -1858,6 +1917,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 1,
@@ -1880,6 +1940,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 3,
@@ -1928,6 +1989,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 4,
@@ -1950,6 +2012,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -1980,6 +2043,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 5,
@@ -2018,6 +2082,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -2048,6 +2113,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -2065,6 +2131,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 5,
@@ -2112,6 +2179,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -2134,6 +2202,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -2167,6 +2236,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 10,
@@ -2211,6 +2281,7 @@
             1
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 6,
@@ -2233,6 +2304,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_command_or_last_turn",
           "lines": [
             {
               "vp": 4,
@@ -2255,6 +2327,7 @@
             5
           ],
           "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 7,
@@ -2272,6 +2345,7 @@
           "when": "",
           "rounds": [],
           "end_of_battle": true,
+          "moment": "battle_end",
           "lines": [
             {
               "vp": 5,

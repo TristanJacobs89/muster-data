@@ -1,5 +1,5 @@
 {
-  "schema": 56,
+  "schema": 57,
   "files": {
     "manifest.json": {
       "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -7,7 +7,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 56
+          "const": 57
         },
         "bundle": {
           "type": "string",
@@ -128,7 +128,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 56
+          "const": 57
         },
         "faction": {
           "type": "object",
@@ -6406,7 +6406,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 56
+          "const": 57
         },
         "stratagems": {
           "type": "array",
@@ -6590,7 +6590,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 56
+          "const": 57
         },
         "source": {
           "type": "string"
@@ -6711,6 +6711,29 @@
                     },
                     "when": {
                       "type": "string"
+                    },
+                    "rounds": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 5
+                      }
+                    },
+                    "end_of_battle": {
+                      "type": "boolean"
+                    },
+                    "moment": {
+                      "type": "string",
+                      "enum": [
+                        "your_turn",
+                        "any_turn",
+                        "their_turn",
+                        "their_turn_or_last_round",
+                        "your_command",
+                        "your_command_or_last_turn",
+                        "battle_end"
+                      ]
                     },
                     "lines": {
                       "type": "array",
@@ -6863,7 +6886,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 56
+          "const": 57
         },
         "source": {
           "type": "string"
@@ -6993,6 +7016,18 @@
                     },
                     "end_of_battle": {
                       "type": "boolean"
+                    },
+                    "moment": {
+                      "type": "string",
+                      "enum": [
+                        "your_turn",
+                        "any_turn",
+                        "their_turn",
+                        "their_turn_or_last_round",
+                        "your_command",
+                        "your_command_or_last_turn",
+                        "battle_end"
+                      ]
                     },
                     "lines": {
                       "type": "array",
@@ -7185,7 +7220,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 56
+          "const": 57
         },
         "sizes": {
           "minItems": 1,
@@ -7244,7 +7279,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 56
+          "const": 57
         },
         "text": {
           "type": "object",
