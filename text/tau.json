@@ -455,7 +455,7 @@
   "tau/datasheets/9a005efa-4ad4-5aac-9fe5-fe77a7b0d69c/wargear_options/0/heading": "Long-quill: Kroot rifle → 1 Kroot carbine",
   "tau/datasheets/9a005efa-4ad4-5aac-9fe5-fe77a7b0d69c/wargear_options/0/instruction": "Long-quill: Kroot rifle → 1 Kroot carbine",
   "tau/datasheets/9d360357-8430-5411-b508-36c165cb8867/composition/0": "5-10 Kroot Hounds",
-  "tau/datasheets/9d360357-8430-5411-b508-36c165cb8867/data/abilities/Hunting Hounds/text": "While this unit ≤12\" of a friendly KROOT CHARACTER model\nOC of its models: 1",
+  "tau/datasheets/9d360357-8430-5411-b508-36c165cb8867/data/abilities/Hunting Hounds/text": "While this unit ≤12\" of a friendly KROOT CHARACTER model\nOC of models in this unit: 1",
   "tau/datasheets/9d360357-8430-5411-b508-36c165cb8867/data/abilities/Loping Pounce/text": "Start of your Command phase\nCondition: this unit ≤6\" of a friendly KROOT INFANTRY unit\nResult: eligible to declare a charge in a turn it Advanced, until end of turn",
   "tau/datasheets/a5e78785-c5b7-5016-a3e2-85d9d4384c4f/composition/0": "1 Sky Ray Gunship",
   "tau/datasheets/a5e78785-c5b7-5016-a3e2-85d9d4384c4f/data/abilities/Damaged: 1-5 WOUNDS REMAINING/text": "While this model has 1-5 wounds left\nEach attack by this model: -1 to Hit roll",
