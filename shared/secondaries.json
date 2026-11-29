@@ -22,6 +22,15 @@
           "id": "4013bdf8-0738-4485-bc47-91467b939e32",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "any_turn",
           "lines": [
             {
               "vp": 5,
@@ -62,6 +71,15 @@
           "id": "8f85e5c5-8641-45cf-bd52-3655065ff2a3",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 5,
@@ -93,6 +111,15 @@
           "id": "7b69d151-5f72-44dc-bb83-f9ca305b6800",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "any_turn",
           "lines": [
             {
               "vp": 5,
@@ -141,6 +168,15 @@
           "id": "50d30c48-79c2-400d-bcfa-ba9758ac39a3",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "their_turn_or_last_round",
           "lines": [
             {
               "vp": 3,
@@ -181,6 +217,15 @@
           "id": "6341c549-1176-43d8-af77-0b9ab696a411",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -213,6 +258,15 @@
           "id": "552284ff-b018-4b0d-bc6a-f76ca74f8bdf",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "any_turn",
           "lines": [
             {
               "vp": 5,
@@ -253,6 +307,15 @@
           "id": "19a1a84e-eed7-4677-a5b6-b0461a1ff953",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "their_turn_or_last_round",
           "lines": [
             {
               "vp": 2,
@@ -286,6 +349,15 @@
           "id": "7ef476fe-d708-45ea-8c56-654c1cf3dea7",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -335,6 +407,15 @@
           "id": "ed86b5f7-9f2e-4599-a11e-a702a26d0d74",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 2,
@@ -375,6 +456,14 @@
           "id": "1dd6dac5-840f-4592-a127-bcd832ae672e",
           "timing": "SECOND BATTLE ROUND ONWARDS",
           "when": "",
+          "rounds": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "their_turn_or_last_round",
           "lines": [
             {
               "vp": 3,
@@ -416,6 +505,15 @@
           "id": "284f45db-0fde-41ca-a3ec-748a1d207586",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 2,
@@ -432,6 +530,15 @@
           "id": "6f10e45f-bdb2-482b-a7dc-d0fa4b9f9e59",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "their_turn",
           "lines": [
             {
               "vp": 5,
@@ -465,6 +572,15 @@
           "id": "267a3312-851b-4d77-bd1f-7408721bb1f3",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -522,6 +638,15 @@
           "id": "1e8baaee-061c-4cd0-9397-c09869fdc817",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 5,
@@ -553,6 +678,15 @@
           "id": "a8511220-8356-4890-9e2a-8afc9db5410c",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "any_turn",
           "lines": [
             {
               "vp": 2,
@@ -586,6 +720,15 @@
           "id": "9339a2ed-cf5c-4fd2-a8ea-d898506e4bdb",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 3,
@@ -626,6 +769,15 @@
           "id": "b13c7a9d-0c8a-4ef1-a0fa-d3a614f87004",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "any_turn",
           "lines": [
             {
               "vp": 3,
@@ -667,6 +819,15 @@
           "id": "1ae94581-5a99-4858-ae90-05ae46b79e2c",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 5,
@@ -698,6 +859,15 @@
           "id": "d952307a-5027-43f6-ad80-12f56759cc0e",
           "timing": "ANY BATTLE ROUND",
           "when": "",
+          "rounds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "end_of_battle": false,
+          "moment": "your_turn",
           "lines": [
             {
               "vp": 5,
