@@ -200,6 +200,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -828,7 +834,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 110,
+          "cost": 100,
           "label": "10 models"
         }
       ],
@@ -1021,13 +1027,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 110
+            "cost": 100
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 110,
+            "cost": 100,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1154,7 +1160,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 65,
+          "cost": 55,
           "label": "1 model"
         }
       ],
@@ -1281,13 +1287,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 65
+            "cost": 55
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 65,
+            "cost": 55,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1332,7 +1338,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 320,
+          "cost": 310,
           "label": "1 model"
         }
       ],
@@ -1578,6 +1584,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -1607,13 +1619,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 320
+            "cost": 310
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 320,
+            "cost": 310,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1724,7 +1736,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 125,
+          "cost": 115,
           "label": "10 models"
         }
       ],
@@ -1894,13 +1906,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 125
+            "cost": 115
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 125,
+            "cost": 115,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1950,7 +1962,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 115,
+          "cost": 105,
           "label": "1 model"
         }
       ],
@@ -2107,13 +2119,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 115
+            "cost": 105
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 115,
+            "cost": 105,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2393,7 +2405,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 115,
+          "cost": 100,
           "label": "1 model"
         }
       ],
@@ -2553,13 +2565,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 115
+            "cost": 100
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 115,
+            "cost": 100,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2608,7 +2620,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 165,
+          "cost": 190,
           "label": "1 model"
         }
       ],
@@ -2795,13 +2807,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 165
+            "cost": 190
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 165,
+            "cost": 190,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2847,7 +2859,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 190,
+          "cost": 175,
           "label": "1 model"
         }
       ],
@@ -3029,13 +3041,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 190
+            "cost": 175
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 190,
+            "cost": 175,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3081,7 +3093,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 100,
+          "cost": 90,
           "label": "10 models"
         }
       ],
@@ -3290,13 +3302,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 100
+            "cost": 90
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 100,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4211,7 +4223,7 @@
       "points": [
         {
           "models": 6,
-          "cost": 190,
+          "cost": 180,
           "label": "6 models"
         },
         {
@@ -4317,13 +4329,13 @@
           },
           {
             "models": 6,
-            "cost": 190
+            "cost": 180
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 190,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5015,7 +5027,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 265,
+          "cost": 255,
           "label": "1 model"
         }
       ],
@@ -5275,6 +5287,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -5304,13 +5322,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 265
+            "cost": 255
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 265,
+            "cost": 255,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6093,7 +6111,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 305,
+          "cost": 285,
           "label": "1 model"
         }
       ],
@@ -6208,20 +6226,6 @@
             "timing": null
           },
           {
-            "name": "One Head Looks Forward",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": null,
-              "when": [
-                {
-                  "turn": "your",
-                  "phase": "command"
-                }
-              ]
-            }
-          },
-          {
             "name": "One Head Looks Back",
             "text": "",
             "kind": "other",
@@ -6235,6 +6239,21 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
+            }
           }
         ],
         "transport": "",
@@ -6265,13 +6284,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 305
+            "cost": 285
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 305,
+            "cost": 285,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6789,6 +6808,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -6936,7 +6961,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 320,
+          "cost": 310,
           "label": "1 model"
         }
       ],
@@ -7150,6 +7175,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -7180,13 +7211,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 320
+            "cost": 310
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 320,
+            "cost": 310,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7286,7 +7317,7 @@
         },
         {
           "models": 3,
-          "cost": 45,
+          "cost": 40,
           "label": "3 models"
         }
       ],
@@ -7389,7 +7420,7 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 45
+            "cost": 40
           },
           {
             "models": 6,
@@ -7406,7 +7437,7 @@
           },
           {
             "models": 3,
-            "cost": 45,
+            "cost": 40,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7890,12 +7921,12 @@
       "points": [
         {
           "models": 6,
-          "cost": 220,
+          "cost": 200,
           "label": "6 models"
         },
         {
           "models": 3,
-          "cost": 110,
+          "cost": 100,
           "label": "3 models"
         }
       ],
@@ -8137,24 +8168,24 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 110
+            "cost": 100
           },
           {
             "models": 6,
-            "cost": 220
+            "cost": 200
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 220,
+            "cost": 200,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 3,
-            "cost": 110,
+            "cost": 100,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8285,7 +8316,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 115,
+          "cost": 105,
           "label": "10 models"
         }
       ],
@@ -8488,13 +8519,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 115
+            "cost": 105
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 115,
+            "cost": 105,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8998,7 +9029,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 280,
+          "cost": 270,
           "label": "1 model"
         }
       ],
@@ -9142,6 +9173,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -9171,13 +9208,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 280
+            "cost": 270
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 280,
+            "cost": 270,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -9932,6 +9969,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -10138,6 +10181,12 @@
             "name": "Damaged: 1-7 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -12129,7 +12178,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 105,
+          "cost": 95,
           "label": "1 model"
         }
       ],
@@ -12291,13 +12340,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 105
+            "cost": 95
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 105,
+            "cost": 95,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -12344,7 +12393,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 95,
+          "cost": 85,
           "label": "1 model"
         }
       ],
@@ -12469,13 +12518,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 95
+            "cost": 85
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 95,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -15129,7 +15178,7 @@
   "rules": {
     "faction": "chaosdaemons",
     "name": "Legiones Daemonica",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "The Shadow of Chaos",
@@ -15137,6 +15186,10 @@
       },
       {
         "name": "Daemonic Pact",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -15749,16 +15802,6 @@
             "name": "First Prince of Chaos",
             "text": "",
             "modifiers": [
-              {
-                "who": {
-                  "with": [
-                    "Shadow Legion+Tzeentch"
-                  ],
-                  "units": true
-                },
-                "kind": "ability",
-                "name": "Stealth"
-              },
               {
                 "who": {
                   "with": [
