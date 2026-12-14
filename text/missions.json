@@ -1,7 +1,7 @@
 {
-  "missions/primaries/06e05989-d0d1-4343-a7c1-4af50bcffa0f/objectives/d5e30305-2edf-4371-bded-b237cc3b6330/lines/0/criteria": "Each objective you control that you did not control at start of the turn, your home objective excluded",
+  "missions/primaries/06e05989-d0d1-4343-a7c1-4af50bcffa0f/objectives/d5e30305-2edf-4371-bded-b237cc3b6330/lines/0/criteria": "You control an objective that you did not control at start of the turn, your home objective excluded",
   "missions/primaries/06e05989-d0d1-4343-a7c1-4af50bcffa0f/objectives/d5e30305-2edf-4371-bded-b237cc3b6330/when": "End of your turn",
-  "missions/primaries/06e05989-d0d1-4343-a7c1-4af50bcffa0f/objectives/dc83f9cc-3eaf-407b-9e60-6609ca520fc8/lines/0/criteria": "Each objective you control",
+  "missions/primaries/06e05989-d0d1-4343-a7c1-4af50bcffa0f/objectives/dc83f9cc-3eaf-407b-9e60-6609ca520fc8/lines/0/criteria": "Each objective you control, your home objective excluded",
   "missions/primaries/06e05989-d0d1-4343-a7c1-4af50bcffa0f/objectives/dc83f9cc-3eaf-407b-9e60-6609ca520fc8/lines/1/criteria": "Each of those objectives within your opponent's territory",
   "missions/primaries/06e05989-d0d1-4343-a7c1-4af50bcffa0f/objectives/dc83f9cc-3eaf-407b-9e60-6609ca520fc8/when": "End of your Command phase, or end of your turn in the fifth battle round",
   "missions/primaries/0feb35eb-f5a7-4ec9-bd3d-280719be68c5/objectives/0501278d-ceea-444d-b793-597223cc83c7/lines/0/criteria": "Each objective you control, your home objective excluded",
