@@ -24,7 +24,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 105,
+          "cost": 95,
           "label": "1 model"
         }
       ],
@@ -140,6 +140,12 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -196,13 +202,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 105
+            "cost": 95
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 105,
+            "cost": 95,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2131,7 +2137,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 185,
+          "cost": 175,
           "label": "1 model"
         }
       ],
@@ -2370,13 +2376,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 185
+            "cost": 175
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 185,
+            "cost": 175,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2502,7 +2508,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 170,
+          "cost": 185,
           "label": "1 model"
         }
       ],
@@ -2636,6 +2642,12 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -2664,13 +2676,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 170
+            "cost": 185
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 170,
+            "cost": 185,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2719,7 +2731,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 170,
+          "cost": 160,
           "label": "1 model"
         }
       ],
@@ -2861,6 +2873,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -2890,21 +2908,21 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 170
+            "cost": 160
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 170,
+            "cost": 160,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
         "extra_cost": {
-          "cost": 10,
-          "after": 1
+          "cost": 20,
+          "after": 2
         },
         "loadout": [
           "Dark Blessing",
@@ -3038,7 +3056,7 @@
           "options": [
             {
               "name": "Hades lascannon",
-              "cost": 15
+              "cost": 10
             },
             {
               "name": "Heavy reaper autocannon",
@@ -3098,7 +3116,7 @@
           "options": [
             {
               "name": "Hades lascannon",
-              "cost": 15
+              "cost": 10
             },
             {
               "name": "Heavy reaper autocannon",
@@ -3378,18 +3396,15 @@
             "timing": null
           },
           {
-            "name": "Destroyer of Futures (Once per phase, per unit)",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": "phase",
-              "when": []
-            }
-          },
-          {
             "name": "Damaged: 1-6 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Destroyer of Futures",
+            "text": "",
+            "kind": "other",
             "timing": null
           }
         ],
@@ -3540,7 +3555,7 @@
             "options": [
               {
                 "name": "Hades lascannon",
-                "cost": 15
+                "cost": 10
               },
               {
                 "name": "Heavy reaper autocannon",
@@ -3600,7 +3615,7 @@
             "options": [
               {
                 "name": "Hades lascannon",
-                "cost": 15
+                "cost": 10
               },
               {
                 "name": "Heavy reaper autocannon",
@@ -3852,6 +3867,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -3978,7 +3999,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 95,
+          "cost": 85,
           "label": "1 model"
         }
       ],
@@ -4150,6 +4171,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -4206,13 +4233,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 95
+            "cost": 85
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 95,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4656,7 +4683,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 110,
+          "cost": 100,
           "label": "1 model"
         }
       ],
@@ -5148,13 +5175,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 110
+            "cost": 100
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 110,
+            "cost": 100,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5390,7 +5417,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 175,
+          "cost": 160,
           "label": "1 model"
         }
       ],
@@ -5562,13 +5589,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 175
+            "cost": 160
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 175,
+            "cost": 160,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5648,7 +5675,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 105,
+          "cost": 100,
           "label": "1 model"
         }
       ],
@@ -5826,13 +5853,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 105
+            "cost": 100
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 105,
+            "cost": 100,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5883,7 +5910,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 455,
+          "cost": 440,
           "label": "1 model"
         }
       ],
@@ -6058,6 +6085,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -6089,13 +6122,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 455
+            "cost": 440
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 455,
+            "cost": 440,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6626,12 +6659,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 210,
+          "cost": 190,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 115,
+          "cost": 105,
           "label": "5 models"
         }
       ],
@@ -7004,24 +7037,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 115
+            "cost": 105
           },
           {
             "models": 10,
-            "cost": 210
+            "cost": 190
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 210,
+            "cost": 190,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 115,
+            "cost": 105,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7225,7 +7258,7 @@
         },
         {
           "models": 5,
-          "cost": 200,
+          "cost": 190,
           "label": "5 models"
         }
       ],
@@ -7551,7 +7584,7 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 200
+            "cost": 190
           },
           {
             "models": 10,
@@ -7568,7 +7601,7 @@
           },
           {
             "models": 5,
-            "cost": 200,
+            "cost": 190,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8090,7 +8123,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 100,
+          "cost": 95,
           "label": "1 model"
         }
       ],
@@ -8310,13 +8343,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 100
+            "cost": 95
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 100,
+            "cost": 95,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -9857,7 +9890,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 305,
+          "cost": 285,
           "label": "1 model"
         }
       ],
@@ -10024,13 +10057,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 305
+            "cost": 285
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 305,
+            "cost": 285,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -10078,7 +10111,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 320,
+          "cost": 310,
           "label": "1 model"
         }
       ],
@@ -10316,13 +10349,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 320
+            "cost": 310
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 320,
+            "cost": 310,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -10783,7 +10816,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 115,
+          "cost": 105,
           "label": "10 models"
         }
       ],
@@ -11083,13 +11116,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 115
+            "cost": 105
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 115,
+            "cost": 105,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -13037,7 +13070,7 @@
   "rules": {
     "faction": "thousandsons",
     "name": "Thousand Sons",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Cabal of Sorcerers",
@@ -13045,6 +13078,10 @@
       },
       {
         "name": "Pact of Sorcery",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -13089,7 +13126,7 @@
           },
           {
             "name": "Diabolic Savant",
-            "points": 20,
+            "points": 15,
             "text": "",
             "targets": [
               "thousand sons infantry"
@@ -13257,9 +13294,7 @@
         "dispositions": [
           "Reconnaissance"
         ],
-        "unique": [
-          "Mutant"
-        ],
+        "unique": [],
         "rules": [
           {
             "name": "All-seeing Mutant Hordes",
@@ -13398,9 +13433,11 @@
         "name": "Ritual of Regeneration",
         "dp": 1,
         "dispositions": [
-          "Take and Hold"
+          "Priority Assets"
         ],
-        "unique": [],
+        "unique": [
+          "Rubricae"
+        ],
         "rules": [
           {
             "name": "Sorcerous Invigoration",
@@ -13410,7 +13447,7 @@
         "enhancements": [
           {
             "name": "Curse of Life",
-            "points": 20,
+            "points": 30,
             "text": "",
             "targets": [
               "infantry",
@@ -13812,10 +13849,9 @@
       {
         "id": "c4040e42-40b2-4df2-ba73-83a17dfe3e72",
         "name": "Hexwarp Thrallband",
-        "dp": 3,
+        "dp": 2,
         "dispositions": [
-          "Take and Hold",
-          "Reconnaissance"
+          "Take and Hold"
         ],
         "unique": [],
         "rules": [
@@ -14014,8 +14050,8 @@
         "name": "Grand Coven",
         "dp": 3,
         "dispositions": [
-          "Disruption",
-          "Priority Assets"
+          "Priority Assets",
+          "Purge the Foe"
         ],
         "unique": [],
         "rules": [
@@ -14027,7 +14063,7 @@
         "enhancements": [
           {
             "name": "Lord of Forbidden Lore",
-            "points": 20,
+            "points": 15,
             "text": "",
             "targets": [
               "thousand sons"
@@ -14221,9 +14257,7 @@
         "dispositions": [
           "Purge the Foe"
         ],
-        "unique": [
-          "Mutant"
-        ],
+        "unique": [],
         "rules": [
           {
             "name": "Warpmeld Sacrifice",
@@ -14451,12 +14485,13 @@
       {
         "id": "da4b1448-5954-4083-a820-bc98d08b6672",
         "name": "Rubricae Phalanx",
-        "dp": 3,
+        "dp": 2,
         "dispositions": [
-          "Take and Hold",
-          "Priority Assets"
+          "Take and Hold"
         ],
-        "unique": [],
+        "unique": [
+          "Rubricae"
+        ],
         "rules": [
           {
             "name": "All is Dust",
@@ -14496,7 +14531,7 @@
           },
           {
             "name": "Stave Abominus",
-            "points": 20,
+            "points": 15,
             "text": "",
             "targets": [
               "thousand sons infantry"
