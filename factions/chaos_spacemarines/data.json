@@ -145,12 +145,6 @@
             }
           },
           {
-            "name": "Dark Destiny",
-            "text": "",
-            "kind": "other",
-            "timing": null
-          },
-          {
             "name": "Supreme Commander",
             "text": "",
             "kind": "special",
@@ -173,6 +167,21 @@
             "text": "",
             "kind": "primarch",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
+            }
           }
         ],
         "transport": "",
@@ -553,7 +562,7 @@
         },
         {
           "models": 3,
-          "cost": 80,
+          "cost": 75,
           "label": "3 models"
         }
       ],
@@ -912,8 +921,8 @@
                 "range": "24\"",
                 "a": "1",
                 "skill": "4+",
-                "s": "4",
-                "ap": "0",
+                "s": "5",
+                "ap": "-1",
                 "d": "1",
                 "keywords": [
                   "Rapid Fire 1",
@@ -1064,7 +1073,7 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 80
+            "cost": 75
           },
           {
             "models": 6,
@@ -1081,7 +1090,7 @@
           },
           {
             "models": 3,
-            "cost": 80,
+            "cost": 75,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1963,6 +1972,21 @@
                 "keywords": []
               }
             ]
+          },
+          {
+            "name": "Astartes chainsword",
+            "profiles": [
+              {
+                "name": "Astartes chainsword",
+                "range": "Melee",
+                "a": "7",
+                "skill": "2+",
+                "s": "5",
+                "ap": "-1",
+                "d": "1",
+                "keywords": []
+              }
+            ]
           }
         ],
         "abilities": [
@@ -1979,15 +2003,6 @@
             "timing": null
           },
           {
-            "name": "Lord of Chaos",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": "round",
-              "when": []
-            }
-          },
-          {
             "name": "Chance for Glory",
             "text": "",
             "kind": "other",
@@ -1999,6 +2014,21 @@
                   "phase": "fight"
                 }
               ]
+            }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
             }
           }
         ],
@@ -2602,19 +2632,25 @@
             "timing": null
           },
           {
-            "name": "Lord of Chaos",
+            "name": "Formidably Resilient",
+            "text": "",
+            "kind": "other",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
               "once_per": "round",
               "when": []
             }
-          },
-          {
-            "name": "Formidably Resilient",
-            "text": "",
-            "kind": "other",
-            "timing": null
           }
         ],
         "transport": "",
@@ -2853,7 +2889,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 85,
+          "cost": 75,
           "label": "1 model"
         }
       ],
@@ -3105,19 +3141,25 @@
             "timing": null
           },
           {
-            "name": "Lord of Chaos",
+            "name": "Cruel Hunter",
+            "text": "",
+            "kind": "other",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
               "once_per": "round",
               "when": []
             }
-          },
-          {
-            "name": "Cruel Hunter",
-            "text": "",
-            "kind": "other",
-            "timing": null
           }
         ],
         "transport": "",
@@ -3191,13 +3233,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 85
+            "cost": 75
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 85,
+            "cost": 75,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3342,7 +3384,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 140,
+          "cost": 130,
           "label": "1 model"
         }
       ],
@@ -3662,13 +3704,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 140
+            "cost": 130
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 140,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3836,7 +3878,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 145,
+          "cost": 135,
           "label": "1 model"
         }
       ],
@@ -4156,13 +4198,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 145
+            "cost": 135
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 145,
+            "cost": 135,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4332,7 +4374,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 65,
+          "cost": 75,
           "label": "1 model"
         }
       ],
@@ -4569,13 +4611,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 65
+            "cost": 75
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 65,
+            "cost": 75,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4832,7 +4874,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 370,
+          "cost": 390,
           "label": "10 models"
         },
         {
@@ -5241,13 +5283,13 @@
           },
           {
             "models": 10,
-            "cost": 370
+            "cost": 390
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 370,
+            "cost": 390,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5261,7 +5303,7 @@
           }
         ],
         "extra_cost": {
-          "cost": 30,
+          "cost": 40,
           "after": 2
         },
         "loadout": [
@@ -5492,7 +5534,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 180,
+          "cost": 170,
           "label": "1 model"
         }
       ],
@@ -5736,13 +5778,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 180
+            "cost": 170
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 180,
+            "cost": 170,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5865,12 +5907,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 280,
+          "cost": 260,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 140,
+          "cost": 130,
           "label": "5 models"
         }
       ],
@@ -6255,24 +6297,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 140
+            "cost": 130
           },
           {
             "models": 10,
-            "cost": 280
+            "cost": 260
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 280,
+            "cost": 260,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 140,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7063,7 +7105,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 95,
+          "cost": 90,
           "label": "1 model"
         }
       ],
@@ -7234,13 +7276,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 95
+            "cost": 90
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 95,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8303,7 +8345,7 @@
           "options": [
             {
               "name": "Hades lascannon",
-              "cost": 15
+              "cost": 10
             },
             {
               "name": "Heavy reaper autocannon",
@@ -8363,7 +8405,7 @@
           "options": [
             {
               "name": "Hades lascannon",
-              "cost": 15
+              "cost": 10
             },
             {
               "name": "Heavy reaper autocannon",
@@ -8807,7 +8849,7 @@
             "options": [
               {
                 "name": "Hades lascannon",
-                "cost": 15
+                "cost": 10
               },
               {
                 "name": "Heavy reaper autocannon",
@@ -8867,7 +8909,7 @@
             "options": [
               {
                 "name": "Hades lascannon",
-                "cost": 15
+                "cost": 10
               },
               {
                 "name": "Heavy reaper autocannon",
@@ -10274,7 +10316,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 95,
+          "cost": 85,
           "label": "1 model"
         }
       ],
@@ -10403,6 +10445,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -10477,13 +10525,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 95
+            "cost": 85
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 95,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -10525,7 +10573,7 @@
       "points": [
         {
           "models": 5,
-          "cost": 135,
+          "cost": 125,
           "label": "5 models"
         }
       ],
@@ -11172,13 +11220,13 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 135
+            "cost": 125
           }
         ],
         "prices": [
           {
             "models": 5,
-            "cost": 135,
+            "cost": 125,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -12290,7 +12338,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 175,
+          "cost": 155,
           "label": "1 model"
         }
       ],
@@ -12467,13 +12515,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 175
+            "cost": 155
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 175,
+            "cost": 155,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -12696,6 +12744,12 @@
             "name": "Lord of Chaos: Slaanesh",
             "text": "",
             "kind": "primarch",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -12920,6 +12974,12 @@
             "text": "",
             "kind": "primarch",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -13108,6 +13168,12 @@
               "once_per": "round",
               "when": []
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -13925,6 +13991,12 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -14138,12 +14210,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 180,
+          "cost": 165,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 95,
+          "cost": 85,
           "label": "5 models"
         }
       ],
@@ -14953,24 +15025,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 95
+            "cost": 85
           },
           {
             "models": 10,
-            "cost": 180
+            "cost": 165
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 180,
+            "cost": 165,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 95,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -15712,6 +15784,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -15861,7 +15939,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 75,
+          "cost": 65,
           "label": "1 model"
         }
       ],
@@ -16154,13 +16232,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 75
+            "cost": 65
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 75,
+            "cost": 65,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -16638,7 +16716,7 @@
       "points": [
         {
           "models": 5,
-          "cost": 150,
+          "cost": 140,
           "label": "5 models"
         }
       ],
@@ -17059,13 +17137,13 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 150
+            "cost": 140
           }
         ],
         "prices": [
           {
             "models": 5,
-            "cost": 150,
+            "cost": 140,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -18138,7 +18216,7 @@
                 "range": "Melee",
                 "a": "3",
                 "skill": "3+",
-                "s": "4",
+                "s": "5",
                 "ap": "0",
                 "d": "1",
                 "keywords": []
@@ -18813,7 +18891,7 @@
       "points": [
         {
           "models": 2,
-          "cost": 160,
+          "cost": 150,
           "label": "2 models"
         }
       ],
@@ -18919,7 +18997,7 @@
             "timing": null
           },
           {
-            "name": "Warp Rift Firepower",
+            "name": "Warp Rift Firepower (Once per battle, per unit)",
             "text": "",
             "kind": "other",
             "timing": {
@@ -18956,13 +19034,13 @@
         "sizes": [
           {
             "models": 2,
-            "cost": 160
+            "cost": 150
           }
         ],
         "prices": [
           {
             "models": 2,
-            "cost": 160,
+            "cost": 150,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -19014,7 +19092,7 @@
         },
         {
           "models": 5,
-          "cost": 130,
+          "cost": 120,
           "label": "5 models"
         }
       ],
@@ -19142,7 +19220,7 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 130
+            "cost": 120
           },
           {
             "models": 10,
@@ -19159,7 +19237,7 @@
           },
           {
             "models": 5,
-            "cost": 130,
+            "cost": 120,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -19244,12 +19322,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 225,
+          "cost": 210,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 115,
+          "cost": 105,
           "label": "5 models"
         }
       ],
@@ -19875,24 +19953,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 115
+            "cost": 105
           },
           {
             "models": 10,
-            "cost": 225
+            "cost": 210
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 225,
+            "cost": 210,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 115,
+            "cost": 105,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -20291,12 +20369,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 220,
+          "cost": 200,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 120,
+          "cost": 110,
           "label": "5 models"
         }
       ],
@@ -20594,24 +20672,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 120
+            "cost": 110
           },
           {
             "models": 10,
-            "cost": 220
+            "cost": 200
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 220,
+            "cost": 200,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 120,
+            "cost": 110,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -20992,6 +21070,12 @@
             "name": "Raider’s Due",
             "text": "",
             "kind": "other",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -23197,6 +23281,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -23458,7 +23548,7 @@
         },
         {
           "models": 5,
-          "cost": 130,
+          "cost": 115,
           "label": "5 models"
         }
       ],
@@ -23564,7 +23654,7 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 130
+            "cost": 115
           },
           {
             "models": 10,
@@ -23581,7 +23671,7 @@
           },
           {
             "models": 5,
-            "cost": 130,
+            "cost": 115,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -35768,7 +35858,7 @@
   "rules": {
     "faction": "chaos_spacemarines",
     "name": "Heretic Astartes",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Dark Pacts",
@@ -35777,15 +35867,18 @@
       {
         "name": "Cults of the Dark Gods",
         "text": ""
+      },
+      {
+        "name": "Strategic Commander",
+        "text": ""
       }
     ],
     "detachments": [
       {
         "id": "12492ec7-0f2c-46fa-822a-80b0c2e8bfd6",
         "name": "Huron’s Marauders",
-        "dp": 3,
+        "dp": 2,
         "dispositions": [
-          "Disruption",
           "Purge the Foe"
         ],
         "unique": [],
@@ -35990,9 +36083,8 @@
       {
         "id": "1a658734-6ba0-4fe7-8f05-ddf084cc694d",
         "name": "Renegade Raiders",
-        "dp": 3,
+        "dp": 2,
         "dispositions": [
-          "Priority Assets",
           "Reconnaissance"
         ],
         "unique": [],
@@ -37896,7 +37988,7 @@
         "name": "Nightmare Hunt",
         "dp": 2,
         "dispositions": [
-          "Disruption"
+          "Reconnaissance"
         ],
         "unique": [
           "Nightmare"
@@ -38112,7 +38204,7 @@
         "name": "Warpstrike Champions",
         "dp": 2,
         "dispositions": [
-          "Disruption"
+          "Purge the Foe"
         ],
         "unique": [],
         "rules": [
@@ -38910,9 +39002,8 @@
       {
         "id": "d730df46-12ec-4dff-80cf-60aeea5eefcd",
         "name": "Creations of Bile",
-        "dp": 3,
+        "dp": 2,
         "dispositions": [
-          "Take and Hold",
           "Purge the Foe"
         ],
         "unique": [],
