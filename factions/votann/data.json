@@ -336,6 +336,12 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -1227,6 +1233,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -6263,7 +6275,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 65,
+          "cost": 75,
           "label": "1 model"
         }
       ],
@@ -6525,6 +6537,12 @@
                 "name": "Deep Strike"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -6567,13 +6585,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 65
+            "cost": 75
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 65,
+            "cost": 75,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7916,7 +7934,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 100,
+          "cost": 80,
           "label": "1 model"
         }
       ],
@@ -8011,15 +8029,6 @@
             }
           },
           {
-            "name": "Grim Efficiency",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": "round",
-              "when": []
-            }
-          },
-          {
             "name": "Rampart Crest",
             "text": "",
             "kind": "wargear",
@@ -8032,6 +8041,21 @@
                 "change": "5+"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
+            }
           }
         ],
         "transport": "",
@@ -8076,13 +8100,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 100
+            "cost": 80
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 100,
+            "cost": 80,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8119,10 +8143,14 @@
   "rules": {
     "faction": "votann",
     "name": "Leagues of Votann",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Prioritised Efficiency",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -8138,7 +8166,23 @@
         "rules": [
           {
             "name": "Optimal Application",
-            "text": ""
+            "text": "",
+            "modifiers": [
+              {
+                "who": {
+                  "with": [
+                    "Brôkhyr",
+                    "Ironkin Steeljacks",
+                    "Arkanyst Evaluator"
+                  ],
+                  "units": true
+                },
+                "kind": "reroll",
+                "weapons": "all",
+                "roll": "hit",
+                "ones": true
+              }
+            ]
           }
         ],
         "enhancements": [
@@ -8181,20 +8225,29 @@
           },
           {
             "name": "Mantle of Elders",
-            "points": 10,
+            "points": 15,
             "text": "",
             "targets": [
+              "iron-master",
               "memnyr strategist"
             ],
             "non_character": false,
-            "excludes": []
+            "excludes": [],
+            "modifiers": [
+              {
+                "who": "unit",
+                "kind": "weapon_keyword",
+                "weapons": "ranged",
+                "keyword": "Ignores Cover"
+              }
+            ]
           },
           {
             "name": "Graviton Vault",
-            "points": 5,
+            "points": 10,
             "text": "",
             "targets": [
-              "iron-master"
+              "leagues of votann"
             ],
             "non_character": false,
             "excludes": []
@@ -8227,7 +8280,7 @@
           },
           {
             "name": "Unwavering Accuracy",
-            "cp": 2,
+            "cp": 1,
             "type": "Battle Tactic",
             "turn": "your",
             "phases": [
@@ -8241,7 +8294,8 @@
             "secondary_effect": null,
             "units": {
               "targets": [
-                "brôkhyr thunderkyn"
+                "brôkhyr",
+                "ironkin steeljacks"
               ],
               "excludes": []
             }
@@ -8263,8 +8317,7 @@
             "units": {
               "targets": [
                 "brôkhyr",
-                "ironkin steeljacks",
-                "arkanyst evaluator"
+                "ironkin steeljacks"
               ],
               "excludes": []
             }
@@ -8353,7 +8406,7 @@
               {
                 "who": {
                   "with": [
-                    "Leagues of Votann"
+                    "Hernkyn"
                   ],
                   "units": true
                 },
@@ -8376,7 +8429,7 @@
           },
           {
             "name": "Writ of Acquisition",
-            "points": 10,
+            "points": 20,
             "text": "",
             "targets": [
               "leagues of votann"
@@ -8500,7 +8553,7 @@
             "name": "Dispersed Formation",
             "cp": 1,
             "type": "Strategic Ploy",
-            "turn": "opponents",
+            "turn": "your",
             "phases": [
               "shooting"
             ],
@@ -8512,8 +8565,7 @@
             "secondary_effect": null,
             "units": {
               "targets": [
-                "leagues of votann infantry",
-                "leagues of votann mounted"
+                "leagues of votann"
               ],
               "excludes": []
             }

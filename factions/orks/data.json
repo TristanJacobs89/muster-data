@@ -17,7 +17,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 30,
+          "cost": 25,
           "label": "1 model"
         }
       ],
@@ -146,13 +146,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 30
+            "cost": 25
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 30,
+            "cost": 25,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -195,7 +195,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 160,
+          "cost": 170,
           "label": "1 model"
         }
       ],
@@ -455,13 +455,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 160
+            "cost": 170
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 160,
+            "cost": 170,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1640,7 +1640,8 @@
           "Flash Gitz",
           "Mek Gunz",
           "Nobz",
-          "Tankbustas"
+          "Tankbustas",
+          "Lootas"
         ],
         "supports": [],
         "attaches": [
@@ -1682,6 +1683,13 @@
           {
             "type": "leader",
             "target": "Tankbustas",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          },
+          {
+            "type": "leader",
+            "target": "Lootas",
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
@@ -1815,7 +1823,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 160,
+          "cost": 165,
           "label": "1 model"
         }
       ],
@@ -1962,20 +1970,20 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 160
+            "cost": 165
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 160,
+            "cost": 165,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
         "extra_cost": {
-          "cost": 20,
+          "cost": 25,
           "after": 2
         },
         "loadout": [
@@ -2652,7 +2660,8 @@
           "Boyz",
           "Mek Gunz",
           "Nobz",
-          "Tankbustas"
+          "Tankbustas",
+          "Lootas"
         ],
         "supports": [],
         "attaches": [
@@ -2680,6 +2689,13 @@
           {
             "type": "leader",
             "target": "Tankbustas",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          },
+          {
+            "type": "leader",
+            "target": "Lootas",
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
@@ -4979,7 +4995,7 @@
       "points": [
         {
           "models": 6,
-          "cost": 120,
+          "cost": 110,
           "label": "6 models"
         }
       ],
@@ -5264,13 +5280,13 @@
         "sizes": [
           {
             "models": 6,
-            "cost": 120
+            "cost": 110
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 120,
+            "cost": 110,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8218,7 +8234,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 325,
+          "cost": 305,
           "label": "1 model"
         }
       ],
@@ -8443,13 +8459,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 325
+            "cost": 305
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 325,
+            "cost": 305,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8504,7 +8520,7 @@
       "points": [
         {
           "models": 20,
-          "cost": 80,
+          "cost": 90,
           "label": "20 models"
         },
         {
@@ -8627,13 +8643,13 @@
           },
           {
             "models": 20,
-            "cost": 80
+            "cost": 90
           }
         ],
         "prices": [
           {
             "models": 20,
-            "cost": 80,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -10943,7 +10959,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 175,
+          "cost": 185,
           "label": "1 model"
         }
       ],
@@ -11188,13 +11204,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 175
+            "cost": 185
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 175,
+            "cost": 185,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -11991,7 +12007,7 @@
       "points": [
         {
           "models": 6,
-          "cost": 275,
+          "cost": 285,
           "label": "6 models"
         },
         {
@@ -12136,13 +12152,13 @@
           },
           {
             "models": 6,
-            "cost": 275
+            "cost": 285
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 275,
+            "cost": 285,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -12195,7 +12211,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 125,
+          "cost": 115,
           "label": "10 models"
         }
       ],
@@ -12636,13 +12652,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 125
+            "cost": 115
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 125,
+            "cost": 115,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -14450,7 +14466,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 55,
+          "cost": 65,
           "label": "1 model"
         }
       ],
@@ -14576,7 +14592,8 @@
           "Flash Gitz",
           "Mek Gunz",
           "Nobz",
-          "Tankbustas"
+          "Tankbustas",
+          "Lootas"
         ],
         "attaches": [
           {
@@ -14613,6 +14630,13 @@
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
+          },
+          {
+            "type": "support",
+            "target": "Lootas",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
           }
         ],
         "source": {
@@ -14623,13 +14647,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 55
+            "cost": 65
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 55,
+            "cost": 65,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -15168,7 +15192,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 345,
+          "cost": 325,
           "label": "1 model"
         }
       ],
@@ -15389,13 +15413,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 345
+            "cost": 325
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 345,
+            "cost": 325,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -15669,7 +15693,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 165,
+          "cost": 175,
           "label": "1 model"
         }
       ],
@@ -15892,13 +15916,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 165
+            "cost": 175
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 165,
+            "cost": 175,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -15939,12 +15963,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 230,
+          "cost": 220,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 115,
+          "cost": 110,
           "label": "5 models"
         }
       ],
@@ -16349,31 +16373,31 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 115
+            "cost": 110
           },
           {
             "models": 10,
-            "cost": 230
+            "cost": 220
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 230,
+            "cost": 220,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 115,
+            "cost": 110,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
         "extra_cost": {
-          "cost": 30,
+          "cost": 20,
           "after": 2
         },
         "loadout": [
@@ -16902,7 +16926,9 @@
           "Breaka Boyz",
           "Flash Gitz",
           "Nobz",
-          "Tankbustas"
+          "Tankbustas",
+          "Burna Boyz",
+          "Lootas"
         ],
         "attaches": [
           {
@@ -16936,6 +16962,20 @@
           {
             "type": "support",
             "target": "Tankbustas",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          },
+          {
+            "type": "support",
+            "target": "Burna Boyz",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          },
+          {
+            "type": "support",
+            "target": "Lootas",
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
@@ -17371,12 +17411,12 @@
       "points": [
         {
           "models": 8,
-          "cost": 260,
+          "cost": 240,
           "label": "8 models"
         },
         {
           "models": 4,
-          "cost": 130,
+          "cost": 120,
           "label": "4 models"
         }
       ],
@@ -17581,24 +17621,24 @@
         "sizes": [
           {
             "models": 4,
-            "cost": 130
+            "cost": 120
           },
           {
             "models": 8,
-            "cost": 260
+            "cost": 240
           }
         ],
         "prices": [
           {
             "models": 8,
-            "cost": 260,
+            "cost": 240,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 4,
-            "cost": 130,
+            "cost": 120,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -17945,12 +17985,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 140,
+          "cost": 130,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 70,
+          "cost": 65,
           "label": "5 models"
         }
       ],
@@ -18134,24 +18174,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 70
+            "cost": 65
           },
           {
             "models": 10,
-            "cost": 140
+            "cost": 130
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 140,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 70,
+            "cost": 65,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -18241,7 +18281,7 @@
       "points": [
         {
           "models": 6,
-          "cost": 160,
+          "cost": 170,
           "label": "6 models"
         }
       ],
@@ -18532,13 +18572,13 @@
         "sizes": [
           {
             "models": 6,
-            "cost": 160
+            "cost": 170
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 160,
+            "cost": 170,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -18683,7 +18723,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 60,
+          "cost": 70,
           "label": "1 model"
         }
       ],
@@ -18958,13 +18998,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 60
+            "cost": 70
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 60,
+            "cost": 70,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -21977,7 +22017,7 @@
   "rules": {
     "faction": "orks",
     "name": "Orks",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Waaagh!",
@@ -22036,7 +22076,7 @@
           },
           {
             "name": "Targetin’ Gizmos (Upgrade)",
-            "points": 25,
+            "points": 35,
             "text": "",
             "targets": [
               "wagon"
@@ -22755,7 +22795,7 @@
         "enhancements": [
           {
             "name": "Kaptin's Hat",
-            "points": 25,
+            "points": 35,
             "text": "",
             "targets": [
               "big mek",

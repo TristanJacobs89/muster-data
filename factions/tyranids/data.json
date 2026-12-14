@@ -394,7 +394,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 80,
+          "cost": 85,
           "label": "1 model"
         }
       ],
@@ -439,7 +439,7 @@
                 "skill": "2+",
                 "s": "6",
                 "ap": "-2",
-                "d": "2",
+                "d": "3",
                 "keywords": [
                   "Twin-linked",
                   "Devastating Wounds"
@@ -538,13 +538,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 80
+            "cost": 85
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 80,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -616,7 +616,7 @@
             },
             {
               "name": "Heavy venom cannon",
-              "cost": 0
+              "cost": 5
             },
             {
               "name": "Stranglethorn cannon",
@@ -833,13 +833,13 @@
               {
                 "name": "Stranglethorn cannon",
                 "range": "36\"",
-                "a": "D6+1",
+                "a": "4",
                 "skill": "4+",
-                "s": "7",
-                "ap": "-1",
+                "s": "8",
+                "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Blast"
+                  "Blast 2"
                 ]
               }
             ]
@@ -883,14 +883,12 @@
               {
                 "name": "Heavy venom cannon",
                 "range": "36\"",
-                "a": "D3",
+                "a": "2",
                 "skill": "4+",
-                "s": "9",
-                "ap": "-2",
-                "d": "3",
-                "keywords": [
-                  "Blast"
-                ]
+                "s": "12",
+                "ap": "-3",
+                "d": "D3+3",
+                "keywords": []
               }
             ]
           },
@@ -950,7 +948,7 @@
                 "name": "Carnifex crushing claws",
                 "range": "Melee",
                 "a": "4",
-                "skill": "4+",
+                "skill": "3+",
                 "s": "12",
                 "ap": "-3",
                 "d": "D6+1",
@@ -965,7 +963,7 @@
                 "name": "Carnifex scything talons",
                 "range": "Melee",
                 "a": "6",
-                "skill": "4+",
+                "skill": "3+",
                 "s": "9",
                 "ap": "-2",
                 "d": "3",
@@ -980,7 +978,7 @@
                 "name": "Carnifex extra scything talons",
                 "range": "Melee",
                 "a": "2",
-                "skill": "4+",
+                "skill": "3+",
                 "s": "9",
                 "ap": "-2",
                 "d": "3",
@@ -1102,7 +1100,7 @@
               },
               {
                 "name": "Heavy venom cannon",
-                "cost": 0
+                "cost": 5
               },
               {
                 "name": "Stranglethorn cannon",
@@ -1486,7 +1484,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 135,
+          "cost": 145,
           "label": "1 model"
         }
       ],
@@ -1524,7 +1522,7 @@
                 "range": "36\"",
                 "a": "D6+3",
                 "skill": "3+",
-                "s": "9",
+                "s": "10",
                 "ap": "-3",
                 "d": "3",
                 "keywords": [
@@ -1608,13 +1606,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 135
+            "cost": 145
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 135,
+            "cost": 145,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1848,12 +1846,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 140,
+          "cost": 150,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 75,
+          "cost": 80,
           "label": "5 models"
         }
       ],
@@ -1894,7 +1892,7 @@
                 "range": "Melee",
                 "a": "4",
                 "skill": "2+",
-                "s": "4",
+                "s": "6",
                 "ap": "-2",
                 "d": "1",
                 "keywords": []
@@ -1945,24 +1943,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 75
+            "cost": 80
           },
           {
             "models": 10,
-            "cost": 140
+            "cost": 150
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 140,
+            "cost": 150,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 75,
+            "cost": 80,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2009,7 +2007,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 185,
+          "cost": 175,
           "label": "1 model"
         }
       ],
@@ -2080,14 +2078,14 @@
               {
                 "name": "Twin stranglethorn cannon",
                 "range": "36\"",
-                "a": "D6+1",
-                "skill": "2+",
-                "s": "7",
-                "ap": "-1",
+                "a": "4",
+                "skill": "4+",
+                "s": "8",
+                "ap": "-2",
                 "d": "2",
                 "keywords": [
                   "Twin-linked",
-                  "Blast"
+                  "Blast 2"
                 ]
               }
             ]
@@ -2113,14 +2111,13 @@
               {
                 "name": "Twin heavy venom cannon",
                 "range": "36\"",
-                "a": "D3",
-                "skill": "3+",
-                "s": "9",
-                "ap": "-2",
-                "d": "3",
+                "a": "2",
+                "skill": "4+",
+                "s": "12",
+                "ap": "-3",
+                "d": "D3+3",
                 "keywords": [
-                  "Twin-linked",
-                  "Blast"
+                  "Twin-linked"
                 ]
               }
             ]
@@ -2202,13 +2199,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 185
+            "cost": 175
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 185,
+            "cost": 175,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3384,7 +3381,7 @@
           "options": [
             {
               "name": "Heavy venom cannon",
-              "cost": 0
+              "cost": 10
             },
             {
               "name": "Stranglethorn cannon",
@@ -3443,7 +3440,7 @@
           "options": [
             {
               "name": "Heavy venom cannon",
-              "cost": 0
+              "cost": 10
             },
             {
               "name": "Stranglethorn cannon",
@@ -3515,13 +3512,13 @@
               {
                 "name": "Stranglethorn cannon",
                 "range": "36\"",
-                "a": "D6+1",
+                "a": "4",
                 "skill": "2+",
-                "s": "7",
-                "ap": "-1",
+                "s": "8",
+                "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Blast"
+                  "Blast 2"
                 ]
               }
             ]
@@ -3532,14 +3529,12 @@
               {
                 "name": "Heavy venom cannon",
                 "range": "36\"",
-                "a": "D3",
+                "a": "2",
                 "skill": "2+",
-                "s": "9",
-                "ap": "-2",
-                "d": "3",
-                "keywords": [
-                  "Blast"
-                ]
+                "s": "12",
+                "ap": "-3",
+                "d": "D3+3",
+                "keywords": []
               }
             ]
           }
@@ -3606,19 +3601,25 @@
             "timing": null
           },
           {
-            "name": "Will of the Hive Mind",
+            "name": "Onslaught",
+            "text": "",
+            "kind": "other",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
               "once_per": "round",
               "when": []
             }
-          },
-          {
-            "name": "Onslaught",
-            "text": "",
-            "kind": "other",
-            "timing": null
           }
         ],
         "transport": "",
@@ -3696,7 +3697,7 @@
             "options": [
               {
                 "name": "Heavy venom cannon",
-                "cost": 0
+                "cost": 10
               },
               {
                 "name": "Stranglethorn cannon",
@@ -3755,7 +3756,7 @@
             "options": [
               {
                 "name": "Heavy venom cannon",
-                "cost": 0
+                "cost": 10
               },
               {
                 "name": "Stranglethorn cannon",
@@ -5651,7 +5652,7 @@
           }
         ],
         "extra_cost": {
-          "cost": 20,
+          "cost": 40,
           "after": 1
         },
         "loadout": [
@@ -5881,7 +5882,7 @@
           }
         ],
         "extra_cost": {
-          "cost": 20,
+          "cost": 30,
           "after": 1
         },
         "loadout": [
@@ -5924,7 +5925,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 130,
+          "cost": 140,
           "label": "1 model"
         }
       ],
@@ -5962,17 +5963,17 @@
                 "name": "Old One Eye’s claws and talons – Sweep",
                 "range": "Melee",
                 "a": "12",
-                "skill": "3+",
+                "skill": "2+",
                 "s": "6",
                 "ap": "-1",
-                "d": "1",
+                "d": "2",
                 "keywords": []
               },
               {
                 "name": "Old One Eye’s claws and talons – Strike",
                 "range": "Melee",
                 "a": "6",
-                "skill": "3+",
+                "skill": "2+",
                 "s": "14",
                 "ap": "-3",
                 "d": "D6+1",
@@ -6063,13 +6064,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 130
+            "cost": 140
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 130,
+            "cost": 140,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8338,6 +8339,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -8732,20 +8739,6 @@
             "timing": null
           },
           {
-            "name": "Hive Commander",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": null,
-              "when": [
-                {
-                  "turn": "your",
-                  "phase": "command"
-                }
-              ]
-            }
-          },
-          {
             "name": "Malign Presence",
             "text": "",
             "kind": "other",
@@ -8756,6 +8749,21 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
+            }
           }
         ],
         "transport": "",
@@ -10841,12 +10849,12 @@
       "points": [
         {
           "models": 6,
-          "cost": 110,
+          "cost": 140,
           "label": "6 models"
         },
         {
           "models": 3,
-          "cost": 55,
+          "cost": 85,
           "label": "3 models"
         }
       ],
@@ -10937,24 +10945,24 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 55
+            "cost": 85
           },
           {
             "models": 6,
-            "cost": 110
+            "cost": 140
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 110,
+            "cost": 140,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 3,
-            "cost": 55,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -11268,13 +11276,13 @@
               {
                 "name": "Stranglethorn cannon",
                 "range": "36\"",
-                "a": "D6+1",
+                "a": "4",
                 "skill": "2+",
-                "s": "7",
-                "ap": "-1",
+                "s": "8",
+                "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Blast"
+                  "Blast 2"
                 ]
               }
             ]
@@ -11285,14 +11293,12 @@
               {
                 "name": "Heavy venom cannon",
                 "range": "36\"",
-                "a": "D3",
+                "a": "2",
                 "skill": "2+",
-                "s": "9",
-                "ap": "-2",
-                "d": "3",
-                "keywords": [
-                  "Blast"
-                ]
+                "s": "12",
+                "ap": "-3",
+                "d": "D3+3",
+                "keywords": []
               }
             ]
           }
@@ -11374,15 +11380,6 @@
             "timing": null
           },
           {
-            "name": "Will of the Hive Mind",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": "round",
-              "when": []
-            }
-          },
-          {
             "name": "Paroxysm",
             "text": "",
             "kind": "other",
@@ -11394,6 +11391,21 @@
                   "phase": "fight"
                 }
               ]
+            }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
             }
           }
         ],
@@ -12807,7 +12819,7 @@
   "rules": {
     "faction": "tyranids",
     "name": "Tyranids",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Synapse",
@@ -12815,6 +12827,10 @@
       },
       {
         "name": "Shadow in the Warp",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -13431,16 +13447,6 @@
             "excludes": []
           },
           {
-            "name": "Null Nodules",
-            "points": 10,
-            "text": "",
-            "targets": [
-              "tyranids monster"
-            ],
-            "non_character": false,
-            "excludes": []
-          },
-          {
             "name": "Monstrous Nemesis",
             "points": 25,
             "text": "",
@@ -13449,6 +13455,25 @@
             ],
             "non_character": false,
             "excludes": []
+          },
+          {
+            "name": "Enhanced Senses (Upgrade)",
+            "points": 10,
+            "text": "",
+            "targets": [
+              "carnifexes"
+            ],
+            "non_character": true,
+            "excludes": [],
+            "modifiers": [
+              {
+                "who": "unit",
+                "kind": "weapon",
+                "weapons": "ranged",
+                "stat": "skill",
+                "change": 1
+              }
+            ]
           }
         ],
         "required_enhancements": [],
@@ -13519,32 +13544,12 @@
             }
           },
           {
-            "name": "Massive Impact",
-            "cp": 1,
-            "type": "Epic Deed",
-            "turn": "your",
-            "phases": [
-              "charge"
-            ],
-            "when": "",
-            "target": "",
-            "effect": "",
-            "restrictions": "",
-            "once_per": null,
-            "secondary_effect": null,
-            "units": {
-              "targets": [
-                "tyranids monster"
-              ],
-              "excludes": []
-            }
-          },
-          {
             "name": "Untrammelled Ferocity",
             "cp": 1,
             "type": "Strategic Ploy",
             "turn": "your",
             "phases": [
+              "charge",
               "movement"
             ],
             "when": "",
@@ -13581,13 +13586,35 @@
               ],
               "excludes": []
             }
+          },
+          {
+            "name": "Subdermal Cysts",
+            "cp": 2,
+            "type": "Epic Deed",
+            "turn": "opponents",
+            "phases": [
+              "fight",
+              "shooting"
+            ],
+            "when": "",
+            "target": "",
+            "effect": "",
+            "restrictions": "",
+            "once_per": null,
+            "secondary_effect": null,
+            "units": {
+              "targets": [
+                "tyranids monster"
+              ],
+              "excludes": []
+            }
           }
         ]
       },
       {
         "id": "7bba616f-e032-443b-8e27-55370028348c",
         "name": "Unending Swarm",
-        "dp": 2,
+        "dp": 1,
         "dispositions": [
           "Take and Hold"
         ],

@@ -977,7 +977,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 130,
+          "cost": 125,
           "label": "1 model"
         }
       ],
@@ -1116,13 +1116,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 130
+            "cost": 125
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 130,
+            "cost": 125,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1925,12 +1925,12 @@
       "points": [
         {
           "models": 2,
-          "cost": 110,
+          "cost": 100,
           "label": "2 models"
         },
         {
           "models": 1,
-          "cost": 65,
+          "cost": 60,
           "label": "1 model"
         }
       ],
@@ -2152,24 +2152,24 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 65
+            "cost": 60
           },
           {
             "models": 2,
-            "cost": 110
+            "cost": 100
           }
         ],
         "prices": [
           {
             "models": 2,
-            "cost": 110,
+            "cost": 100,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 1,
-            "cost": 65,
+            "cost": 60,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3145,6 +3145,12 @@
             "timing": null
           },
           {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
             "name": "Resurrection Orb",
             "text": "",
             "kind": "wargear",
@@ -3331,7 +3337,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 70,
+          "cost": 60,
           "label": "1 model"
         }
       ],
@@ -3481,13 +3487,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 70
+            "cost": 60
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 70,
+            "cost": 60,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4596,7 +4602,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 75,
+          "cost": 65,
           "label": "1 model"
         }
       ],
@@ -4763,13 +4769,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 75
+            "cost": 65
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 75,
+            "cost": 65,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4981,7 +4987,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 75,
+          "cost": 65,
           "label": "1 model"
         }
       ],
@@ -5114,13 +5120,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 75
+            "cost": 65
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 75,
+            "cost": 65,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5360,7 +5366,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 130,
+          "cost": 120,
           "label": "10 models"
         },
         {
@@ -5522,13 +5528,13 @@
           },
           {
             "models": 10,
-            "cost": 130
+            "cost": 120
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 130,
+            "cost": 120,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5714,20 +5720,6 @@
             "timing": null
           },
           {
-            "name": "Grand Strategist",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": null,
-              "when": [
-                {
-                  "turn": "your",
-                  "phase": "command"
-                }
-              ]
-            }
-          },
-          {
             "name": "Lord of the Storm",
             "text": "",
             "kind": "other",
@@ -5739,6 +5731,21 @@
                   "phase": "command"
                 }
               ]
+            }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
             }
           }
         ],
@@ -6516,6 +6523,18 @@
             "timing": null
           },
           {
+            "name": "Nanoscarab Amulet",
+            "text": "",
+            "kind": "wargear",
+            "timing": null,
+            "modifiers": [
+              {
+                "kind": "ability",
+                "name": "Feel No Pain 5+"
+              }
+            ]
+          },
+          {
             "name": "Resurrection Orb",
             "text": "",
             "kind": "wargear",
@@ -6528,18 +6547,6 @@
                 }
               ]
             }
-          },
-          {
-            "name": "Nanoscarab Amulet",
-            "text": "",
-            "kind": "wargear",
-            "timing": null,
-            "modifiers": [
-              {
-                "kind": "ability",
-                "name": "Feel No Pain 5+"
-              }
-            ]
           }
         ],
         "transport": "",
@@ -7265,12 +7272,12 @@
       "points": [
         {
           "models": 20,
-          "cost": 190,
+          "cost": 180,
           "label": "20 models"
         },
         {
           "models": 10,
-          "cost": 85,
+          "cost": 80,
           "label": "10 models"
         }
       ],
@@ -7423,24 +7430,24 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 85
+            "cost": 80
           },
           {
             "models": 20,
-            "cost": 190
+            "cost": 180
           }
         ],
         "prices": [
           {
             "models": 20,
-            "cost": 190,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 10,
-            "cost": 85,
+            "cost": 80,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8740,19 +8747,25 @@
             "timing": null
           },
           {
-            "name": "My Will Be Done",
+            "name": "Implacable Resilience",
+            "text": "",
+            "kind": "other",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
               "once_per": "round",
               "when": []
             }
-          },
-          {
-            "name": "Implacable Resilience",
-            "text": "",
-            "kind": "other",
-            "timing": null
           },
           {
             "name": "Resurrection Orb",
@@ -9020,19 +9033,25 @@
             "timing": null
           },
           {
-            "name": "My Will Be Done",
+            "name": "Translocation Shroud",
+            "text": "",
+            "kind": "other",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
               "once_per": "round",
               "when": []
             }
-          },
-          {
-            "name": "Translocation Shroud",
-            "text": "",
-            "kind": "other",
-            "timing": null
           },
           {
             "name": "Resurrection Orb",
@@ -11118,6 +11137,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -12032,6 +12057,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -14955,7 +14986,8 @@
         "Towering",
         "Gauss Pylon",
         "Titanic",
-        "Fortification"
+        "Fortification",
+        "Frame"
       ],
       "points": [
         {
@@ -15078,7 +15110,8 @@
           "Towering",
           "Gauss Pylon",
           "Titanic",
-          "Fortification"
+          "Fortification",
+          "Frame"
         ],
         "factions": [
           "Necrons"
@@ -15432,10 +15465,14 @@
   "rules": {
     "faction": "necrons",
     "name": "Necrons",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Reanimation Protocols",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -16029,6 +16066,15 @@
                 "weapons": "all",
                 "stat": "s",
                 "change": 2
+              },
+              {
+                "who": {
+                  "with": [
+                    "Nekrosor Ammentar"
+                  ]
+                },
+                "kind": "ability",
+                "name": "Strategic Commander"
               }
             ]
           }
@@ -16298,7 +16344,29 @@
         "rules": [
           {
             "name": "Annihilation Protocol",
-            "text": ""
+            "text": "",
+            "modifiers": [
+              {
+                "who": {
+                  "with": [
+                    "Destroyer Cult",
+                    "Flayed Ones"
+                  ],
+                  "units": true
+                },
+                "kind": "unit_reroll",
+                "roll": "charge"
+              },
+              {
+                "who": {
+                  "with": [
+                    "Nekrosor Ammentar"
+                  ]
+                },
+                "kind": "ability",
+                "name": "Strategic Commander"
+              }
+            ]
           }
         ],
         "enhancements": [

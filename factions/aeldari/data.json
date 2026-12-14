@@ -23,7 +23,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 135,
+          "cost": 125,
           "label": "1 model"
         }
       ],
@@ -169,13 +169,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 135
+            "cost": 125
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 135,
+            "cost": 125,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -548,19 +548,25 @@
             "timing": null
           },
           {
-            "name": "Path of Command",
+            "name": "Aspect Training",
+            "text": "",
+            "kind": "special",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
               "once_per": "round",
               "when": []
             }
-          },
-          {
-            "name": "Aspect Training",
-            "text": "",
-            "kind": "special",
-            "timing": null
           }
         ],
         "transport": "",
@@ -1152,7 +1158,13 @@
             "timing": null
           },
           {
-            "name": "Path of Command",
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
@@ -1972,7 +1984,7 @@
         },
         {
           "models": 5,
-          "cost": 75,
+          "cost": 70,
           "label": "5 models"
         }
       ],
@@ -2441,7 +2453,7 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 75
+            "cost": 70
           },
           {
             "models": 10,
@@ -2458,7 +2470,7 @@
           },
           {
             "models": 5,
-            "cost": 75,
+            "cost": 70,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3476,7 +3488,7 @@
         },
         {
           "models": 10,
-          "cost": 140,
+          "cost": 125,
           "label": "10 models"
         }
       ],
@@ -4173,7 +4185,7 @@
           },
           {
             "models": 10,
-            "cost": 140
+            "cost": 125
           }
         ],
         "prices": [
@@ -4186,7 +4198,7 @@
           },
           {
             "models": 10,
-            "cost": 140,
+            "cost": 125,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4640,7 +4652,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 160,
+          "cost": 145,
           "label": "1 model"
         }
       ],
@@ -4814,13 +4826,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 160
+            "cost": 145
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 160,
+            "cost": 145,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5549,7 +5561,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 65,
+          "cost": 60,
           "label": "1 model"
         }
       ],
@@ -5701,13 +5713,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 65
+            "cost": 60
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 65,
+            "cost": 60,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6635,7 +6647,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 120,
+          "cost": 110,
           "label": "1 model"
         }
       ],
@@ -6743,20 +6755,6 @@
             "timing": null
           },
           {
-            "name": "Diviner of Futures",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": null,
-              "when": [
-                {
-                  "turn": "your",
-                  "phase": "command"
-                }
-              ]
-            }
-          },
-          {
             "name": "Doom",
             "text": "",
             "kind": "other",
@@ -6768,6 +6766,21 @@
                   "phase": "movement"
                 }
               ]
+            }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
             }
           }
         ],
@@ -6815,13 +6828,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 120
+            "cost": 110
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 120,
+            "cost": 110,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7939,10 +7952,18 @@
           "Ynnari"
         ],
         "leads": [
+          "Warlock Skyrunners",
           "Windriders"
         ],
         "supports": [],
         "attaches": [
+          {
+            "type": "leader",
+            "target": "Warlock Skyrunners",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          },
           {
             "type": "leader",
             "target": "Windriders",
@@ -8557,7 +8578,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 150,
+          "cost": 140,
           "label": "1 model"
         }
       ],
@@ -8755,18 +8776,22 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 150
+            "cost": 140
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 150,
+            "cost": 140,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
+        "extra_cost": {
+          "cost": 10,
+          "after": 2
+        },
         "loadout": [
           "Prism cannon",
           "Twin shuriken catapult",
@@ -9478,7 +9503,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 155,
+          "cost": 140,
           "label": "1 model"
         }
       ],
@@ -9585,13 +9610,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 155
+            "cost": 140
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 155,
+            "cost": 140,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -10995,7 +11020,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 100,
+          "cost": 90,
           "label": "1 model"
         }
       ],
@@ -11142,13 +11167,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 100
+            "cost": 90
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 100,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -11190,7 +11215,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 165,
+          "cost": 155,
           "label": "1 model"
         }
       ],
@@ -11386,13 +11411,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 165
+            "cost": 155
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 165,
+            "cost": 155,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -12314,6 +12339,12 @@
             "name": "Prince of Corsairs",
             "text": "",
             "kind": "other",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -14005,7 +14036,7 @@
         },
         {
           "models": 3,
-          "cost": 90,
+          "cost": 85,
           "label": "3 models"
         }
       ],
@@ -14169,7 +14200,7 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 90
+            "cost": 85
           },
           {
             "models": 6,
@@ -14186,7 +14217,7 @@
           },
           {
             "models": 3,
-            "cost": 90,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -14234,12 +14265,12 @@
       "points": [
         {
           "models": 4,
-          "cost": 180,
+          "cost": 160,
           "label": "4 models"
         },
         {
           "models": 2,
-          "cost": 90,
+          "cost": 80,
           "label": "2 models"
         }
       ],
@@ -14467,24 +14498,24 @@
         "sizes": [
           {
             "models": 2,
-            "cost": 90
+            "cost": 80
           },
           {
             "models": 4,
-            "cost": 180
+            "cost": 160
           }
         ],
         "prices": [
           {
             "models": 4,
-            "cost": 180,
+            "cost": 160,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 2,
-            "cost": 90,
+            "cost": 80,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -14597,7 +14628,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 105,
+          "cost": 95,
           "label": "1 model"
         }
       ],
@@ -14739,13 +14770,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 105
+            "cost": 95
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 105,
+            "cost": 95,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -15104,7 +15135,7 @@
               "once_per": null,
               "when": [
                 {
-                  "turn": "opponents",
+                  "turn": "your",
                   "phase": "shooting"
                 }
               ]
@@ -15310,6 +15341,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Acrobatic Escape",
+            "text": "",
+            "kind": "other",
+            "timing": null
           }
         ],
         "transport": "",
@@ -16106,12 +16143,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 145,
+          "cost": 130,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 75,
+          "cost": 70,
           "label": "5 models"
         }
       ],
@@ -16416,24 +16453,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 75
+            "cost": 70
           },
           {
             "models": 10,
-            "cost": 145
+            "cost": 130
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 145,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 75,
+            "cost": 70,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -16589,7 +16626,7 @@
         },
         {
           "models": 5,
-          "cost": 95,
+          "cost": 90,
           "label": "5 models"
         }
       ],
@@ -16919,7 +16956,7 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 95
+            "cost": 90
           },
           {
             "models": 10,
@@ -16936,7 +16973,7 @@
           },
           {
             "models": 5,
-            "cost": 95,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -17562,22 +17599,22 @@
       "points": [
         {
           "models": 12,
-          "cost": 205,
+          "cost": 180,
           "label": "12 models"
         },
         {
           "models": 11,
-          "cost": 190,
+          "cost": 175,
           "label": "11 models"
         },
         {
           "models": 6,
-          "cost": 100,
+          "cost": 90,
           "label": "6 models"
         },
         {
           "models": 5,
-          "cost": 85,
+          "cost": 75,
           "label": "5 models"
         }
       ],
@@ -17930,46 +17967,46 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 85
+            "cost": 75
           },
           {
             "models": 6,
-            "cost": 100
+            "cost": 90
           },
           {
             "models": 11,
-            "cost": 190
+            "cost": 175
           },
           {
             "models": 12,
-            "cost": 205
+            "cost": 180
           }
         ],
         "prices": [
           {
             "models": 12,
-            "cost": 205,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 11,
-            "cost": 190,
+            "cost": 175,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 6,
-            "cost": 100,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 85,
+            "cost": 75,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -18777,7 +18814,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 115,
+          "cost": 105,
           "label": "1 model"
         }
       ],
@@ -18981,13 +19018,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 115
+            "cost": 105
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 115,
+            "cost": 105,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -20903,12 +20940,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 200,
+          "cost": 190,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 105,
+          "cost": 100,
           "label": "5 models"
         }
       ],
@@ -21246,24 +21283,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 105
+            "cost": 100
           },
           {
             "models": 10,
-            "cost": 200
+            "cost": 190
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 200,
+            "cost": 190,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 105,
+            "cost": 100,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -22882,11 +22919,11 @@
               {
                 "name": "Heavy wraithcannon",
                 "range": "36\"",
-                "a": "D3",
+                "a": "2",
                 "skill": "3+",
                 "s": "20",
                 "ap": "-4",
-                "d": "2D6",
+                "d": "D6+4",
                 "keywords": [
                   "Devastating Wounds"
                 ]
@@ -22916,13 +22953,13 @@
               {
                 "name": "Suncannon",
                 "range": "48\"",
-                "a": "D6+4",
+                "a": "8",
                 "skill": "3+",
                 "s": "10",
                 "ap": "-3",
                 "d": "3",
                 "keywords": [
-                  "Blast"
+                  "Blast 2"
                 ]
               }
             ]
@@ -22997,12 +23034,6 @@
             "timing": null
           },
           {
-            "name": "Point‐blank Devastation",
-            "text": "",
-            "kind": "other",
-            "timing": null
-          },
-          {
             "name": "Scattershield",
             "text": "",
             "kind": "wargear",
@@ -23019,6 +23050,12 @@
             "name": "Damaged: 1-6 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Relentless Fusillade",
+            "text": "",
+            "kind": "other",
             "timing": null
           }
         ],
@@ -23359,11 +23396,11 @@
               {
                 "name": "Heavy wraithcannon",
                 "range": "36\"",
-                "a": "D3",
+                "a": "2",
                 "skill": "3+",
                 "s": "20",
                 "ap": "-4",
-                "d": "2D6",
+                "d": "D6+4",
                 "keywords": [
                   "Devastating Wounds"
                 ]
@@ -23425,24 +23462,17 @@
             "name": "Titanic ghostglaive",
             "profiles": [
               {
-                "name": "Titanic ghostglaive – Sweep",
+                "name": "Titanic ghostglaive",
                 "range": "Melee",
-                "a": "15",
+                "a": "8",
                 "skill": "3+",
-                "s": "8",
-                "ap": "-2",
-                "d": "2",
-                "keywords": []
-              },
-              {
-                "name": "Titanic ghostglaive – Strike",
-                "range": "Melee",
-                "a": "5",
-                "skill": "3+",
-                "s": "16",
+                "s": "14",
                 "ap": "-3",
-                "d": "6",
-                "keywords": []
+                "d": "5",
+                "keywords": [
+                  "CLEAVE 2",
+                  "DEVASTATING WOUNDS"
+                ]
               }
             ]
           }
@@ -24403,19 +24433,19 @@
             "timing": null
           },
           {
-            "name": "Reborn Mastermind",
+            "name": "Shadow Field",
+            "text": "",
+            "kind": "wargear",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
               "once_per": "round",
               "when": []
             }
-          },
-          {
-            "name": "Shadow Field",
-            "text": "",
-            "kind": "wargear",
-            "timing": null
           }
         ],
         "transport": "",
@@ -24634,7 +24664,7 @@
                 "a": "6",
                 "skill": "3+",
                 "s": "4",
-                "ap": "-1",
+                "ap": "-2",
                 "d": "1",
                 "keywords": [
                   "Twin-linked"
@@ -24643,9 +24673,9 @@
               {
                 "name": "Demiklaives – Single blade",
                 "range": "Melee",
-                "a": "3",
+                "a": "4",
                 "skill": "3+",
-                "s": "4",
+                "s": "5",
                 "ap": "-2",
                 "d": "2",
                 "keywords": []
@@ -24660,7 +24690,7 @@
                 "range": "Melee",
                 "a": "3",
                 "skill": "3+",
-                "s": "4",
+                "s": "5",
                 "ap": "-2",
                 "d": "2",
                 "keywords": []
@@ -35069,7 +35099,7 @@
   "rules": {
     "faction": "aeldari",
     "name": "Asuryani",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Battle Focus",
@@ -35077,6 +35107,10 @@
       },
       {
         "name": "Disparate Paths",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -36468,7 +36502,7 @@
           },
           {
             "name": "Parting the Veil",
-            "cp": 2,
+            "cp": 1,
             "type": "Strategic Ploy",
             "turn": "either",
             "phases": [
