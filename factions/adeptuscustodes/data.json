@@ -853,7 +853,7 @@
       "points": [
         {
           "models": 3,
-          "cost": 285,
+          "cost": 270,
           "label": "3 models"
         }
       ],
@@ -967,13 +967,13 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 285
+            "cost": 270
           }
         ],
         "prices": [
           {
             "models": 3,
-            "cost": 285,
+            "cost": 270,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1019,7 +1019,7 @@
       "points": [
         {
           "models": 3,
-          "cost": 275,
+          "cost": 260,
           "label": "3 models"
         }
       ],
@@ -1189,13 +1189,13 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 275
+            "cost": 260
           }
         ],
         "prices": [
           {
             "models": 3,
-            "cost": 275,
+            "cost": 260,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1472,7 +1472,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 175,
+          "cost": 165,
           "label": "1 model"
         }
       ],
@@ -1651,13 +1651,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 175
+            "cost": 165
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 175,
+            "cost": 165,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2610,7 +2610,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 220,
+          "cost": 230,
           "label": "1 model"
         }
       ],
@@ -2738,13 +2738,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 220
+            "cost": 230
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 220,
+            "cost": 230,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2791,7 +2791,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 225,
+          "cost": 210,
           "label": "1 model"
         }
       ],
@@ -3016,13 +3016,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 225
+            "cost": 210
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 225,
+            "cost": 210,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3105,7 +3105,7 @@
       "points": [
         {
           "models": 3,
-          "cost": 240,
+          "cost": 230,
           "label": "3 models"
         }
       ],
@@ -3268,13 +3268,13 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 240
+            "cost": 230
           }
         ],
         "prices": [
           {
             "models": 3,
-            "cost": 240,
+            "cost": 230,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3675,12 +3675,12 @@
       "points": [
         {
           "models": 3,
-          "cost": 295,
+          "cost": 285,
           "label": "3 models"
         },
         {
           "models": 2,
-          "cost": 200,
+          "cost": 190,
           "label": "2 models"
         }
       ],
@@ -3908,24 +3908,24 @@
         "sizes": [
           {
             "models": 2,
-            "cost": 200
+            "cost": 190
           },
           {
             "models": 3,
-            "cost": 295
+            "cost": 285
           }
         ],
         "prices": [
           {
             "models": 3,
-            "cost": 295,
+            "cost": 285,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 2,
-            "cost": 200,
+            "cost": 190,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3933,7 +3933,7 @@
         ],
         "extra_cost": {
           "cost": 30,
-          "after": 1
+          "after": 2
         },
         "loadout": [
           "Guardian Spear"
@@ -4034,7 +4034,7 @@
       "points": [
         {
           "models": 2,
-          "cost": 260,
+          "cost": 250,
           "label": "2 models"
         }
       ],
@@ -4262,21 +4262,21 @@
         "sizes": [
           {
             "models": 2,
-            "cost": 260
+            "cost": 250
           }
         ],
         "prices": [
           {
             "models": 2,
-            "cost": 260,
+            "cost": 250,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
         "extra_cost": {
-          "cost": 20,
-          "after": 1
+          "cost": 30,
+          "after": 2
         },
         "loadout": [
           "Lastrum Bolt Cannon",
@@ -4965,7 +4965,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 135,
+          "cost": 125,
           "label": "1 model"
         }
       ],
@@ -5143,18 +5143,22 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 135
+            "cost": 125
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 135,
+            "cost": 125,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
+        "extra_cost": {
+          "cost": 10,
+          "after": 2
+        },
         "loadout": [
           "Armoured Hull",
           "Twin Arachnus Blaze Cannon"
@@ -5618,7 +5622,7 @@
       "points": [
         {
           "models": 3,
-          "cost": 240,
+          "cost": 230,
           "label": "3 models"
         }
       ],
@@ -5788,13 +5792,13 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 240
+            "cost": 230
           }
         ],
         "prices": [
           {
             "models": 3,
-            "cost": 240,
+            "cost": 230,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6266,7 +6270,7 @@
           "Pyrithite Spear"
         ],
         "wargear_costs": {
-          "Praesidium Shield": 25
+          "Praesidium Shield": 35
         },
         "model_types": [
           {
@@ -6383,7 +6387,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 185,
+          "cost": 175,
           "label": "1 model"
         }
       ],
@@ -6645,13 +6649,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 185
+            "cost": 175
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 185,
+            "cost": 175,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7038,7 +7042,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 280,
+          "cost": 290,
           "label": "1 model"
         }
       ],
@@ -7345,13 +7349,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 280
+            "cost": 290
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 280,
+            "cost": 290,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7359,7 +7363,7 @@
         ],
         "extra_cost": {
           "cost": 30,
-          "after": 1
+          "after": 2
         },
         "loadout": [
           "Dual Caestus Fists",
@@ -7499,7 +7503,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 265,
+          "cost": 280,
           "label": "1 model"
         }
       ],
@@ -7733,13 +7737,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 265
+            "cost": 280
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 265,
+            "cost": 280,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8028,7 +8032,7 @@
       "points": [
         {
           "models": 3,
-          "cost": 255,
+          "cost": 230,
           "label": "3 models"
         }
       ],
@@ -8186,13 +8190,13 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 255
+            "cost": 230
           }
         ],
         "prices": [
           {
             "models": 3,
-            "cost": 255,
+            "cost": 230,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -9276,7 +9280,7 @@
         ],
         "extra_cost": {
           "cost": 20,
-          "after": 1
+          "after": 2
         },
         "loadout": [
           "Interceptor Lance",
@@ -9730,7 +9734,7 @@
   "rules": {
     "faction": "adeptuscustodes",
     "name": "Adeptus Custodes",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Martial Ka’tah",
@@ -10246,7 +10250,7 @@
           },
           {
             "name": "Augury Uplink (one per army) (Upgrade)",
-            "points": 30,
+            "points": 40,
             "text": "",
             "targets": [
               "adeptus custodes dreadnought"
@@ -10727,7 +10731,7 @@
           },
           {
             "name": "Superior Creation",
-            "points": 30,
+            "points": 35,
             "text": "",
             "targets": [
               "adeptus custodes infantry"
