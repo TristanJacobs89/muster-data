@@ -1,7 +1,7 @@
 {
   "data_version": 1060,
   "schema": 58,
-  "sha": "aaad39405193b160be0cb4def679ad93a9f32526",
+  "sha": "01a9e1fe37546aacfde91392cf9d0a1c8249fe7b",
   "date": "2026-12-14",
   "factions": [
     {
@@ -211,8 +211,8 @@
   ],
   "upstream": {
     "source": "wahapedia",
-    "updated": "2026-11-12 23:45:38",
-    "sha": "aaad39405193b160be0cb4def679ad93a9f32526"
+    "updated": "2026-12-12 23:11:07",
+    "sha": "01a9e1fe37546aacfde91392cf9d0a1c8249fe7b"
   },
-  "bundle": "1060-6371504b293f"
+  "bundle": "1060-97febb93d496"
 }
