@@ -184,7 +184,6 @@
   "adeptuscustodes/datasheets/bd2c124e-0e0c-5098-9320-97ec5716ecae/composition/0": "1 Coronus Grav-carrier",
   "adeptuscustodes/datasheets/bd2c124e-0e0c-5098-9320-97ec5716ecae/data/abilities/Assault Vehicle/text": "Your Movement phase, when this unit ends an advance move\nUnits embarked within this unit may make a shock disembark move",
   "adeptuscustodes/datasheets/bd2c124e-0e0c-5098-9320-97ec5716ecae/data/abilities/Repulsor Suspensor Technology (Once per phase, per unit)/text": "Timing: opponent's Shooting phase, after an enemy unit has shot\nCondition: this unit lost a wound from those attacks, and is unengaged\nResult: this unit may make a normal move of up to 1D6\"",
-  "adeptuscustodes/datasheets/bd2c124e-0e0c-5098-9320-97ec5716ecae/data/abilities/TRANSPORT/text": "Transport: 8 ADEPTUS CUSTODES INFANTRY models\nNot transportable: JUMP PACK models",
   "adeptuscustodes/datasheets/bd2c124e-0e0c-5098-9320-97ec5716ecae/data/transport": "Transport: 8 Adeptus Custodes Infantry models. It cannot transport Jump Pack models",
   "adeptuscustodes/datasheets/bd2c124e-0e0c-5098-9320-97ec5716ecae/data/wargear_options/0/choices/0/text": "1 Twin Neutronium Cascade Projectors",
   "adeptuscustodes/datasheets/bd2c124e-0e0c-5098-9320-97ec5716ecae/data/wargear_options/0/heading": "This model: Twin Lastrum Bolt Cannon → 1 Twin Neutronium Cascade Projectors",

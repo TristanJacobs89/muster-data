@@ -23466,7 +23466,7 @@
                   ]
                 },
                 "kind": "ability",
-                "name": "Intraneural Biotech"
+                "name": "Introneural Biotech"
               },
               {
                 "who": {
@@ -23517,7 +23517,7 @@
             "excludes": []
           },
           {
-            "name": "Intraneural Biotech",
+            "name": "Introneural Biotech",
             "points": 15,
             "text": "",
             "targets": [
@@ -23568,7 +23568,7 @@
           },
           {
             "datasheet": "Eversor Assassin",
-            "enhancement": "Intraneural Biotech",
+            "enhancement": "Introneural Biotech",
             "counts_toward_limit": false,
             "once_per_army": false
           },
