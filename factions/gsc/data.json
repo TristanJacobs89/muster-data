@@ -18,12 +18,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 280,
+          "cost": 300,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 140,
+          "cost": 150,
           "label": "5 models"
         }
       ],
@@ -60,12 +60,14 @@
               {
                 "name": "Aberrant weapons",
                 "range": "Melee",
-                "a": "3",
+                "a": "4",
                 "skill": "3+",
                 "s": "7",
                 "ap": "-2",
                 "d": "2",
-                "keywords": []
+                "keywords": [
+                  "Lance"
+                ]
               }
             ]
           }
@@ -118,24 +120,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 140
+            "cost": 150
           },
           {
             "models": 10,
-            "cost": 280
+            "cost": 300
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 280,
+            "cost": 300,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 140,
+            "cost": 150,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -186,7 +188,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 85,
+          "cost": 95,
           "label": "1 model"
         }
       ],
@@ -227,8 +229,10 @@
                 "skill": "3+",
                 "s": "12",
                 "ap": "-2",
-                "d": "D6+1",
-                "keywords": []
+                "d": "D3+3",
+                "keywords": [
+                  "Lance"
+                ]
               }
             ]
           }
@@ -298,13 +302,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 85
+            "cost": 95
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 85,
+            "cost": 95,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -608,7 +612,15 @@
             "name": "Survey Augur",
             "text": "",
             "kind": "wargear",
-            "timing": null
+            "timing": {
+              "once_per": null,
+              "when": [
+                {
+                  "turn": "your",
+                  "phase": "shooting"
+                }
+              ]
+            }
           },
           {
             "name": "Spotter",
@@ -976,13 +988,13 @@
               {
                 "name": "Heavy mining tool",
                 "range": "Melee",
-                "a": "2",
+                "a": "3",
                 "skill": "3+",
                 "s": "5",
                 "ap": "-2",
                 "d": "3",
                 "keywords": [
-                  "Anti-vehicle 4+"
+                  "Anti-monster/vehicle 4+"
                 ]
               }
             ]
@@ -1013,7 +1025,9 @@
                 "s": "5",
                 "ap": "-2",
                 "d": "1",
-                "keywords": []
+                "keywords": [
+                  "Anti-monster/vehicle 4+"
+                ]
               }
             ]
           }
@@ -2587,12 +2601,6 @@
             "timing": null
           },
           {
-            "name": "Leader",
-            "text": "",
-            "kind": "core",
-            "timing": null
-          },
-          {
             "name": "Bio‐horror Disruption",
             "text": "",
             "kind": "other",
@@ -2619,6 +2627,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Support",
+            "text": "",
+            "kind": "core",
+            "timing": null
           }
         ],
         "transport": "",
@@ -2634,38 +2648,38 @@
         "factions": [
           "Genestealer Cults"
         ],
-        "leads": [
-          "Acolyte Hybrids with Autopistols",
+        "leads": [],
+        "supports": [
           "Acolyte Hybrids with Hand Flamers",
-          "Hybrid Metamorphs",
-          "Neophyte Hybrids"
+          "Acolyte Hybrids with Autopistols",
+          "Neophyte Hybrids",
+          "Hybrid Metamorphs"
         ],
-        "supports": [],
         "attaches": [
           {
-            "type": "leader",
-            "target": "Acolyte Hybrids with Autopistols",
-            "requires_detachment": null,
-            "requires_keyword": null,
-            "excludes_detachment": null
-          },
-          {
-            "type": "leader",
+            "type": "support",
             "target": "Acolyte Hybrids with Hand Flamers",
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
           },
           {
-            "type": "leader",
-            "target": "Hybrid Metamorphs",
+            "type": "support",
+            "target": "Acolyte Hybrids with Autopistols",
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
           },
           {
-            "type": "leader",
+            "type": "support",
             "target": "Neophyte Hybrids",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          },
+          {
+            "type": "support",
+            "target": "Hybrid Metamorphs",
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
@@ -3385,16 +3399,19 @@
             "timing": null
           },
           {
-            "name": "Grinding Line-breaker",
-            "text": "",
-            "kind": "other",
-            "timing": null
-          },
-          {
             "name": "Damaged: 1-3 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Grinding Line-breaker (Once per phase, per unit)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "phase",
+              "when": []
+            }
           }
         ],
         "transport": "",
@@ -5875,15 +5892,6 @@
             "timing": null
           },
           {
-            "name": "Battlefield Analysis",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": "round",
-              "when": []
-            }
-          },
-          {
             "name": "Cult Infiltration",
             "text": "",
             "kind": "other",
@@ -5895,6 +5903,15 @@
                   "phase": "command"
                 }
               ]
+            }
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
             }
           }
         ],
@@ -6005,7 +6022,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 80,
+          "cost": 85,
           "label": "1 model"
         }
       ],
@@ -6052,7 +6069,7 @@
                 "skill": "2+",
                 "s": "6",
                 "ap": "-2",
-                "d": "2",
+                "d": "3",
                 "keywords": [
                   "Twin-linked",
                   "Devastating Wounds"
@@ -6127,6 +6144,12 @@
             "text": "",
             "kind": "special",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -6163,13 +6186,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 80
+            "cost": 85
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 80,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6210,7 +6233,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 60,
+          "cost": 75,
           "label": "1 model"
         }
       ],
@@ -6321,10 +6344,9 @@
             "modifiers": [
               {
                 "who": "leading",
-                "kind": "roll",
+                "kind": "reroll",
                 "weapons": "all",
-                "roll": "hit",
-                "change": 1
+                "roll": "hit"
               }
             ]
           },
@@ -6332,6 +6354,12 @@
             "name": "Decoys and Misdirection",
             "text": "",
             "kind": "other",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -6392,13 +6420,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 60
+            "cost": 75
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 60,
+            "cost": 75,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6442,12 +6470,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 140,
+          "cost": 150,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 75,
+          "cost": 80,
           "label": "5 models"
         }
       ],
@@ -6488,7 +6516,7 @@
                 "range": "Melee",
                 "a": "4",
                 "skill": "2+",
-                "s": "4",
+                "s": "6",
                 "ap": "-2",
                 "d": "1",
                 "keywords": []
@@ -6544,24 +6572,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 75
+            "cost": 80
           },
           {
             "models": 10,
-            "cost": 140
+            "cost": 150
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 140,
+            "cost": 150,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 75,
+            "cost": 80,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7273,10 +7301,14 @@
   "rules": {
     "faction": "gsc",
     "name": "Genestealer Cults",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Cult Ambush",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -7936,7 +7968,7 @@
             "units": {
               "targets": [
                 "genestealer cults mounted",
-                "genestealer cults vehicle"
+                "vehicle"
               ],
               "excludes": []
             }
@@ -8796,7 +8828,7 @@
           },
           {
             "name": "Primed and Readied",
-            "cp": 2,
+            "cp": 1,
             "type": "Battle Tactic",
             "turn": "either",
             "phases": [
