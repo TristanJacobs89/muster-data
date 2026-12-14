@@ -18997,7 +18997,7 @@
             "timing": null
           },
           {
-            "name": "Warp Rift Firepower (Once per battle, per unit)",
+            "name": "Warp Rift Firepower",
             "text": "",
             "kind": "other",
             "timing": {

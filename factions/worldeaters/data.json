@@ -5477,7 +5477,7 @@
             "timing": null
           },
           {
-            "name": "Frenzy (Once per turn, per unit)",
+            "name": "Frenzy",
             "text": "",
             "kind": "other",
             "timing": {

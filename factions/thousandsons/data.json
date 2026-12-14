@@ -13294,9 +13294,7 @@
         "dispositions": [
           "Reconnaissance"
         ],
-        "unique": [
-          "Mutant"
-        ],
+        "unique": [],
         "rules": [
           {
             "name": "All-seeing Mutant Hordes",
@@ -13437,7 +13435,9 @@
         "dispositions": [
           "Priority Assets"
         ],
-        "unique": [],
+        "unique": [
+          "Rubricae"
+        ],
         "rules": [
           {
             "name": "Sorcerous Invigoration",
@@ -14257,9 +14257,7 @@
         "dispositions": [
           "Purge the Foe"
         ],
-        "unique": [
-          "Mutant"
-        ],
+        "unique": [],
         "rules": [
           {
             "name": "Warpmeld Sacrifice",
@@ -14491,7 +14489,9 @@
         "dispositions": [
           "Take and Hold"
         ],
-        "unique": [],
+        "unique": [
+          "Rubricae"
+        ],
         "rules": [
           {
             "name": "All is Dust",
