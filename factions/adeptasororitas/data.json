@@ -978,8 +978,8 @@
                 "range": "24\"",
                 "a": "1",
                 "skill": "4+",
-                "s": "4",
-                "ap": "0",
+                "s": "5",
+                "ap": "-1",
                 "d": "1",
                 "keywords": [
                   "Rapid Fire 1",
@@ -1991,15 +1991,6 @@
             "timing": null
           },
           {
-            "name": "Sacred Command",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": "round",
-              "when": []
-            }
-          },
-          {
             "name": "The Emperor’s Grace",
             "text": "",
             "kind": "other",
@@ -2031,6 +2022,21 @@
             "text": "",
             "kind": "wargear",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
+            }
           }
         ],
         "transport": "",
@@ -2538,12 +2544,6 @@
             "timing": null
           },
           {
-            "name": "Sacred Command",
-            "text": "",
-            "kind": "other",
-            "timing": null
-          },
-          {
             "name": "Divine Deliverance",
             "text": "",
             "kind": "other",
@@ -2555,6 +2555,21 @@
                   "phase": "fight"
                 }
               ]
+            }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
             }
           }
         ],
@@ -2705,7 +2720,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 165,
+          "cost": 175,
           "label": "1 model"
         }
       ],
@@ -2998,13 +3013,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 165
+            "cost": 175
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 165,
+            "cost": 175,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3590,6 +3605,10 @@
             "detachment": null
           }
         ],
+        "extra_cost": {
+          "cost": 10,
+          "after": 2
+        },
         "loadout": [
           "Condemnor bolt pistol",
           "Null mace"
@@ -4614,7 +4633,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 40,
+          "cost": 30,
           "label": "1 model"
         }
       ],
@@ -4798,13 +4817,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 40
+            "cost": 30
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 40,
+            "cost": 30,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4848,7 +4867,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 45,
+          "cost": 35,
           "label": "1 model"
         }
       ],
@@ -5025,13 +5044,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 45
+            "cost": 35
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 45,
+            "cost": 35,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5074,7 +5093,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 90,
+          "cost": 100,
           "label": "10 models"
         }
       ],
@@ -5480,8 +5499,8 @@
                 "range": "24\"",
                 "a": "1",
                 "skill": "4+",
-                "s": "4",
-                "ap": "0",
+                "s": "5",
+                "ap": "-1",
                 "d": "1",
                 "keywords": [
                   "Rapid Fire 1",
@@ -5676,13 +5695,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 90
+            "cost": 100
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 90,
+            "cost": 100,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5981,7 +6000,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 175,
+          "cost": 180,
           "label": "1 model"
         }
       ],
@@ -6226,13 +6245,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 175
+            "cost": 180
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 175,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6591,7 +6610,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 55,
+          "cost": 45,
           "label": "1 model"
         }
       ],
@@ -6792,13 +6811,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 55
+            "cost": 45
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 55,
+            "cost": 45,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6846,7 +6865,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 100,
+          "cost": 110,
           "label": "1 model"
         }
       ],
@@ -7118,13 +7137,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 100
+            "cost": 110
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 100,
+            "cost": 110,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7254,7 +7273,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 135,
+          "cost": 155,
           "label": "1 model"
         }
       ],
@@ -7427,6 +7446,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -7455,13 +7480,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 135
+            "cost": 155
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 135,
+            "cost": 155,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7616,10 +7641,19 @@
             ]
           },
           {
-            "name": "Fiery Conviction",
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
-            "timing": null
+            "timing": {
+              "once_per": "round",
+              "when": []
+            }
           }
         ],
         "transport": "",
@@ -8119,7 +8153,7 @@
       "points": [
         {
           "models": 2,
-          "cost": 130,
+          "cost": 140,
           "label": "2 models"
         },
         {
@@ -8478,13 +8512,13 @@
           },
           {
             "models": 2,
-            "cost": 130
+            "cost": 140
           }
         ],
         "prices": [
           {
             "models": 2,
-            "cost": 130,
+            "cost": 140,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8678,7 +8712,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 215,
+          "cost": 245,
           "label": "1 model"
         }
       ],
@@ -8841,6 +8875,12 @@
             "text": "",
             "kind": "special",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -8878,13 +8918,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 215
+            "cost": 245
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 215,
+            "cost": 245,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -9263,7 +9303,7 @@
       "points": [
         {
           "models": 3,
-          "cost": 165,
+          "cost": 185,
           "label": "3 models"
         }
       ],
@@ -9321,7 +9361,7 @@
             },
             {
               "name": "Multi-melta",
-              "cost": 10
+              "cost": 5
             }
           ],
           "source": 2,
@@ -9588,13 +9628,13 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 165
+            "cost": 185
           }
         ],
         "prices": [
           {
             "models": 3,
-            "cost": 165,
+            "cost": 185,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -9679,7 +9719,7 @@
               },
               {
                 "name": "Multi-melta",
-                "cost": 10
+                "cost": 5
               }
             ],
             "source": 2,
@@ -10118,7 +10158,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 140,
+          "cost": 150,
           "label": "10 models"
         },
         {
@@ -10269,13 +10309,13 @@
           },
           {
             "models": 10,
-            "cost": 140
+            "cost": 150
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 140,
+            "cost": 150,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -10288,6 +10328,10 @@
             "detachment": null
           }
         ],
+        "extra_cost": {
+          "cost": 10,
+          "after": 2
+        },
         "loadout": [
           "Bolt pistol",
           "Neural whips",
@@ -10691,8 +10735,8 @@
                 "range": "24\"",
                 "a": "1",
                 "skill": "4+",
-                "s": "4",
-                "ap": "0",
+                "s": "5",
+                "ap": "-1",
                 "d": "1",
                 "keywords": [
                   "Rapid Fire 1",
@@ -11113,7 +11157,7 @@
       "points": [
         {
           "models": 3,
-          "cost": 135,
+          "cost": 125,
           "label": "3 models"
         }
       ],
@@ -11319,13 +11363,13 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 135
+            "cost": 125
           }
         ],
         "prices": [
           {
             "models": 3,
-            "cost": 135,
+            "cost": 125,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -13454,7 +13498,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 65,
+          "cost": 75,
           "label": "1 model"
         }
       ],
@@ -13631,13 +13675,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 65
+            "cost": 75
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 65,
+            "cost": 75,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -13718,7 +13762,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 245,
+          "cost": 260,
           "label": "1 model"
         }
       ],
@@ -13898,13 +13942,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 245
+            "cost": 260
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 245,
+            "cost": 260,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -15337,10 +15381,14 @@
   "rules": {
     "faction": "adeptasororitas",
     "name": "Adepta Sororitas",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Acts of Faith",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -15800,7 +15848,7 @@
         "enhancements": [
           {
             "name": "Symphonic Payload (Upgrade)",
-            "points": 10,
+            "points": 15,
             "text": "",
             "targets": [
               "exorcist"
