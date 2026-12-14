@@ -18,12 +18,12 @@
       "points": [
         {
           "models": 6,
-          "cost": 180,
+          "cost": 190,
           "label": "6 models"
         },
         {
           "models": 3,
-          "cost": 90,
+          "cost": 95,
           "label": "3 models"
         }
       ],
@@ -220,24 +220,24 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 90
+            "cost": 95
           },
           {
             "models": 6,
-            "cost": 180
+            "cost": 190
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 180,
+            "cost": 190,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 3,
-            "cost": 90,
+            "cost": 95,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -544,8 +544,7 @@
           "Inner Circle Companions",
           "Intercessor Squad",
           "Sternguard Veteran Squad",
-          "Sword Brethren Squad",
-          "Vanguard Veteran Squad"
+          "Sword Brethren Squad"
         ],
         "attaches": [
           {
@@ -628,13 +627,6 @@
           {
             "type": "support",
             "target": "Sword Brethren Squad",
-            "requires_detachment": null,
-            "requires_keyword": null,
-            "excludes_detachment": null
-          },
-          {
-            "type": "support",
-            "target": "Vanguard Veteran Squad",
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
@@ -734,7 +726,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 75,
+          "cost": 95,
           "label": "1 model"
         }
       ],
@@ -917,13 +909,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 75
+            "cost": 95
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 75,
+            "cost": 95,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1105,7 +1097,8 @@
           "Inner Circle Companions",
           "Intercessor Squad",
           "Sternguard Veteran Squad",
-          "Sword Brethren Squad"
+          "Sword Brethren Squad",
+          "Vanguard Veteran Squad"
         ],
         "attaches": [
           {
@@ -1202,6 +1195,13 @@
           {
             "type": "support",
             "target": "Sword Brethren Squad",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          },
+          {
+            "type": "support",
+            "target": "Vanguard Veteran Squad",
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
@@ -1477,12 +1477,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 170,
+          "cost": 160,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 85,
+          "cost": 80,
           "label": "5 models"
         }
       ],
@@ -1787,24 +1787,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 85
+            "cost": 80
           },
           {
             "models": 10,
-            "cost": 170
+            "cost": 160
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 170,
+            "cost": 160,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 85,
+            "cost": 80,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1961,12 +1961,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 190,
+          "cost": 180,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 95,
+          "cost": 90,
           "label": "5 models"
         }
       ],
@@ -2282,24 +2282,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 95
+            "cost": 90
           },
           {
             "models": 10,
-            "cost": 190
+            "cost": 180
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 190,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 95,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3396,12 +3396,12 @@
       "points": [
         {
           "models": 6,
-          "cost": 180,
+          "cost": 190,
           "label": "6 models"
         },
         {
           "models": 3,
-          "cost": 90,
+          "cost": 95,
           "label": "3 models"
         }
       ],
@@ -3610,24 +3610,24 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 90
+            "cost": 95
           },
           {
             "models": 6,
-            "cost": 180
+            "cost": 190
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 180,
+            "cost": 190,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 3,
-            "cost": 90,
+            "cost": 95,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5769,7 +5769,7 @@
           }
         ],
         "transport": "",
-        "base_size": "40mm",
+        "base_size": "50mm",
         "imperial_armour": false,
         "keywords": [
           "Captain",
@@ -8878,7 +8878,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 75,
+          "cost": 85,
           "label": "1 model"
         }
       ],
@@ -9052,18 +9052,22 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 75
+            "cost": 85
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 75,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
+        "extra_cost": {
+          "cost": 10,
+          "after": 2
+        },
         "loadout": [
           "Absolvor Bolt Pistol",
           "Crozius Arcanum",
@@ -9324,20 +9328,17 @@
         "Tacticus",
         "Explosives",
         "Imperium",
-        "Character",
-        "Ancient",
-        "Champion"
+        "Ancient"
       ],
       "points": [
         {
           "models": 4,
-          "cost": 125,
+          "cost": 135,
           "label": "4 models"
         }
       ],
       "unit_types": [
-        "Infantry",
-        "Character"
+        "Infantry"
       ],
       "epic_hero": false,
       "loadout": [
@@ -9494,9 +9495,7 @@
           "Tacticus",
           "Explosives",
           "Imperium",
-          "Character",
-          "Ancient",
-          "Champion"
+          "Ancient"
         ],
         "factions": [
           "Adeptus Astartes"
@@ -9512,13 +9511,13 @@
         "sizes": [
           {
             "models": 4,
-            "cost": 125
+            "cost": 135
           }
         ],
         "prices": [
           {
             "models": 4,
-            "cost": 125,
+            "cost": 135,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -9526,7 +9525,7 @@
         ],
         "extra_cost": {
           "cost": 20,
-          "after": 2
+          "after": 1
         },
         "loadout": [
           "Combat Knife",
@@ -10789,7 +10788,7 @@
             },
             {
               "name": "Las Fusil",
-              "cost": 0
+              "cost": 5
             }
           ],
           "source": 2,
@@ -10831,7 +10830,7 @@
           "options": [
             {
               "name": "Las Fusil",
-              "cost": 0
+              "cost": 5
             }
           ],
           "source": 3,
@@ -11043,6 +11042,10 @@
             "detachment": null
           }
         ],
+        "extra_cost": {
+          "cost": 10,
+          "after": 2
+        },
         "loadout": [
           "Bolt Pistol",
           "Bolt Sniper Rifle",
@@ -11083,7 +11086,7 @@
               },
               {
                 "name": "Las Fusil",
-                "cost": 0
+                "cost": 5
               }
             ],
             "source": 2,
@@ -11125,7 +11128,7 @@
             "options": [
               {
                 "name": "Las Fusil",
-                "cost": 0
+                "cost": 5
               }
             ],
             "source": 3,
@@ -11381,7 +11384,7 @@
         },
         {
           "models": 3,
-          "cost": 100,
+          "cost": 110,
           "label": "3 models"
         }
       ],
@@ -11578,7 +11581,7 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 100
+            "cost": 110
           },
           {
             "models": 6,
@@ -11595,7 +11598,7 @@
           },
           {
             "models": 3,
-            "cost": 100,
+            "cost": 110,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -13999,7 +14002,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 70,
+          "cost": 90,
           "label": "1 model"
         }
       ],
@@ -14017,7 +14020,7 @@
           "options": [
             {
               "name": "Bellicatus Missile Array",
-              "cost": 0
+              "cost": 5
             },
             {
               "name": "Orbital Comms Array",
@@ -14025,7 +14028,7 @@
             },
             {
               "name": "Ironhail Skytalon Array",
-              "cost": 0
+              "cost": 5
             },
             {
               "name": "Shield Dome",
@@ -14380,13 +14383,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 70
+            "cost": 90
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 70,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -14424,7 +14427,7 @@
             "options": [
               {
                 "name": "Bellicatus Missile Array",
-                "cost": 0
+                "cost": 5
               },
               {
                 "name": "Orbital Comms Array",
@@ -14432,7 +14435,7 @@
               },
               {
                 "name": "Ironhail Skytalon Array",
-                "cost": 0
+                "cost": 5
               },
               {
                 "name": "Shield Dome",
@@ -14879,7 +14882,7 @@
         },
         {
           "models": 5,
-          "cost": 90,
+          "cost": 95,
           "label": "5 models"
         }
       ],
@@ -15032,7 +15035,7 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 90
+            "cost": 95
           },
           {
             "models": 10,
@@ -15049,7 +15052,7 @@
           },
           {
             "models": 5,
-            "cost": 90,
+            "cost": 95,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -15601,12 +15604,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 170,
+          "cost": 150,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 85,
+          "cost": 80,
           "label": "5 models"
         }
       ],
@@ -16072,24 +16075,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 85
+            "cost": 80
           },
           {
             "models": 10,
-            "cost": 170
+            "cost": 150
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 170,
+            "cost": 150,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 85,
+            "cost": 80,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -16624,7 +16627,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 135,
+          "cost": 145,
           "label": "1 model"
         }
       ],
@@ -16852,13 +16855,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 135
+            "cost": 145
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 135,
+            "cost": 145,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -17075,8 +17078,7 @@
           "Inner Circle Companions",
           "Intercessor Squad",
           "Sternguard Veteran Squad",
-          "Sword Brethren Squad",
-          "Vanguard Veteran Squad"
+          "Sword Brethren Squad"
         ],
         "attaches": [
           {
@@ -17152,13 +17154,6 @@
           {
             "type": "support",
             "target": "Sword Brethren Squad",
-            "requires_detachment": null,
-            "requires_keyword": null,
-            "excludes_detachment": null
-          },
-          {
-            "type": "support",
-            "target": "Vanguard Veteran Squad",
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
@@ -18708,7 +18703,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 230,
+          "cost": 220,
           "label": "1 model"
         }
       ],
@@ -19009,13 +19004,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 230
+            "cost": 220
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 230,
+            "cost": 220,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -19697,7 +19692,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 245,
+          "cost": 260,
           "label": "1 model"
         }
       ],
@@ -19998,13 +19993,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 245
+            "cost": 260
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 245,
+            "cost": 260,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -20151,7 +20146,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 105,
+          "cost": 115,
           "label": "1 model"
         }
       ],
@@ -20354,18 +20349,22 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 105
+            "cost": 115
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 105,
+            "cost": 115,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
+        "extra_cost": {
+          "cost": 10,
+          "after": 2
+        },
         "loadout": [
           "Armoured Impact",
           "Multi-melta",
@@ -20771,7 +20770,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 75,
+          "cost": 85,
           "label": "1 model"
         }
       ],
@@ -21038,18 +21037,22 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 75
+            "cost": 85
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 75,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
+        "extra_cost": {
+          "cost": 10,
+          "after": 2
+        },
         "loadout": [
           "Bolt Pistol",
           "Force Weapon",
@@ -21869,8 +21872,7 @@
           "Inner Circle Companions",
           "Intercessor Squad",
           "Sternguard Veteran Squad",
-          "Sword Brethren Squad",
-          "Vanguard Veteran Squad"
+          "Sword Brethren Squad"
         ],
         "attaches": [
           {
@@ -21967,13 +21969,6 @@
           {
             "type": "support",
             "target": "Sword Brethren Squad",
-            "requires_detachment": null,
-            "requires_keyword": null,
-            "excludes_detachment": null
-          },
-          {
-            "type": "support",
-            "target": "Vanguard Veteran Squad",
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
@@ -23327,12 +23322,12 @@
       "points": [
         {
           "models": 6,
-          "cost": 160,
+          "cost": 180,
           "label": "6 models"
         },
         {
           "models": 3,
-          "cost": 80,
+          "cost": 90,
           "label": "3 models"
         }
       ],
@@ -23597,24 +23592,24 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 80
+            "cost": 90
           },
           {
             "models": 6,
-            "cost": 160
+            "cost": 180
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 160,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 3,
-            "cost": 80,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -25401,7 +25396,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 170,
+          "cost": 180,
           "label": "1 model"
         }
       ],
@@ -25766,13 +25761,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 170
+            "cost": 180
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 170,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -26822,7 +26817,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 190,
+          "cost": 200,
           "label": "1 model"
         }
       ],
@@ -27106,13 +27101,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 190
+            "cost": 200
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 190,
+            "cost": 200,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -27233,7 +27228,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 260,
+          "cost": 270,
           "label": "1 model"
         }
       ],
@@ -27474,13 +27469,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 260
+            "cost": 270
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 260,
+            "cost": 270,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -27572,7 +27567,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 70,
+          "cost": 75,
           "label": "1 model"
         }
       ],
@@ -27746,13 +27741,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 70
+            "cost": 75
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 70,
+            "cost": 75,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -31190,7 +31185,7 @@
           }
         ],
         "extra_cost": {
-          "cost": 10,
+          "cost": 15,
           "after": 2
         },
         "loadout": [
@@ -31235,7 +31230,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 140,
+          "cost": 155,
           "label": "1 model"
         }
       ],
@@ -31396,20 +31391,20 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 140
+            "cost": 155
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 140,
+            "cost": 155,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
         "extra_cost": {
-          "cost": 10,
+          "cost": 15,
           "after": 2
         },
         "loadout": [
@@ -33391,7 +33386,8 @@
           "Desolation Squad",
           "Fortis Kill Team",
           "Intercessor Squad",
-          "Sword Brethren Squad"
+          "Sword Brethren Squad",
+          "Vanguard Veteran Squad"
         ],
         "supports": [],
         "attaches": [
@@ -33440,6 +33436,13 @@
           {
             "type": "leader",
             "target": "Sword Brethren Squad",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          },
+          {
+            "type": "leader",
+            "target": "Vanguard Veteran Squad",
             "requires_detachment": null,
             "requires_keyword": null,
             "excludes_detachment": null
@@ -33503,7 +33506,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 340,
+          "cost": 360,
           "label": "10 models"
         },
         {
@@ -33525,7 +33528,7 @@
           "options": [
             {
               "name": "Storm Shield",
-              "cost": 5
+              "cost": 10
             },
             {
               "name": "Thunder Hammer",
@@ -33687,13 +33690,13 @@
           },
           {
             "models": 10,
-            "cost": 340
+            "cost": 360
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 340,
+            "cost": 360,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -33742,7 +33745,7 @@
             "options": [
               {
                 "name": "Storm Shield",
-                "cost": 5
+                "cost": 10
               },
               {
                 "name": "Thunder Hammer",
@@ -33792,7 +33795,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 380,
+          "cost": 400,
           "label": "10 models"
         },
         {
@@ -33815,7 +33818,7 @@
           "options": [
             {
               "name": "Chainfist",
-              "cost": 0
+              "cost": 5
             },
             {
               "name": "Power Weapon",
@@ -33861,7 +33864,7 @@
           "options": [
             {
               "name": "Chainfist",
-              "cost": 0
+              "cost": 5
             }
           ],
           "source": 3,
@@ -34174,13 +34177,13 @@
           },
           {
             "models": 10,
-            "cost": 380
+            "cost": 400
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 380,
+            "cost": 400,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -34231,7 +34234,7 @@
             "options": [
               {
                 "name": "Chainfist",
-                "cost": 0
+                "cost": 5
               },
               {
                 "name": "Power Weapon",
@@ -34277,7 +34280,7 @@
             "options": [
               {
                 "name": "Chainfist",
-                "cost": 0
+                "cost": 5
               }
             ],
             "source": 3,
@@ -36056,12 +36059,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 220,
+          "cost": 210,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 110,
+          "cost": 100,
           "label": "5 models"
         }
       ],
@@ -36413,24 +36416,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 110
+            "cost": 100
           },
           {
             "models": 10,
-            "cost": 220
+            "cost": 210
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 220,
+            "cost": 210,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 110,
+            "cost": 100,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -38043,12 +38046,746 @@
           }
         ]
       }
+    },
+    {
+      "id": "086c6f1e-43ca-5aba-a18d-f54482a79843",
+      "name": "Damned Legionnaires",
+      "keywords": [
+        "Explosives",
+        "Imperium",
+        "Infantry",
+        "Redacted"
+      ],
+      "points": [
+        {
+          "models": 10,
+          "cost": 165,
+          "label": "10 models"
+        }
+      ],
+      "unit_types": [
+        "Infantry"
+      ],
+      "epic_hero": false,
+      "no_enhancements": true,
+      "loadout": [
+        "Bolt Pistol",
+        "Chainsword",
+        "Boltgun",
+        "Spectral Weapon"
+      ],
+      "wargear_options": [
+        {
+          "instruction": "",
+          "options": [
+            {
+              "name": "Blazing Blade",
+              "cost": 0
+            }
+          ],
+          "source": 2,
+          "model": 0,
+          "loadout": 0,
+          "heading": "",
+          "cap": {
+            "kind": "fixed",
+            "n": 1
+          },
+          "each": 1,
+          "choices": [
+            {
+              "text": "",
+              "items": [
+                {
+                  "option": "Blazing Blade",
+                  "count": 1
+                }
+              ]
+            }
+          ],
+          "replaces": [
+            "Chainsword"
+          ],
+          "replaces_options": []
+        },
+        {
+          "instruction": "",
+          "options": [
+            {
+              "name": "Plasma Pistol",
+              "cost": 0
+            }
+          ],
+          "source": 3,
+          "model": 0,
+          "loadout": 0,
+          "heading": "",
+          "cap": {
+            "kind": "fixed",
+            "n": 1
+          },
+          "each": 1,
+          "choices": [
+            {
+              "text": "",
+              "items": [
+                {
+                  "option": "Plasma Pistol",
+                  "count": 1
+                }
+              ]
+            }
+          ],
+          "replaces": [
+            "Bolt Pistol"
+          ],
+          "replaces_options": []
+        },
+        {
+          "instruction": "",
+          "options": [
+            {
+              "name": "Legionnaire Banner",
+              "cost": 0
+            }
+          ],
+          "source": 4,
+          "model": 1,
+          "loadout": 1,
+          "heading": "",
+          "cap": {
+            "kind": "fixed",
+            "n": 1
+          },
+          "each": 1,
+          "choices": [
+            {
+              "text": "",
+              "items": [
+                {
+                  "option": "Legionnaire Banner",
+                  "count": 1
+                }
+              ]
+            }
+          ],
+          "replaces": [],
+          "replaces_options": [],
+          "requires": {
+            "items": [
+              "Boltgun"
+            ],
+            "carried": true,
+            "per_model": true
+          }
+        },
+        {
+          "instruction": "",
+          "options": [
+            {
+              "name": "Heavy Flamer",
+              "cost": 0
+            }
+          ],
+          "source": 5,
+          "model": 1,
+          "loadout": 1,
+          "heading": "",
+          "cap": {
+            "kind": "fixed",
+            "n": 1
+          },
+          "each": 1,
+          "choices": [
+            {
+              "text": "",
+              "items": [
+                {
+                  "option": "Heavy Flamer",
+                  "count": 1
+                }
+              ]
+            }
+          ],
+          "replaces": [
+            "Boltgun"
+          ],
+          "replaces_options": []
+        },
+        {
+          "instruction": "",
+          "options": [
+            {
+              "name": "Meltagun",
+              "cost": 0
+            },
+            {
+              "name": "Plasma Gun",
+              "cost": 0
+            }
+          ],
+          "source": 6,
+          "model": 1,
+          "loadout": 1,
+          "heading": "",
+          "cap": {
+            "kind": "fixed",
+            "n": 1
+          },
+          "each": 1,
+          "choices": [
+            {
+              "text": "",
+              "items": [
+                {
+                  "option": "Meltagun",
+                  "count": 1
+                }
+              ]
+            },
+            {
+              "text": "",
+              "items": [
+                {
+                  "option": "Plasma Gun",
+                  "count": 1
+                }
+              ]
+            }
+          ],
+          "replaces": [
+            "Boltgun"
+          ],
+          "replaces_options": []
+        }
+      ],
+      "composition": [
+        "",
+        ""
+      ],
+      "data": {
+        "stats": [
+          {
+            "name": "Legionnaire",
+            "m": "6\"",
+            "t": "5",
+            "sv": "3+",
+            "w": "2",
+            "ld": "6+",
+            "oc": "1"
+          }
+        ],
+        "invul": {
+          "value": "4+",
+          "condition": ""
+        },
+        "ranged": [
+          {
+            "name": "Bolt Pistol",
+            "profiles": [
+              {
+                "name": "Bolt Pistol",
+                "range": "12\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "5",
+                "ap": "-1",
+                "d": "1",
+                "keywords": [
+                  "CLOSE-QUARTERS",
+                  "Ignores Cover"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Plasma Pistol",
+            "profiles": [
+              {
+                "name": "Plasma Pistol – Standard",
+                "range": "12\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "7",
+                "ap": "-2",
+                "d": "1",
+                "keywords": [
+                  "CLOSE-QUARTERS",
+                  "Ignores Cover"
+                ]
+              },
+              {
+                "name": "Plasma Pistol – Supercharge",
+                "range": "12\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "8",
+                "ap": "-3",
+                "d": "2",
+                "keywords": [
+                  "CLOSE-QUARTERS",
+                  "Hazardous",
+                  "Ignores Cover"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Boltgun",
+            "profiles": [
+              {
+                "name": "Boltgun",
+                "range": "24\"",
+                "a": "2",
+                "skill": "3+",
+                "s": "5",
+                "ap": "-1",
+                "d": "1",
+                "keywords": [
+                  "Ignores Cover",
+                  "Rapid Fire 1"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Heavy Flamer",
+            "profiles": [
+              {
+                "name": "Heavy Flamer",
+                "range": "12\"",
+                "a": "3",
+                "skill": "-",
+                "s": "5",
+                "ap": "-1",
+                "d": "1",
+                "keywords": [
+                  "BLAST 2",
+                  "Torrent"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Meltagun",
+            "profiles": [
+              {
+                "name": "Meltagun",
+                "range": "12\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "9",
+                "ap": "-3",
+                "d": "D3+2",
+                "keywords": [
+                  "Ignores Cover",
+                  "Melta 2"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Plasma Gun",
+            "profiles": [
+              {
+                "name": "Plasma Gun – Standard",
+                "range": "24\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "7",
+                "ap": "-2",
+                "d": "1",
+                "keywords": [
+                  "Ignores Cover",
+                  "Rapid Fire 1"
+                ]
+              },
+              {
+                "name": "Plasma Gun – Supercharge",
+                "range": "24\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "8",
+                "ap": "-3",
+                "d": "2",
+                "keywords": [
+                  "Hazardous",
+                  "Ignores Cover",
+                  "Rapid Fire 1"
+                ]
+              }
+            ]
+          }
+        ],
+        "melee": [
+          {
+            "name": "Chainsword",
+            "profiles": [
+              {
+                "name": "Chainsword",
+                "range": "Melee",
+                "a": "5",
+                "skill": "3+",
+                "s": "5",
+                "ap": "-3",
+                "d": "1",
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "name": "Blazing Blade",
+            "profiles": [
+              {
+                "name": "Blazing Blade",
+                "range": "Melee",
+                "a": "4",
+                "skill": "3+",
+                "s": "6",
+                "ap": "-3",
+                "d": "1",
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "name": "Spectral Weapon",
+            "profiles": [
+              {
+                "name": "Spectral Weapon",
+                "range": "Melee",
+                "a": "3",
+                "skill": "3+",
+                "s": "5",
+                "ap": "-3",
+                "d": "1",
+                "keywords": []
+              }
+            ]
+          }
+        ],
+        "abilities": [
+          {
+            "name": "Deep Strike",
+            "text": "",
+            "kind": "core",
+            "timing": null
+          },
+          {
+            "name": "Combat Squads",
+            "text": "",
+            "kind": "other",
+            "timing": null
+          },
+          {
+            "name": "Vengeful Spectres",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": null,
+              "when": [
+                {
+                  "turn": "your",
+                  "phase": "shooting"
+                },
+                {
+                  "turn": "either",
+                  "phase": "fight"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Legionnaire Banner",
+            "text": "",
+            "kind": "wargear",
+            "timing": {
+              "once_per": null,
+              "when": [
+                {
+                  "turn": "your",
+                  "phase": "movement"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Aid Unlooked For",
+            "text": "",
+            "kind": "special",
+            "timing": null
+          }
+        ],
+        "transport": "",
+        "base_size": "32mm",
+        "imperial_armour": false,
+        "keywords": [
+          "Explosives",
+          "Imperium",
+          "Infantry",
+          "Redacted"
+        ],
+        "factions": [
+          "Adeptus Astartes"
+        ],
+        "leads": [],
+        "supports": [],
+        "attaches": [],
+        "source": {
+          "faction": "space_marines",
+          "id": "086c6f1e-43ca-5aba-a18d-f54482a79843",
+          "data_version": "2026-12-12 23:11:07"
+        },
+        "sizes": [
+          {
+            "models": 10,
+            "cost": 165
+          }
+        ],
+        "prices": [
+          {
+            "models": 10,
+            "cost": 165,
+            "keyword": null,
+            "faction": null,
+            "detachment": null
+          }
+        ],
+        "extra_cost": {
+          "cost": 15,
+          "after": 1
+        },
+        "loadout": [
+          "Bolt Pistol",
+          "Chainsword",
+          "Boltgun",
+          "Spectral Weapon"
+        ],
+        "model_types": [
+          {
+            "name": "Legionnaire Sergeant",
+            "min": 1,
+            "max": 1,
+            "statline": "Legionnaire"
+          },
+          {
+            "name": "Legionnaire",
+            "min": 9,
+            "max": 9,
+            "statline": "Legionnaire"
+          }
+        ],
+        "loadouts": [
+          {
+            "model": 0,
+            "role": null,
+            "wargear": [
+              "Bolt Pistol",
+              "Chainsword"
+            ]
+          },
+          {
+            "model": 1,
+            "role": null,
+            "wargear": [
+              "Boltgun",
+              "Bolt Pistol",
+              "Spectral Weapon"
+            ]
+          }
+        ],
+        "wargear_options": [
+          {
+            "instruction": "",
+            "options": [
+              {
+                "name": "Blazing Blade",
+                "cost": 0
+              }
+            ],
+            "source": 2,
+            "model": 0,
+            "loadout": 0,
+            "heading": "",
+            "cap": {
+              "kind": "fixed",
+              "n": 1
+            },
+            "each": 1,
+            "choices": [
+              {
+                "text": "",
+                "items": [
+                  {
+                    "option": "Blazing Blade",
+                    "count": 1
+                  }
+                ]
+              }
+            ],
+            "replaces": [
+              "Chainsword"
+            ],
+            "replaces_options": []
+          },
+          {
+            "instruction": "",
+            "options": [
+              {
+                "name": "Plasma Pistol",
+                "cost": 0
+              }
+            ],
+            "source": 3,
+            "model": 0,
+            "loadout": 0,
+            "heading": "",
+            "cap": {
+              "kind": "fixed",
+              "n": 1
+            },
+            "each": 1,
+            "choices": [
+              {
+                "text": "",
+                "items": [
+                  {
+                    "option": "Plasma Pistol",
+                    "count": 1
+                  }
+                ]
+              }
+            ],
+            "replaces": [
+              "Bolt Pistol"
+            ],
+            "replaces_options": []
+          },
+          {
+            "instruction": "",
+            "options": [
+              {
+                "name": "Legionnaire Banner",
+                "cost": 0
+              }
+            ],
+            "source": 4,
+            "model": 1,
+            "loadout": 1,
+            "heading": "",
+            "cap": {
+              "kind": "fixed",
+              "n": 1
+            },
+            "each": 1,
+            "choices": [
+              {
+                "text": "",
+                "items": [
+                  {
+                    "option": "Legionnaire Banner",
+                    "count": 1
+                  }
+                ]
+              }
+            ],
+            "replaces": [],
+            "replaces_options": [],
+            "requires": {
+              "items": [
+                "Boltgun"
+              ],
+              "carried": true,
+              "per_model": true
+            }
+          },
+          {
+            "instruction": "",
+            "options": [
+              {
+                "name": "Heavy Flamer",
+                "cost": 0
+              }
+            ],
+            "source": 5,
+            "model": 1,
+            "loadout": 1,
+            "heading": "",
+            "cap": {
+              "kind": "fixed",
+              "n": 1
+            },
+            "each": 1,
+            "choices": [
+              {
+                "text": "",
+                "items": [
+                  {
+                    "option": "Heavy Flamer",
+                    "count": 1
+                  }
+                ]
+              }
+            ],
+            "replaces": [
+              "Boltgun"
+            ],
+            "replaces_options": []
+          },
+          {
+            "instruction": "",
+            "options": [
+              {
+                "name": "Meltagun",
+                "cost": 0
+              },
+              {
+                "name": "Plasma Gun",
+                "cost": 0
+              }
+            ],
+            "source": 6,
+            "model": 1,
+            "loadout": 1,
+            "heading": "",
+            "cap": {
+              "kind": "fixed",
+              "n": 1
+            },
+            "each": 1,
+            "choices": [
+              {
+                "text": "",
+                "items": [
+                  {
+                    "option": "Meltagun",
+                    "count": 1
+                  }
+                ]
+              },
+              {
+                "text": "",
+                "items": [
+                  {
+                    "option": "Plasma Gun",
+                    "count": 1
+                  }
+                ]
+              }
+            ],
+            "replaces": [
+              "Boltgun"
+            ],
+            "replaces_options": []
+          }
+        ]
+      }
     }
   ],
   "rules": {
     "faction": "space_marines",
     "name": "Adeptus Astartes",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Combat Doctrines",
@@ -39516,7 +40253,7 @@
         "enhancements": [
           {
             "name": "Furious Assault (Upgrade)",
-            "points": 10,
+            "points": 15,
             "text": "",
             "targets": [
               "adeptus astartes infantry"
@@ -39534,7 +40271,7 @@
           },
           {
             "name": "Imperium’s Sword",
-            "points": 20,
+            "points": 30,
             "text": "",
             "targets": [
               "adeptus astartes"
@@ -40393,17 +41130,45 @@
         "units": [
           {
             "faction": "deathwatch",
-            "targets": [],
+            "targets": [
+              "Kill Team",
+              "Character"
+            ],
             "excludes": []
           }
         ],
         "limit": {
-          "kind": "points",
-          "by_size": {
-            "Incursion": 500,
-            "Strike Force": 500,
-            "Onslaught": 500
-          }
+          "kind": "counts",
+          "groups": [
+            {
+              "name": "Kill Team",
+              "targets": [
+                "Deathwatch Terminator Squad",
+                "Deathwatch Veterans",
+                "Decimus Kill Team",
+                "Fortis Kill Team",
+                "Indomitor Kill Team",
+                "Spectrus Kill Team",
+                "Talonstrike Kill Team"
+              ],
+              "by_size": {
+                "Incursion": 1,
+                "Strike Force": 1,
+                "Onslaught": 1
+              }
+            },
+            {
+              "name": "Character",
+              "targets": [
+                "Character"
+              ],
+              "by_size": {
+                "Incursion": 1,
+                "Strike Force": 1,
+                "Onslaught": 1
+              }
+            }
+          ]
         },
         "warlord": false,
         "enhancements": true,
