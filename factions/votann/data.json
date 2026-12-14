@@ -8317,8 +8317,7 @@
             "units": {
               "targets": [
                 "brôkhyr",
-                "ironkin steeljacks",
-                "arkanyst evaluator"
+                "ironkin steeljacks"
               ],
               "excludes": []
             }
@@ -8554,7 +8553,7 @@
             "name": "Dispersed Formation",
             "cp": 1,
             "type": "Strategic Ploy",
-            "turn": "opponents",
+            "turn": "your",
             "phases": [
               "shooting"
             ],

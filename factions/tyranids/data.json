@@ -5388,12 +5388,6 @@
                 }
               ]
             }
-          },
-          {
-            "name": "Strategic Commander",
-            "text": "",
-            "kind": "faction",
-            "timing": null
           }
         ],
         "transport": "",

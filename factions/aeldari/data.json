@@ -7952,10 +7952,18 @@
           "Ynnari"
         ],
         "leads": [
+          "Warlock Skyrunners",
           "Windriders"
         ],
         "supports": [],
         "attaches": [
+          {
+            "type": "leader",
+            "target": "Warlock Skyrunners",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          },
           {
             "type": "leader",
             "target": "Windriders",

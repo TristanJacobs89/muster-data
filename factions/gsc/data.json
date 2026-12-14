@@ -3405,7 +3405,7 @@
             "timing": null
           },
           {
-            "name": "Grinding Line-breaker (Once per phase, per unit)",
+            "name": "Grinding Line-breaker",
             "text": "",
             "kind": "other",
             "timing": {
@@ -7968,7 +7968,7 @@
             "units": {
               "targets": [
                 "genestealer cults mounted",
-                "vehicle"
+                "genestealer cults vehicle"
               ],
               "excludes": []
             }
