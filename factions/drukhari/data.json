@@ -282,15 +282,6 @@
             }
           },
           {
-            "name": "Devious Mastermind",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": "round",
-              "when": []
-            }
-          },
-          {
             "name": "Soul Trap",
             "text": "",
             "kind": "wargear",
@@ -315,6 +306,21 @@
             "text": "",
             "kind": "wargear",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
+            }
           }
         ],
         "transport": "",
@@ -800,7 +806,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 85,
+          "cost": 80,
           "label": "1 model"
         }
       ],
@@ -939,13 +945,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 85
+            "cost": 80
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 85,
+            "cost": 80,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1199,7 +1205,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 115,
+          "cost": 110,
           "label": "10 models"
         }
       ],
@@ -1962,13 +1968,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 115
+            "cost": 110
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 115,
+            "cost": 110,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3323,7 +3329,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 110,
+          "cost": 100,
           "label": "10 models"
         }
       ],
@@ -3868,13 +3874,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 110
+            "cost": 100
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 110,
+            "cost": 100,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4304,6 +4310,12 @@
             "text": "",
             "kind": "faction",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -4608,12 +4620,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 160,
+          "cost": 150,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 80,
+          "cost": 75,
           "label": "5 models"
         }
       ],
@@ -4755,24 +4767,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 80
+            "cost": 75
           },
           {
             "models": 10,
-            "cost": 160
+            "cost": 150
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 160,
+            "cost": 150,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 80,
+            "cost": 75,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5420,7 +5432,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 170,
+          "cost": 155,
           "label": "1 model"
         }
       ],
@@ -5717,13 +5729,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 170
+            "cost": 155
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 170,
+            "cost": 155,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6977,7 +6989,7 @@
       "points": [
         {
           "models": 5,
-          "cost": 75,
+          "cost": 70,
           "label": "5 models"
         }
       ],
@@ -7301,13 +7313,13 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 75
+            "cost": 70
           }
         ],
         "prices": [
           {
             "models": 5,
-            "cost": 75,
+            "cost": 70,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8602,7 +8614,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 245,
+          "cost": 225,
           "label": "1 model"
         }
       ],
@@ -8858,13 +8870,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 245
+            "cost": 225
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 245,
+            "cost": 225,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -11871,7 +11883,7 @@
   "rules": {
     "faction": "drukhari",
     "name": "Drukhari",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Power From Pain",
@@ -11879,6 +11891,10 @@
       },
       {
         "name": "Corsairs and Travelling Players",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -12629,10 +12645,9 @@
       {
         "id": "8205608c-1f2e-465f-854d-d6b99d455143",
         "name": "Reaper’s Wager",
-        "dp": 3,
+        "dp": 2,
         "dispositions": [
-          "Priority Assets",
-          "Purge the Foe"
+          "Priority Assets"
         ],
         "unique": [],
         "rules": [
@@ -12885,7 +12900,15 @@
               "archon"
             ],
             "non_character": false,
-            "excludes": []
+            "excludes": [],
+            "modifiers": [
+              {
+                "who": "unit",
+                "kind": "weapon_keyword",
+                "weapons": "ranged",
+                "keyword": "Assault"
+              }
+            ]
           },
           {
             "name": "Eye of Spite",
@@ -13046,7 +13069,21 @@
         "rules": [
           {
             "name": "Darkest Artifice",
-            "text": ""
+            "text": "",
+            "modifiers": [
+              {
+                "who": {
+                  "with": [
+                    "Cronos",
+                    "Talos"
+                  ],
+                  "units": true
+                },
+                "kind": "stat",
+                "stat": "t",
+                "change": 2
+              }
+            ]
           }
         ],
         "enhancements": [
@@ -13106,7 +13143,7 @@
             }
           },
           {
-            "name": "Salting the Wound",
+            "name": "Dividends of Agony",
             "cp": 1,
             "type": "",
             "turn": "either",
@@ -13121,19 +13158,19 @@
             "secondary_effect": null,
             "units": {
               "targets": [
-                "cronos",
-                "talos"
+                "haemonculus covens"
               ],
               "excludes": []
             }
           },
           {
-            "name": "Dividends of Agony",
+            "name": "Sacrificial Sloughskin",
             "cp": 1,
             "type": "",
             "turn": "either",
             "phases": [
-              "fight"
+              "fight",
+              "shooting"
             ],
             "when": "",
             "target": "",
@@ -13393,16 +13430,6 @@
         ],
         "enhancements": [
           {
-            "name": "Periapt of Torments",
-            "points": 20,
-            "text": "",
-            "targets": [
-              "succubus"
-            ],
-            "non_character": false,
-            "excludes": []
-          },
-          {
             "name": "Hyperstimm Trafficker",
             "points": 20,
             "text": "",
@@ -13417,6 +13444,23 @@
                 "kind": "stat",
                 "stat": "t",
                 "change": 1
+              }
+            ]
+          },
+          {
+            "name": "Prelude Performer",
+            "points": 20,
+            "text": "",
+            "targets": [
+              "succubus"
+            ],
+            "non_character": false,
+            "excludes": [],
+            "modifiers": [
+              {
+                "who": "unit",
+                "kind": "ability",
+                "name": "Scouts 8\""
               }
             ]
           }
@@ -13447,12 +13491,12 @@
             }
           },
           {
-            "name": "Acrobatic Display",
+            "name": "Sculpting the Stage",
             "cp": 1,
             "type": "",
-            "turn": "opponents",
+            "turn": "your",
             "phases": [
-              "shooting"
+              "movement"
             ],
             "when": "",
             "target": "",
@@ -13468,12 +13512,12 @@
             }
           },
           {
-            "name": "Sculpting the Stage",
+            "name": "Archdisruptor Darts",
             "cp": 1,
             "type": "",
             "turn": "your",
             "phases": [
-              "movement"
+              "charge"
             ],
             "when": "",
             "target": "",
