@@ -1534,7 +1534,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 50,
+          "cost": 40,
           "label": "1 model"
         }
       ],
@@ -1785,13 +1785,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 50
+            "cost": 40
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 50,
+            "cost": 40,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2003,19 +2003,25 @@
             "timing": null
           },
           {
-            "name": "Puretide’s Teachings",
+            "name": "Independent Power",
+            "text": "",
+            "kind": "special",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
               "once_per": "round",
               "when": []
             }
-          },
-          {
-            "name": "Independent Power",
-            "text": "",
-            "kind": "special",
-            "timing": null
           }
         ],
         "transport": "",
@@ -2790,6 +2796,12 @@
             "name": "Battlesuit Support System",
             "text": "",
             "kind": "wargear",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -3889,6 +3901,12 @@
             "text": "",
             "kind": "wargear",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -4521,6 +4539,12 @@
             "name": "Supreme Commander",
             "text": "",
             "kind": "special",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -6525,7 +6549,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 50,
+          "cost": 40,
           "label": "1 model"
         }
       ],
@@ -6814,13 +6838,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 50
+            "cost": 40
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 50,
+            "cost": 40,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -9604,7 +9628,7 @@
                 "range": "Melee",
                 "a": "3",
                 "skill": "3+",
-                "s": "4",
+                "s": "5",
                 "ap": "0",
                 "d": "1",
                 "keywords": []
@@ -10170,15 +10194,6 @@
             "timing": null
           },
           {
-            "name": "War Leader",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": "round",
-              "when": []
-            }
-          },
-          {
             "name": "Root of Honour",
             "text": "",
             "kind": "other",
@@ -10190,6 +10205,15 @@
                   "phase": "any"
                 }
               ]
+            }
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
             }
           }
         ],
@@ -12567,7 +12591,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 190,
+          "cost": 180,
           "label": "1 model"
         }
       ],
@@ -12913,13 +12937,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 190
+            "cost": 180
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 190,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -13980,7 +14004,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 375,
+          "cost": 360,
           "label": "1 model"
         }
       ],
@@ -14336,13 +14360,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 375
+            "cost": 360
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 375,
+            "cost": 360,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -14482,7 +14506,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 70,
+          "cost": 65,
           "label": "10 models"
         }
       ],
@@ -14823,13 +14847,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 70
+            "cost": 65
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 70,
+            "cost": 65,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -15884,7 +15908,7 @@
       "points": [
         {
           "models": 2,
-          "cost": 240,
+          "cost": 250,
           "label": "2 models"
         }
       ],
@@ -16161,13 +16185,13 @@
         "sizes": [
           {
             "models": 2,
-            "cost": 240
+            "cost": 250
           }
         ],
         "prices": [
           {
             "models": 2,
-            "cost": 240,
+            "cost": 250,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -24944,7 +24968,7 @@
   "rules": {
     "faction": "tau",
     "name": "T’au Empire",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Drones",
@@ -24952,6 +24976,10 @@
       },
       {
         "name": "For the Greater Good",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -25361,6 +25389,7 @@
                 "who": {
                   "with": [
                     "Ghostkeel Battlesuit",
+                    "Pathfinder Team",
                     "Stealth Battlesuits"
                   ],
                   "units": true
