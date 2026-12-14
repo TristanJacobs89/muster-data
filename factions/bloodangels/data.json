@@ -201,7 +201,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 135,
+          "cost": 145,
           "label": "1 model"
         }
       ],
@@ -551,13 +551,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 135
+            "cost": 145
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 135,
+            "cost": 145,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1191,7 +1191,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 175,
+          "cost": 160,
           "label": "1 model"
         }
       ],
@@ -1406,13 +1406,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 175
+            "cost": 160
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 175,
+            "cost": 160,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1462,7 +1462,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 140,
+          "cost": 130,
           "label": "1 model"
         }
       ],
@@ -1636,13 +1636,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 140
+            "cost": 130
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 140,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2105,7 +2105,8 @@
         "Fly",
         "Infantry",
         "Jump Pack",
-        "Tacticus"
+        "Tacticus",
+        "Imperium"
       ],
       "points": [
         {
@@ -2537,7 +2538,8 @@
           "Fly",
           "Infantry",
           "Jump Pack",
-          "Tacticus"
+          "Tacticus",
+          "Imperium"
         ],
         "factions": [
           "Adeptus Astartes",
@@ -4062,12 +4064,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 260,
+          "cost": 240,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 130,
+          "cost": 120,
           "label": "5 models"
         }
       ],
@@ -4509,24 +4511,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 130
+            "cost": 120
           },
           {
             "models": 10,
-            "cost": 260
+            "cost": 240
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 260,
+            "cost": 240,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 130,
+            "cost": 120,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4993,7 +4995,7 @@
       "points": [
         {
           "models": 6,
-          "cost": 275,
+          "cost": 290,
           "label": "6 models"
         },
         {
@@ -5178,13 +5180,13 @@
           },
           {
             "models": 6,
-            "cost": 275
+            "cost": 290
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 275,
+            "cost": 290,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5198,7 +5200,7 @@
           }
         ],
         "extra_cost": {
-          "cost": 15,
+          "cost": 20,
           "after": 2
         },
         "loadout": [
@@ -5525,7 +5527,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 120,
+          "cost": 110,
           "label": "1 model"
         }
       ],
@@ -5650,13 +5652,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 120
+            "cost": 110
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 120,
+            "cost": 110,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5684,12 +5686,230 @@
         ],
         "wargear_options": []
       }
+    },
+    {
+      "id": "b19604bf-5cf4-5497-920d-f426cac4d73c",
+      "name": "Blood Angels Chaplain with Jump Pack",
+      "keywords": [
+        "Chaplain",
+        "Character",
+        "Explosives",
+        "Fly",
+        "Imperium",
+        "Infantry",
+        "Jump Pack",
+        "Tacticus"
+      ],
+      "points": [
+        {
+          "models": 1,
+          "cost": 75,
+          "label": "1 model"
+        }
+      ],
+      "unit_types": [
+        "Infantry",
+        "Character"
+      ],
+      "epic_hero": false,
+      "loadout": [
+        "Crozius Arcanum",
+        "Inferno Pistol"
+      ],
+      "wargear_options": [],
+      "composition": [
+        ""
+      ],
+      "data": {
+        "stats": [
+          {
+            "name": "Blood Angels Chaplain with Jump Pack",
+            "m": "12\"",
+            "t": "5",
+            "sv": "3+",
+            "w": "4",
+            "ld": "5+",
+            "oc": "1"
+          }
+        ],
+        "invul": {
+          "value": "4+",
+          "condition": ""
+        },
+        "ranged": [
+          {
+            "name": "Inferno Pistol",
+            "profiles": [
+              {
+                "name": "Inferno Pistol",
+                "range": "9\"",
+                "a": "1",
+                "skill": "3+",
+                "s": "8",
+                "ap": "-3",
+                "d": "D3+2",
+                "keywords": [
+                  "CLOSE-QUARTERS",
+                  "Melta 1"
+                ]
+              }
+            ]
+          }
+        ],
+        "melee": [
+          {
+            "name": "Crozius Arcanum",
+            "profiles": [
+              {
+                "name": "Crozius Arcanum",
+                "range": "Melee",
+                "a": "5",
+                "skill": "2+",
+                "s": "6",
+                "ap": "-1",
+                "d": "2",
+                "keywords": [
+                  "CLEAVE 1"
+                ]
+              }
+            ]
+          }
+        ],
+        "abilities": [
+          {
+            "name": "Deep Strike",
+            "text": "",
+            "kind": "core",
+            "timing": null
+          },
+          {
+            "name": "Leader",
+            "text": "",
+            "kind": "core",
+            "timing": null
+          },
+          {
+            "name": "Combat Doctrines",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Litany of Hate",
+            "text": "",
+            "kind": "other",
+            "timing": null,
+            "modifiers": [
+              {
+                "who": "leading",
+                "kind": "weapon_keyword",
+                "weapons": "melee",
+                "keyword": "Lance"
+              }
+            ]
+          },
+          {
+            "name": "Exhortation of Rage",
+            "text": "",
+            "kind": "other",
+            "timing": null
+          }
+        ],
+        "transport": "",
+        "base_size": "32mm",
+        "imperial_armour": false,
+        "keywords": [
+          "Chaplain",
+          "Character",
+          "Explosives",
+          "Fly",
+          "Imperium",
+          "Infantry",
+          "Jump Pack",
+          "Tacticus"
+        ],
+        "factions": [
+          "Adeptus Astartes"
+        ],
+        "leads": [
+          "Assault Intercessors with Jump Packs",
+          "Vanguard Veteran Squad with Jump Packs",
+          "Death Company Marines with Jump Packs"
+        ],
+        "supports": [],
+        "attaches": [
+          {
+            "type": "leader",
+            "target": "Assault Intercessors with Jump Packs",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          },
+          {
+            "type": "leader",
+            "target": "Vanguard Veteran Squad with Jump Packs",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          },
+          {
+            "type": "leader",
+            "target": "Death Company Marines with Jump Packs",
+            "requires_detachment": null,
+            "requires_keyword": null,
+            "excludes_detachment": null
+          }
+        ],
+        "source": {
+          "faction": "bloodangels",
+          "id": "b19604bf-5cf4-5497-920d-f426cac4d73c",
+          "data_version": "2026-12-12 23:11:07"
+        },
+        "sizes": [
+          {
+            "models": 1,
+            "cost": 75
+          }
+        ],
+        "prices": [
+          {
+            "models": 1,
+            "cost": 75,
+            "keyword": null,
+            "faction": null,
+            "detachment": null
+          }
+        ],
+        "loadout": [
+          "Crozius Arcanum",
+          "Inferno Pistol"
+        ],
+        "model_types": [
+          {
+            "name": "Blood Angels Chaplain with Jump Pack",
+            "min": 1,
+            "max": 1,
+            "statline": "Blood Angels Chaplain with Jump Pack"
+          }
+        ],
+        "loadouts": [
+          {
+            "model": null,
+            "role": null,
+            "wargear": [
+              "Crozius Arcanum",
+              "Inferno Pistol"
+            ]
+          }
+        ],
+        "wargear_options": []
+      }
     }
   ],
   "rules": {
     "faction": "bloodangels",
     "name": "Blood Angels",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Combat Doctrines",
@@ -5835,7 +6055,7 @@
               {
                 "who": {
                   "with": [
-                    "Blood Angels+Character"
+                    "Adeptus Astartes+Character"
                   ],
                   "units": true
                 },
@@ -5847,7 +6067,7 @@
               {
                 "who": {
                   "with": [
-                    "Blood Angels+Character"
+                    "Adeptus Astartes+Character"
                   ],
                   "units": true
                 },
@@ -6151,7 +6371,7 @@
       {
         "id": "0a2a5520-e6cc-4f3f-ac87-b00addae1023",
         "name": "Stormlance Task Force",
-        "dp": 2,
+        "dp": 1,
         "dispositions": [
           "Reconnaissance"
         ],
@@ -7482,7 +7702,7 @@
         "enhancements": [
           {
             "name": "Furious Assault (Upgrade)",
-            "points": 10,
+            "points": 15,
             "text": "",
             "targets": [
               "adeptus astartes infantry"
@@ -7500,7 +7720,7 @@
           },
           {
             "name": "Imperium’s Sword",
-            "points": 20,
+            "points": 30,
             "text": "",
             "targets": [
               "adeptus astartes"
@@ -8293,17 +8513,45 @@
         "units": [
           {
             "faction": "deathwatch",
-            "targets": [],
+            "targets": [
+              "Kill Team",
+              "Character"
+            ],
             "excludes": []
           }
         ],
         "limit": {
-          "kind": "points",
-          "by_size": {
-            "Incursion": 500,
-            "Strike Force": 500,
-            "Onslaught": 500
-          }
+          "kind": "counts",
+          "groups": [
+            {
+              "name": "Kill Team",
+              "targets": [
+                "Deathwatch Terminator Squad",
+                "Deathwatch Veterans",
+                "Decimus Kill Team",
+                "Fortis Kill Team",
+                "Indomitor Kill Team",
+                "Spectrus Kill Team",
+                "Talonstrike Kill Team"
+              ],
+              "by_size": {
+                "Incursion": 1,
+                "Strike Force": 1,
+                "Onslaught": 1
+              }
+            },
+            {
+              "name": "Character",
+              "targets": [
+                "Character"
+              ],
+              "by_size": {
+                "Incursion": 1,
+                "Strike Force": 1,
+                "Onslaught": 1
+              }
+            }
+          ]
         },
         "warlord": false,
         "enhancements": true,
