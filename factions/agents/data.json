@@ -877,13 +877,18 @@
       "points": [
         {
           "models": 1,
-          "cost": 100,
+          "cost": 90,
           "label": "1 model"
         },
         {
           "models": 1,
           "cost": 115,
           "label": "1 model · Veiled Blade Elimination Force"
+        },
+        {
+          "models": 1,
+          "cost": 100,
+          "label": "1 model · Imperium"
         }
       ],
       "unit_types": [
@@ -1035,7 +1040,7 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 100
+            "cost": 90
           }
         ],
         "prices": [
@@ -1048,8 +1053,15 @@
           },
           {
             "models": 1,
-            "cost": 100,
+            "cost": 90,
             "keyword": null,
+            "faction": "Agents of the Imperium",
+            "detachment": null
+          },
+          {
+            "models": 1,
+            "cost": 100,
+            "keyword": "Imperium",
             "faction": null,
             "detachment": null
           }
@@ -1575,13 +1587,18 @@
       "points": [
         {
           "models": 1,
-          "cost": 85,
+          "cost": 75,
           "label": "1 model"
         },
         {
           "models": 1,
           "cost": 95,
           "label": "1 model · Veiled Blade Elimination Force"
+        },
+        {
+          "models": 1,
+          "cost": 85,
+          "label": "1 model · Imperium"
         }
       ],
       "unit_types": [
@@ -1749,7 +1766,7 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 85
+            "cost": 75
           }
         ],
         "prices": [
@@ -1762,8 +1779,15 @@
           },
           {
             "models": 1,
-            "cost": 85,
+            "cost": 75,
             "keyword": null,
+            "faction": "Agents of the Imperium",
+            "detachment": null
+          },
+          {
+            "models": 1,
+            "cost": 85,
+            "keyword": "Imperium",
             "faction": null,
             "detachment": null
           }
@@ -2964,7 +2988,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 100,
+          "cost": 90,
           "label": "1 model"
         },
         {
@@ -3129,13 +3153,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 100
+            "cost": 90
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 100,
+            "cost": 90,
             "keyword": null,
             "faction": "Agents of the Imperium",
             "detachment": null
@@ -3194,7 +3218,7 @@
       "points": [
         {
           "models": 11,
-          "cost": 90,
+          "cost": 80,
           "label": "11 models"
         },
         {
@@ -3708,13 +3732,13 @@
         "sizes": [
           {
             "models": 11,
-            "cost": 90
+            "cost": 80
           }
         ],
         "prices": [
           {
             "models": 11,
-            "cost": 90,
+            "cost": 80,
             "keyword": null,
             "faction": "Agents of the Imperium",
             "detachment": null
@@ -4572,8 +4596,13 @@
       "points": [
         {
           "models": 10,
-          "cost": 90,
+          "cost": 80,
           "label": "10 models"
+        },
+        {
+          "models": 10,
+          "cost": 90,
+          "label": "10 models · Imperium"
         }
       ],
       "unit_types": [
@@ -5115,14 +5144,21 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 90
+            "cost": 80
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 90,
+            "cost": 80,
             "keyword": null,
+            "faction": "Agents of the Imperium",
+            "detachment": null
+          },
+          {
+            "models": 10,
+            "cost": 90,
+            "keyword": "Imperium",
             "faction": null,
             "detachment": null
           }
@@ -5947,12 +5983,6 @@
             "timing": null
           },
           {
-            "name": "Power of the Rosette",
-            "text": "",
-            "kind": "other",
-            "timing": null
-          },
-          {
             "name": "Blessed Wardings",
             "text": "",
             "kind": "wargear",
@@ -5977,6 +6007,21 @@
                 "keyword": "Psyker"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
+            }
           }
         ],
         "transport": "",
@@ -6441,12 +6486,6 @@
             ]
           },
           {
-            "name": "Spy Network",
-            "text": "",
-            "kind": "other",
-            "timing": null
-          },
-          {
             "name": "Glovodan Psyber‐eagle",
             "text": "",
             "kind": "wargear",
@@ -6458,6 +6497,21 @@
                   "phase": "command"
                 }
               ]
+            }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
             }
           }
         ],
@@ -6800,6 +6854,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -7137,6 +7197,12 @@
             "name": "No Mercy",
             "text": "",
             "kind": "other",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -7489,6 +7555,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -10605,12 +10677,12 @@
       "points": [
         {
           "models": 1,
-          "cost": 90,
+          "cost": 100,
           "label": "1 model"
         },
         {
           "models": 1,
-          "cost": 105,
+          "cost": 115,
           "label": "1 model · Imperium"
         }
       ],
@@ -10875,20 +10947,20 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 90
+            "cost": 100
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 90,
+            "cost": 100,
             "keyword": null,
             "faction": "Agents of the Imperium",
             "detachment": null
           },
           {
             "models": 1,
-            "cost": 105,
+            "cost": 115,
             "keyword": "Imperium",
             "faction": null,
             "detachment": null
@@ -11017,7 +11089,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 100,
+          "cost": 90,
           "label": "10 models"
         },
         {
@@ -11543,8 +11615,8 @@
                 "range": "24\"",
                 "a": "1",
                 "skill": "4+",
-                "s": "4",
-                "ap": "0",
+                "s": "5",
+                "ap": "-1",
                 "d": "1",
                 "keywords": [
                   "Rapid Fire 1",
@@ -11762,13 +11834,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 100
+            "cost": 90
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 100,
+            "cost": 90,
             "keyword": null,
             "faction": "Agents of the Imperium",
             "detachment": null
@@ -12464,8 +12536,13 @@
       "points": [
         {
           "models": 11,
-          "cost": 85,
+          "cost": 75,
           "label": "11 models"
+        },
+        {
+          "models": 11,
+          "cost": 85,
+          "label": "11 models · Imperium"
         }
       ],
       "unit_types": [
@@ -12808,14 +12885,21 @@
         "sizes": [
           {
             "models": 11,
-            "cost": 85
+            "cost": 75
           }
         ],
         "prices": [
           {
             "models": 11,
-            "cost": 85,
+            "cost": 75,
             "keyword": null,
+            "faction": "Agents of the Imperium",
+            "detachment": null
+          },
+          {
+            "models": 11,
+            "cost": 85,
+            "keyword": "Imperium",
             "faction": null,
             "detachment": null
           }
@@ -12999,7 +13083,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 110,
+          "cost": 100,
           "label": "1 model"
         },
         {
@@ -13176,13 +13260,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 110
+            "cost": 100
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 110,
+            "cost": 100,
             "keyword": null,
             "faction": "Agents of the Imperium",
             "detachment": null
@@ -13639,6 +13723,12 @@
               "once_per": "battle",
               "when": []
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -13770,7 +13860,8 @@
         "Explosives",
         "Imperium",
         "Infantry",
-        "Ordo Xenos"
+        "Ordo Xenos",
+        "Captain"
       ],
       "points": [
         {
@@ -13875,6 +13966,12 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -13885,7 +13982,8 @@
           "Explosives",
           "Imperium",
           "Infantry",
-          "Ordo Xenos"
+          "Ordo Xenos",
+          "Captain"
         ],
         "factions": [
           "Agents of the Imperium"
@@ -22893,7 +22991,7 @@
   "rules": {
     "faction": "agents",
     "name": "Agents of the Imperium",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Assigned Agents",
@@ -22901,6 +22999,10 @@
       },
       {
         "name": "Kill Team",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
