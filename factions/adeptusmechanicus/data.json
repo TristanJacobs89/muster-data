@@ -851,7 +851,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 220,
+          "cost": 245,
           "label": "1 model"
         }
       ],
@@ -1031,6 +1031,12 @@
             "text": "",
             "kind": "primarch",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -1060,13 +1066,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 220
+            "cost": 245
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 220,
+            "cost": 245,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1114,12 +1120,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 120,
+          "cost": 100,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 60,
+          "cost": 50,
           "label": "5 models"
         }
       ],
@@ -1241,24 +1247,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 60
+            "cost": 50
           },
           {
             "models": 10,
-            "cost": 120
+            "cost": 100
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 120,
+            "cost": 100,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 60,
+            "cost": 50,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1482,12 +1488,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 130,
+          "cost": 110,
           "label": "10 models"
         },
         {
           "models": 5,
-          "cost": 65,
+          "cost": 55,
           "label": "5 models"
         }
       ],
@@ -1582,24 +1588,24 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 65
+            "cost": 55
           },
           {
             "models": 10,
-            "cost": 130
+            "cost": 110
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 130,
+            "cost": 110,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 65,
+            "cost": 55,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1641,7 +1647,7 @@
       "points": [
         {
           "models": 5,
-          "cost": 100,
+          "cost": 90,
           "label": "5 models"
         }
       ],
@@ -1801,13 +1807,13 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 100
+            "cost": 90
           }
         ],
         "prices": [
           {
             "models": 5,
-            "cost": 100,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2091,17 +2097,17 @@
       "points": [
         {
           "models": 3,
-          "cost": 250,
+          "cost": 265,
           "label": "3 models"
         },
         {
           "models": 2,
-          "cost": 160,
+          "cost": 170,
           "label": "2 models"
         },
         {
           "models": 1,
-          "cost": 80,
+          "cost": 85,
           "label": "1 model"
         }
       ],
@@ -2120,7 +2126,7 @@
           "options": [
             {
               "name": "Twin cognis lascannon",
-              "cost": 10
+              "cost": 5
             }
           ],
           "source": 1,
@@ -2274,35 +2280,35 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 80
+            "cost": 85
           },
           {
             "models": 2,
-            "cost": 160
+            "cost": 170
           },
           {
             "models": 3,
-            "cost": 250
+            "cost": 265
           }
         ],
         "prices": [
           {
             "models": 3,
-            "cost": 250,
+            "cost": 265,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 2,
-            "cost": 160,
+            "cost": 170,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 1,
-            "cost": 80,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2340,7 +2346,7 @@
             "options": [
               {
                 "name": "Twin cognis lascannon",
-                "cost": 10
+                "cost": 5
               }
             ],
             "source": 1,
@@ -2384,7 +2390,7 @@
       "points": [
         {
           "models": 4,
-          "cost": 300,
+          "cost": 320,
           "label": "4 models"
         },
         {
@@ -2702,13 +2708,13 @@
           },
           {
             "models": 4,
-            "cost": 300
+            "cost": 320
           }
         ],
         "prices": [
           {
             "models": 4,
-            "cost": 300,
+            "cost": 320,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2859,12 +2865,12 @@
       "points": [
         {
           "models": 6,
-          "cost": 290,
+          "cost": 260,
           "label": "6 models"
         },
         {
           "models": 3,
-          "cost": 140,
+          "cost": 130,
           "label": "3 models"
         }
       ],
@@ -3073,24 +3079,24 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 140
+            "cost": 130
           },
           {
             "models": 6,
-            "cost": 290
+            "cost": 260
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 290,
+            "cost": 260,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 3,
-            "cost": 140,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3574,7 +3580,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 150,
+          "cost": 160,
           "label": "1 model"
         }
       ],
@@ -3953,13 +3959,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 150
+            "cost": 160
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 150,
+            "cost": 160,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6414,7 +6420,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 35,
+          "cost": 30,
           "label": "1 model"
         }
       ],
@@ -6600,13 +6606,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 35
+            "cost": 30
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 35,
+            "cost": 30,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7384,7 +7390,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 85,
+          "cost": 80,
           "label": "10 models"
         }
       ],
@@ -7829,13 +7835,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 85
+            "cost": 80
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 85,
+            "cost": 80,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8107,7 +8113,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 160,
+          "cost": 170,
           "label": "1 model"
         }
       ],
@@ -8316,13 +8322,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 160
+            "cost": 170
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 160,
+            "cost": 170,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8600,17 +8606,17 @@
       "points": [
         {
           "models": 3,
-          "cost": 140,
+          "cost": 130,
           "label": "3 models"
         },
         {
           "models": 2,
-          "cost": 95,
+          "cost": 90,
           "label": "2 models"
         },
         {
           "models": 1,
-          "cost": 55,
+          "cost": 50,
           "label": "1 model"
         }
       ],
@@ -8758,35 +8764,35 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 55
+            "cost": 50
           },
           {
             "models": 2,
-            "cost": 95
+            "cost": 90
           },
           {
             "models": 3,
-            "cost": 140
+            "cost": 130
           }
         ],
         "prices": [
           {
             "models": 3,
-            "cost": 140,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 2,
-            "cost": 95,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 1,
-            "cost": 55,
+            "cost": 50,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -9598,6 +9604,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -9835,7 +9847,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 55,
+          "cost": 65,
           "label": "1 model"
         }
       ],
@@ -10078,13 +10090,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 55
+            "cost": 65
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 55,
+            "cost": 65,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -10292,6 +10304,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -10769,7 +10787,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 180,
+          "cost": 205,
           "label": "1 model"
         }
       ],
@@ -10926,6 +10944,12 @@
             "text": "",
             "kind": "primarch",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -10955,13 +10979,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 180
+            "cost": 205
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 180,
+            "cost": 205,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -12432,10 +12456,14 @@
   "rules": {
     "faction": "adeptusmechanicus",
     "name": "Adeptus Mechanicus",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Doctrina Imperatives",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -12976,7 +13004,7 @@
         "enhancements": [
           {
             "name": "Necromechanic",
-            "points": 20,
+            "points": 40,
             "text": "",
             "targets": [
               "tech-priest"
@@ -13163,21 +13191,7 @@
         "rules": [
           {
             "name": "Stealth Optimisation",
-            "text": "",
-            "modifiers": [
-              {
-                "who": {
-                  "with": [
-                    "Skitarii+Infantry",
-                    "Skitarii+Mounted",
-                    "Ironstrider Ballistarii"
-                  ],
-                  "units": true
-                },
-                "kind": "ability",
-                "name": "Stealth"
-              }
-            ]
+            "text": ""
           }
         ],
         "enhancements": [
