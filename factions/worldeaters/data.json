@@ -24,7 +24,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 330,
+          "cost": 350,
           "label": "1 model"
         }
       ],
@@ -149,6 +149,12 @@
             "text": "",
             "kind": "primarch",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -179,13 +185,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 330
+            "cost": 350
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 330,
+            "cost": 350,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1636,7 +1642,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 75,
+          "cost": 80,
           "label": "1 model"
         }
       ],
@@ -1874,13 +1880,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 75
+            "cost": 80
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 75,
+            "cost": 80,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2809,7 +2815,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 200,
+          "cost": 180,
           "label": "1 model"
         }
       ],
@@ -2914,7 +2920,13 @@
             "timing": null
           },
           {
-            "name": "Direct the Slaughter",
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
@@ -2948,13 +2960,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 200
+            "cost": 180
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 200,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3116,6 +3128,12 @@
             "name": "Swooping Predator",
             "text": "",
             "kind": "other",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -3287,7 +3305,7 @@
           "options": [
             {
               "name": "Hades lascannon",
-              "cost": 15
+              "cost": 10
             },
             {
               "name": "Heavy reaper autocannon",
@@ -3347,7 +3365,7 @@
           "options": [
             {
               "name": "Hades lascannon",
-              "cost": 15
+              "cost": 10
             },
             {
               "name": "Heavy reaper autocannon",
@@ -3811,7 +3829,7 @@
             "options": [
               {
                 "name": "Hades lascannon",
-                "cost": 15
+                "cost": 10
               },
               {
                 "name": "Heavy reaper autocannon",
@@ -3871,7 +3889,7 @@
             "options": [
               {
                 "name": "Hades lascannon",
-                "cost": 15
+                "cost": 10
               },
               {
                 "name": "Heavy reaper autocannon",
@@ -4113,12 +4131,12 @@
       "points": [
         {
           "models": 6,
-          "cost": 260,
+          "cost": 270,
           "label": "6 models"
         },
         {
           "models": 3,
-          "cost": 130,
+          "cost": 135,
           "label": "3 models"
         }
       ],
@@ -4216,24 +4234,24 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 130
+            "cost": 135
           },
           {
             "models": 6,
-            "cost": 260
+            "cost": 270
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 260,
+            "cost": 270,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 3,
-            "cost": 130,
+            "cost": 135,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4286,7 +4304,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 140,
+          "cost": 150,
           "label": "1 model"
         }
       ],
@@ -4517,13 +4535,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 140
+            "cost": 150
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 140,
+            "cost": 150,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5459,7 +5477,7 @@
             "timing": null
           },
           {
-            "name": "Frenzy",
+            "name": "Frenzy (Once per turn, per unit)",
             "text": "",
             "kind": "other",
             "timing": {
@@ -5739,7 +5757,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 175,
+          "cost": 155,
           "label": "1 model"
         }
       ],
@@ -5919,13 +5937,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 175
+            "cost": 155
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 175,
+            "cost": 155,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6681,12 +6699,12 @@
       "points": [
         {
           "models": 20,
-          "cost": 330,
+          "cost": 340,
           "label": "20 models"
         },
         {
           "models": 10,
-          "cost": 170,
+          "cost": 180,
           "label": "10 models"
         }
       ],
@@ -6989,24 +7007,24 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 170
+            "cost": 180
           },
           {
             "models": 20,
-            "cost": 330
+            "cost": 340
           }
         ],
         "prices": [
           {
             "models": 20,
-            "cost": 330,
+            "cost": 340,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 10,
-            "cost": 170,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7752,6 +7770,12 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -7857,7 +7881,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 95,
+          "cost": 105,
           "label": "1 model"
         }
       ],
@@ -7990,6 +8014,12 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -8042,13 +8072,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 95
+            "cost": 105
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 95,
+            "cost": 105,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8954,7 +8984,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 320,
+          "cost": 310,
           "label": "1 model"
         }
       ],
@@ -9223,13 +9253,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 320
+            "cost": 310
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 320,
+            "cost": 310,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -11824,7 +11854,7 @@
   "rules": {
     "faction": "worldeaters",
     "name": "World Eaters",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Pact of Blood",
@@ -11832,6 +11862,10 @@
       },
       {
         "name": "Blessings of Khorne",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
