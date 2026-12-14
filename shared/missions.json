@@ -121,7 +121,7 @@
             {
               "vp": 2,
               "cap": null,
-              "input": "stepper",
+              "input": "checkbox",
               "cumulative": false,
               "exclusive": false,
               "criteria": ""
