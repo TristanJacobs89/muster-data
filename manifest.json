@@ -25,6 +25,10 @@
       "astramilitarum/datasheets/d6e0574d-479c-59c8-b70a-3ee28f2a1c8e/data/abilities/Mechanised Spearhead/text",
       "astramilitarum/rules/army_rules/Voice of Command/text",
       "blacktemplar/datasheets/68bd0bd6-bbf1-5464-a004-0074c02e764a/data/abilities/Faithful Cenobytes/text",
+      "chaos_spacemarines/datasheets/0297de19-1885-5028-ac78-760043515dc4/data/wargear_options/1/choices/1/text",
+      "chaos_spacemarines/datasheets/0297de19-1885-5028-ac78-760043515dc4/data/wargear_options/1/instruction",
+      "chaos_spacemarines/datasheets/0297de19-1885-5028-ac78-760043515dc4/wargear_options/1/choices/1/text",
+      "chaos_spacemarines/datasheets/0297de19-1885-5028-ac78-760043515dc4/wargear_options/1/instruction",
       "chaos_spacemarines/datasheets/c9b83cec-f13d-5c5b-92fb-d374ee5696d7/data/abilities/Agent of Discord/text",
       "chaosdaemons/datasheets/b5e64307-09e2-5253-b48e-20e9898959a6/data/abilities/Prince of Darkness/text",
       "chaosknights/datasheets/0f79c94c-49d6-5184-8897-cffbdcd3ac8b/data/abilities/Infernal Aegis/text",
@@ -312,6 +316,6 @@
       "worldeaters/datasheets/e59ecd83-ddbf-50ae-80f7-38d62e62496b/data/abilities/Direct the Slaughter/text"
     ]
   },
-  "revision": "4577e35ecb6d",
+  "revision": "4a773ef3e988",
   "from": 1059
 }

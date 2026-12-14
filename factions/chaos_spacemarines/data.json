@@ -1820,11 +1820,11 @@
               "cost": 0
             },
             {
-              "name": "Astartes chainblade",
+              "name": "Astartes chainsword",
               "cost": 0
             }
           ],
-          "source": 3,
+          "source": 4,
           "model": null,
           "loadout": 0,
           "heading": "",
@@ -1847,7 +1847,7 @@
               "text": "",
               "items": [
                 {
-                  "option": "Astartes chainblade",
+                  "option": "Astartes chainsword",
                   "count": 1
                 }
               ]
@@ -1954,21 +1954,6 @@
                 "s": "8",
                 "ap": "-2",
                 "d": "2",
-                "keywords": []
-              }
-            ]
-          },
-          {
-            "name": "Astartes chainblade",
-            "profiles": [
-              {
-                "name": "Astartes chainblade",
-                "range": "Melee",
-                "a": "7",
-                "skill": "2+",
-                "s": "5",
-                "ap": "-1",
-                "d": "1",
                 "keywords": []
               }
             ]
@@ -2306,11 +2291,11 @@
                 "cost": 0
               },
               {
-                "name": "Astartes chainblade",
+                "name": "Astartes chainsword",
                 "cost": 0
               }
             ],
-            "source": 3,
+            "source": 4,
             "model": null,
             "loadout": 0,
             "heading": "",
@@ -2333,7 +2318,7 @@
                 "text": "",
                 "items": [
                   {
-                    "option": "Astartes chainblade",
+                    "option": "Astartes chainsword",
                     "count": 1
                   }
                 ]
