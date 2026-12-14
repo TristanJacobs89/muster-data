@@ -423,7 +423,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 70,
+          "cost": 75,
           "label": "1 model"
         }
       ],
@@ -653,13 +653,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 70
+            "cost": 75
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 70,
+            "cost": 75,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1676,6 +1676,12 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -1759,7 +1765,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 205,
+          "cost": 190,
           "label": "1 model"
         }
       ],
@@ -1866,6 +1872,12 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -1894,13 +1906,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 205
+            "cost": 190
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 205,
+            "cost": 190,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2040,7 +2052,7 @@
           "options": [
             {
               "name": "Hades lascannon",
-              "cost": 15
+              "cost": 10
             },
             {
               "name": "Heavy reaper autocannon",
@@ -2100,7 +2112,7 @@
           "options": [
             {
               "name": "Hades lascannon",
-              "cost": 15
+              "cost": 10
             },
             {
               "name": "Heavy reaper autocannon",
@@ -2547,7 +2559,7 @@
             "options": [
               {
                 "name": "Hades lascannon",
-                "cost": 15
+                "cost": 10
               },
               {
                 "name": "Heavy reaper autocannon",
@@ -2607,7 +2619,7 @@
             "options": [
               {
                 "name": "Hades lascannon",
-                "cost": 15
+                "cost": 10
               },
               {
                 "name": "Heavy reaper autocannon",
@@ -2855,7 +2867,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 340,
+          "cost": 315,
           "label": "1 model"
         }
       ],
@@ -3037,6 +3049,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -3068,13 +3086,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 340
+            "cost": 315
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 340,
+            "cost": 315,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3121,7 +3139,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 175,
+          "cost": 155,
           "label": "1 model"
         }
       ],
@@ -3299,13 +3317,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 175
+            "cost": 155
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 175,
+            "cost": 155,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3389,7 +3407,7 @@
         },
         {
           "models": 5,
-          "cost": 95,
+          "cost": 90,
           "label": "5 models"
         }
       ],
@@ -3683,7 +3701,7 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 95
+            "cost": 90
           },
           {
             "models": 10,
@@ -3700,7 +3718,7 @@
           },
           {
             "models": 5,
-            "cost": 95,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4181,6 +4199,12 @@
             "name": "Lord of the Host",
             "text": "",
             "kind": "special",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -4798,6 +4822,12 @@
                 }
               ]
             }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -5144,7 +5174,7 @@
       "points": [
         {
           "models": 6,
-          "cost": 160,
+          "cost": 150,
           "label": "6 models"
         }
       ],
@@ -5392,13 +5422,13 @@
         "sizes": [
           {
             "models": 6,
-            "cost": 160
+            "cost": 150
           }
         ],
         "prices": [
           {
             "models": 6,
-            "cost": 160,
+            "cost": 150,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6703,7 +6733,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 100,
+          "cost": 90,
           "label": "10 models"
         }
       ],
@@ -6912,13 +6942,13 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 100
+            "cost": 90
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 100,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7049,7 +7079,7 @@
         },
         {
           "models": 6,
-          "cost": 190,
+          "cost": 180,
           "label": "6 models"
         }
       ],
@@ -7150,7 +7180,7 @@
           },
           {
             "models": 6,
-            "cost": 190
+            "cost": 180
           }
         ],
         "prices": [
@@ -7163,7 +7193,7 @@
           },
           {
             "models": 6,
-            "cost": 190,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7962,7 +7992,7 @@
   "rules": {
     "faction": "emperors_children",
     "name": "Emperor’s Children",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Thrill Seekers",
@@ -7970,6 +8000,10 @@
       },
       {
         "name": "Pact of Excess",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
