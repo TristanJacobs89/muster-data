@@ -1,5 +1,5 @@
 {
-  "schema": 57,
+  "schema": 58,
   "files": {
     "manifest.json": {
       "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -7,7 +7,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 57
+          "const": 58
         },
         "bundle": {
           "type": "string",
@@ -128,7 +128,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 57
+          "const": 58
         },
         "faction": {
           "type": "object",
@@ -5636,6 +5636,13 @@
                             "type": "string"
                           }
                         },
+                        "except": {
+                          "minItems": 1,
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
                         "keyword": {
                           "type": "string"
                         },
@@ -6406,7 +6413,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 57
+          "const": 58
         },
         "stratagems": {
           "type": "array",
@@ -6590,7 +6597,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 57
+          "const": 58
         },
         "source": {
           "type": "string"
@@ -6886,7 +6893,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 57
+          "const": 58
         },
         "source": {
           "type": "string"
@@ -7220,7 +7227,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 57
+          "const": 58
         },
         "sizes": {
           "minItems": 1,
@@ -7279,7 +7286,7 @@
       "properties": {
         "schema": {
           "type": "number",
-          "const": 57
+          "const": 58
         },
         "text": {
           "type": "object",
