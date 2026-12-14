@@ -18,7 +18,8 @@
         "Chaos",
         "Acastus",
         "Knight Asterius",
-        "Frame"
+        "Frame",
+        "Character"
       ],
       "points": [
         {
@@ -29,9 +30,11 @@
       ],
       "unit_types": [
         "Vehicle",
-        "Walker"
+        "Walker",
+        "Character"
       ],
       "epic_hero": false,
+      "no_enhancements": true,
       "loadout": [
         "Asterius volkite culverin",
         "Karacnos mortar battery",
@@ -164,6 +167,18 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "A Class of Their Own",
+            "text": "",
+            "kind": "other",
+            "timing": null
           }
         ],
         "transport": "",
@@ -177,7 +192,8 @@
           "Chaos",
           "Acastus",
           "Knight Asterius",
-          "Frame"
+          "Frame",
+          "Character"
         ],
         "factions": [
           "Chaos Knights"
@@ -253,7 +269,8 @@
         "Chaos",
         "Acastus",
         "Knight Porphyrion",
-        "Frame"
+        "Frame",
+        "Character"
       ],
       "points": [
         {
@@ -264,9 +281,11 @@
       ],
       "unit_types": [
         "Vehicle",
-        "Walker"
+        "Walker",
+        "Character"
       ],
       "epic_hero": false,
+      "no_enhancements": true,
       "loadout": [
         "Acastus ironstorm missile pod",
         "Acastus autocannon",
@@ -515,6 +534,18 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "A Class of Their Own",
+            "text": "",
+            "kind": "other",
+            "timing": null
           }
         ],
         "transport": "",
@@ -528,7 +559,8 @@
           "Chaos",
           "Acastus",
           "Knight Porphyrion",
-          "Frame"
+          "Frame",
+          "Character"
         ],
         "factions": [
           "Chaos Knights"
@@ -739,14 +771,13 @@
               {
                 "name": "Acheron flame cannon",
                 "range": "18\"",
-                "a": "2D6",
+                "a": "D6+6",
                 "skill": "-",
-                "s": "8",
-                "ap": "-1",
+                "s": "10",
+                "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Torrent",
-                  "Ignores Cover"
+                  "Torrent"
                 ]
               }
             ]
@@ -777,7 +808,7 @@
               {
                 "name": "Reaper chainfist – Sweep",
                 "range": "Melee",
-                "a": "12",
+                "a": "15",
                 "skill": "3+",
                 "s": "9",
                 "ap": "-3",
@@ -787,7 +818,7 @@
               {
                 "name": "Reaper chainfist – Strike",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-4",
@@ -840,6 +871,12 @@
             "name": "Damaged: 1-10 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -1092,6 +1129,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -1226,7 +1269,8 @@
                 "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Twin-linked"
+                  "Twin-linked",
+                  "Ignores Cover"
                 ]
               }
             ]
@@ -1239,7 +1283,7 @@
               {
                 "name": "Tempest warblade – Sweep",
                 "range": "Melee",
-                "a": "12",
+                "a": "15",
                 "skill": "3+",
                 "s": "9",
                 "ap": "-3",
@@ -1249,7 +1293,7 @@
               {
                 "name": "Tempest warblade – Strike",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-4",
@@ -1302,6 +1346,12 @@
             "name": "Damaged: 1-10 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -1506,6 +1556,12 @@
             "name": "Damaged: 1-10 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -1756,7 +1812,7 @@
               {
                 "name": "Reaper chainsword – Sweep",
                 "range": "Melee",
-                "a": "12",
+                "a": "15",
                 "skill": "3+",
                 "s": "9",
                 "ap": "-3",
@@ -1766,7 +1822,7 @@
               {
                 "name": "Reaper chainsword – Strike",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-4",
@@ -1819,6 +1875,12 @@
             "name": "Damaged: 1-9 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -2116,7 +2178,7 @@
               {
                 "name": "Reaper chainsword – Sweep",
                 "range": "Melee",
-                "a": "12",
+                "a": "15",
                 "skill": "3+",
                 "s": "9",
                 "ap": "-3",
@@ -2126,7 +2188,7 @@
               {
                 "name": "Reaper chainsword – Strike",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-4",
@@ -2179,6 +2241,12 @@
             "name": "Damaged: 1-9 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -2474,6 +2542,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -2678,7 +2752,7 @@
               {
                 "name": "Warpstrike claw – Sweep",
                 "range": "Melee",
-                "a": "8",
+                "a": "10",
                 "skill": "3+",
                 "s": "10",
                 "ap": "-2",
@@ -2688,7 +2762,7 @@
               {
                 "name": "Warpstrike claw – Strike",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "20",
                 "ap": "-3",
@@ -2703,7 +2777,7 @@
               {
                 "name": "Reaper chainsword – Sweep",
                 "range": "Melee",
-                "a": "12",
+                "a": "15",
                 "skill": "3+",
                 "s": "9",
                 "ap": "-3",
@@ -2713,7 +2787,7 @@
               {
                 "name": "Reaper chainsword – Strike",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-4",
@@ -2758,6 +2832,12 @@
             "name": "Damaged: 1-9 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -3337,7 +3417,7 @@
               {
                 "name": "Warpstrike claw – Sweep",
                 "range": "Melee",
-                "a": "8",
+                "a": "10",
                 "skill": "3+",
                 "s": "10",
                 "ap": "-2",
@@ -3347,7 +3427,7 @@
               {
                 "name": "Warpstrike claw – Strike",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "20",
                 "ap": "-3",
@@ -3362,7 +3442,7 @@
               {
                 "name": "Reaper chainsword – Sweep",
                 "range": "Melee",
-                "a": "12",
+                "a": "15",
                 "skill": "3+",
                 "s": "9",
                 "ap": "-3",
@@ -3372,7 +3452,7 @@
               {
                 "name": "Reaper chainsword – Strike",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-4",
@@ -3417,6 +3497,12 @@
             "name": "Damaged: 1-9 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -3900,6 +3986,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -4030,10 +4122,10 @@
             "profiles": [
               {
                 "name": "Terrorpulse missiles",
-                "range": "36\"",
+                "range": "18\"",
                 "a": "D6+6",
                 "skill": "3+",
-                "s": "8",
+                "s": "10",
                 "ap": "-2",
                 "d": "2",
                 "keywords": [
@@ -4051,11 +4143,10 @@
                 "a": "D6+6",
                 "skill": "-",
                 "s": "8",
-                "ap": "-1",
+                "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Torrent",
-                  "Ignores Cover"
+                  "Torrent"
                 ]
               }
             ]
@@ -4070,7 +4161,7 @@
                 "range": "Melee",
                 "a": "10",
                 "skill": "3+",
-                "s": "9",
+                "s": "10",
                 "ap": "-2",
                 "d": "2",
                 "keywords": []
@@ -4078,7 +4169,7 @@
               {
                 "name": "Fellbore – Strike",
                 "range": "Melee",
-                "a": "4",
+                "a": "5",
                 "skill": "3+",
                 "s": "14",
                 "ap": "-3",
@@ -4126,6 +4217,12 @@
             "name": "Damaged: 1‑9 WOUNDS REMAINING",
             "text": "",
             "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
             "timing": null
           }
         ],
@@ -4214,7 +4311,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 390,
+          "cost": 400,
           "label": "1 model"
         }
       ],
@@ -4386,7 +4483,7 @@
                 "range": "36\"",
                 "a": "D6+3",
                 "skill": "3+",
-                "s": "8",
+                "s": "9",
                 "ap": "-3",
                 "d": "2",
                 "keywords": [
@@ -4398,7 +4495,7 @@
                 "range": "36\"",
                 "a": "D6+3",
                 "skill": "3+",
-                "s": "9",
+                "s": "10",
                 "ap": "-4",
                 "d": "3",
                 "keywords": [
@@ -4431,14 +4528,13 @@
               {
                 "name": "Darkflame cannon",
                 "range": "18\"",
-                "a": "3D6",
+                "a": "D6+6",
                 "skill": "-",
-                "s": "8",
-                "ap": "-1",
+                "s": "10",
+                "ap": "-2",
                 "d": "2",
                 "keywords": [
-                  "Torrent",
-                  "Ignores Cover"
+                  "Torrent"
                 ]
               }
             ]
@@ -4533,6 +4629,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -4561,13 +4663,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 390
+            "cost": 400
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 390,
+            "cost": 400,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6879,7 +6981,7 @@
   "rules": {
     "faction": "chaosknights",
     "name": "Chaos Knights",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Harbingers of Dread",
@@ -6891,6 +6993,10 @@
       },
       {
         "name": "Dreadblades",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -6934,7 +7040,7 @@
           },
           {
             "name": "Blade of Celerity",
-            "points": 35,
+            "points": 25,
             "text": "",
             "targets": [
               "chaos knights"
@@ -6994,7 +7100,7 @@
           },
           {
             "name": "Blessing of the Dark Master",
-            "points": 20,
+            "points": 30,
             "text": "",
             "targets": [
               "chaos knights"
@@ -7017,9 +7123,9 @@
             "name": "Claimed for the Dark Gods",
             "cp": 1,
             "type": "Epic Deed",
-            "turn": "either",
+            "turn": "your",
             "phases": [
-              "command"
+              "movement"
             ],
             "when": "",
             "target": "",
@@ -7179,7 +7285,7 @@
           },
           {
             "name": "Blasphemous Engine",
-            "points": 35,
+            "points": 25,
             "text": "",
             "targets": [
               "chaos knights"
@@ -7518,7 +7624,7 @@
             "targets": [
               "titanic chaos knights"
             ],
-            "non_character": true,
+            "non_character": false,
             "excludes": []
           }
         ],
@@ -7920,7 +8026,7 @@
           },
           {
             "name": "Malevolent Heraldry",
-            "points": 30,
+            "points": 20,
             "text": "",
             "targets": [
               "chaos knights"
@@ -8185,7 +8291,19 @@
         "rules": [
           {
             "name": "Scenting Fear",
-            "text": ""
+            "text": "",
+            "modifiers": [
+              {
+                "who": {
+                  "with": [
+                    "War Dog"
+                  ],
+                  "units": true
+                },
+                "kind": "ability",
+                "name": "Scenting Fear"
+              }
+            ]
           }
         ],
         "enhancements": [
