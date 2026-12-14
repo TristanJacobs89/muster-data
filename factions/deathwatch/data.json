@@ -497,7 +497,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 380,
+          "cost": 400,
           "label": "10 models"
         },
         {
@@ -524,7 +524,7 @@
             },
             {
               "name": "Chainfist",
-              "cost": 0
+              "cost": 5
             },
             {
               "name": "Power Weapon",
@@ -536,7 +536,7 @@
             },
             {
               "name": "Storm Shield",
-              "cost": 5
+              "cost": 10
             },
             {
               "name": "Twin Lightning Claws",
@@ -629,7 +629,7 @@
             },
             {
               "name": "Plasma Cannon",
-              "cost": 0
+              "cost": 10
             }
           ],
           "source": 3,
@@ -797,7 +797,7 @@
                 "range": "36\"",
                 "a": "3",
                 "skill": "3+",
-                "s": "9",
+                "s": "7",
                 "ap": "-2",
                 "d": "2",
                 "keywords": [
@@ -809,7 +809,7 @@
                 "range": "36\"",
                 "a": "3",
                 "skill": "3+",
-                "s": "10",
+                "s": "8",
                 "ap": "-3",
                 "d": "3",
                 "keywords": [
@@ -978,13 +978,13 @@
           },
           {
             "models": 10,
-            "cost": 380
+            "cost": 400
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 380,
+            "cost": 400,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1039,7 +1039,7 @@
               },
               {
                 "name": "Chainfist",
-                "cost": 0
+                "cost": 5
               },
               {
                 "name": "Power Weapon",
@@ -1051,7 +1051,7 @@
               },
               {
                 "name": "Storm Shield",
-                "cost": 5
+                "cost": 10
               },
               {
                 "name": "Twin Lightning Claws",
@@ -1144,7 +1144,7 @@
               },
               {
                 "name": "Plasma Cannon",
-                "cost": 0
+                "cost": 10
               }
             ],
             "source": 3,
@@ -1654,9 +1654,7 @@
                 "s": "7",
                 "ap": "-2",
                 "d": "2",
-                "keywords": [
-                  "MELTA 2"
-                ]
+                "keywords": []
               },
               {
                 "name": "Combi-weapon – Damnatus",
@@ -1666,7 +1664,9 @@
                 "s": "9",
                 "ap": "-3",
                 "d": "D3+2",
-                "keywords": []
+                "keywords": [
+                  "MELTA 2"
+                ]
               },
               {
                 "name": "Combi-weapon – Infernus",
@@ -6114,14 +6114,14 @@
           },
           {
             "name": "Kill Team Heavy Intercessor with Jump Pack",
-            "min": 4,
-            "max": 4,
+            "min": 5,
+            "max": 5,
             "statline": "Kill Team Heavy Intercessor with Jump Pack"
           },
           {
             "name": "Kill Team Intercessor with Jump Pack",
-            "min": 5,
-            "max": 5,
+            "min": 4,
+            "max": 4,
             "statline": "Kill Team Intercessor with Jump Pack"
           }
         ],
@@ -7363,7 +7363,7 @@
   "rules": {
     "faction": "deathwatch",
     "name": "Deathwatch",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Combat Doctrines",
@@ -7620,7 +7620,7 @@
       {
         "id": "0a2a5520-e6cc-4f3f-ac87-b00addae1023",
         "name": "Stormlance Task Force",
-        "dp": 2,
+        "dp": 1,
         "dispositions": [
           "Reconnaissance"
         ],
@@ -8814,7 +8814,7 @@
         "enhancements": [
           {
             "name": "Furious Assault (Upgrade)",
-            "points": 10,
+            "points": 15,
             "text": "",
             "targets": [
               "adeptus astartes infantry"
@@ -8832,7 +8832,7 @@
           },
           {
             "name": "Imperium’s Sword",
-            "points": 20,
+            "points": 30,
             "text": "",
             "targets": [
               "adeptus astartes"

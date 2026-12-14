@@ -21,7 +21,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 75,
+          "cost": 65,
           "label": "1 model"
         }
       ],
@@ -333,13 +333,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 75
+            "cost": 65
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 75,
+            "cost": 65,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -451,7 +451,7 @@
       "points": [
         {
           "models": 4,
-          "cost": 120,
+          "cost": 110,
           "label": "4 models"
         }
       ],
@@ -691,13 +691,13 @@
         "sizes": [
           {
             "models": 4,
-            "cost": 120
+            "cost": 110
           }
         ],
         "prices": [
           {
             "models": 4,
-            "cost": 120,
+            "cost": 110,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3149,7 +3149,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 125,
+          "cost": 115,
           "label": "1 model"
         }
       ],
@@ -3362,13 +3362,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 125
+            "cost": 115
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 125,
+            "cost": 115,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3412,7 +3412,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 70,
+          "cost": 90,
           "label": "1 model"
         }
       ],
@@ -3507,7 +3507,7 @@
           "options": [
             {
               "name": "Bellicatus Missile Array",
-              "cost": 0
+              "cost": 5
             },
             {
               "name": "Orbital Comms Array",
@@ -3794,13 +3794,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 70
+            "cost": 90
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 70,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3915,7 +3915,7 @@
             "options": [
               {
                 "name": "Bellicatus Missile Array",
-                "cost": 0
+                "cost": 5
               },
               {
                 "name": "Orbital Comms Array",
@@ -4342,7 +4342,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 190,
+          "cost": 200,
           "label": "1 model"
         }
       ],
@@ -4675,13 +4675,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 190
+            "cost": 200
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 190,
+            "cost": 200,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4833,7 +4833,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 265,
+          "cost": 270,
           "label": "1 model"
         }
       ],
@@ -5123,13 +5123,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 265
+            "cost": 270
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 265,
+            "cost": 270,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5146,6 +5146,9 @@
           "Heavy Onslaught Gatling Cannon",
           "Twin Heavy Bolter"
         ],
+        "wargear_costs": {
+          "Heavy Laser Destroyer": 10
+        },
         "model_types": [
           {
             "name": "Repulsor Executioner",
@@ -5247,22 +5250,22 @@
       "points": [
         {
           "models": 10,
-          "cost": 275,
+          "cost": 260,
           "label": "10 models"
         },
         {
           "models": 9,
-          "cost": 250,
+          "cost": 235,
           "label": "9 models"
         },
         {
           "models": 5,
-          "cost": 140,
+          "cost": 130,
           "label": "5 models"
         },
         {
           "models": 4,
-          "cost": 115,
+          "cost": 105,
           "label": "4 models"
         }
       ],
@@ -5645,46 +5648,46 @@
         "sizes": [
           {
             "models": 4,
-            "cost": 115
+            "cost": 105
           },
           {
             "models": 5,
-            "cost": 140
+            "cost": 130
           },
           {
             "models": 9,
-            "cost": 250
+            "cost": 235
           },
           {
             "models": 10,
-            "cost": 275
+            "cost": 260
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 275,
+            "cost": 260,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 9,
-            "cost": 250,
+            "cost": 235,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 5,
-            "cost": 140,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 4,
-            "cost": 115,
+            "cost": 105,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5894,7 +5897,7 @@
   "rules": {
     "faction": "blacktemplar",
     "name": "Black Templars",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Combat Doctrines",
@@ -6347,7 +6350,7 @@
       {
         "id": "0a2a5520-e6cc-4f3f-ac87-b00addae1023",
         "name": "Stormlance Task Force",
-        "dp": 2,
+        "dp": 1,
         "dispositions": [
           "Reconnaissance"
         ],
@@ -7446,7 +7449,7 @@
         "enhancements": [
           {
             "name": "Furious Assault (Upgrade)",
-            "points": 10,
+            "points": 15,
             "text": "",
             "targets": [
               "adeptus astartes infantry"
@@ -7464,7 +7467,7 @@
           },
           {
             "name": "Imperium’s Sword",
-            "points": 20,
+            "points": 30,
             "text": "",
             "targets": [
               "adeptus astartes"
@@ -8502,17 +8505,45 @@
         "units": [
           {
             "faction": "deathwatch",
-            "targets": [],
+            "targets": [
+              "Kill Team",
+              "Character"
+            ],
             "excludes": []
           }
         ],
         "limit": {
-          "kind": "points",
-          "by_size": {
-            "Incursion": 500,
-            "Strike Force": 500,
-            "Onslaught": 500
-          }
+          "kind": "counts",
+          "groups": [
+            {
+              "name": "Kill Team",
+              "targets": [
+                "Deathwatch Terminator Squad",
+                "Deathwatch Veterans",
+                "Decimus Kill Team",
+                "Fortis Kill Team",
+                "Indomitor Kill Team",
+                "Spectrus Kill Team",
+                "Talonstrike Kill Team"
+              ],
+              "by_size": {
+                "Incursion": 1,
+                "Strike Force": 1,
+                "Onslaught": 1
+              }
+            },
+            {
+              "name": "Character",
+              "targets": [
+                "Character"
+              ],
+              "by_size": {
+                "Incursion": 1,
+                "Strike Force": 1,
+                "Onslaught": 1
+              }
+            }
+          ]
         },
         "warlord": false,
         "enhancements": true,

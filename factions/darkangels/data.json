@@ -1239,7 +1239,7 @@
       "points": [
         {
           "models": 10,
-          "cost": 380,
+          "cost": 400,
           "label": "10 models"
         },
         {
@@ -1293,7 +1293,7 @@
           "options": [
             {
               "name": "Chainfist",
-              "cost": 0
+              "cost": 5
             },
             {
               "name": "Power Weapon",
@@ -1339,7 +1339,7 @@
           "options": [
             {
               "name": "Chainfist",
-              "cost": 0
+              "cost": 5
             }
           ],
           "source": 4,
@@ -1702,13 +1702,13 @@
           },
           {
             "models": 10,
-            "cost": 380
+            "cost": 400
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 380,
+            "cost": 400,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -1790,7 +1790,7 @@
             "options": [
               {
                 "name": "Chainfist",
-                "cost": 0
+                "cost": 5
               },
               {
                 "name": "Power Weapon",
@@ -1836,7 +1836,7 @@
             "options": [
               {
                 "name": "Chainfist",
-                "cost": 0
+                "cost": 5
               }
             ],
             "source": 4,
@@ -2480,7 +2480,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 150,
+          "cost": 160,
           "label": "1 model"
         }
       ],
@@ -2693,20 +2693,20 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 150
+            "cost": 160
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 150,
+            "cost": 160,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
         "extra_cost": {
-          "cost": 10,
+          "cost": 15,
           "after": 2
         },
         "loadout": [
@@ -3041,7 +3041,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 415,
+          "cost": 385,
           "label": "1 model"
         }
       ],
@@ -3072,7 +3072,7 @@
           }
         ],
         "invul": {
-          "value": "3+",
+          "value": "4+",
           "condition": ""
         },
         "ranged": [
@@ -3204,12 +3204,6 @@
             }
           },
           {
-            "name": "The Watchers",
-            "text": "",
-            "kind": "other",
-            "timing": null
-          },
-          {
             "name": "Supreme Commander",
             "text": "",
             "kind": "special",
@@ -3268,13 +3262,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 415
+            "cost": 385
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 415,
+            "cost": 385,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3318,7 +3312,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 200,
+          "cost": 210,
           "label": "1 model"
         }
       ],
@@ -3524,13 +3518,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 200
+            "cost": 210
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 200,
+            "cost": 210,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -3928,7 +3922,7 @@
       "points": [
         {
           "models": 3,
-          "cost": 115,
+          "cost": 135,
           "label": "3 models"
         }
       ],
@@ -4203,13 +4197,13 @@
         "sizes": [
           {
             "models": 3,
-            "cost": 115
+            "cost": 135
           }
         ],
         "prices": [
           {
             "models": 3,
-            "cost": 115,
+            "cost": 135,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -4217,7 +4211,7 @@
         ],
         "extra_cost": {
           "cost": 20,
-          "after": 2
+          "after": 1
         },
         "loadout": [
           "Bolt Pistol",
@@ -4528,7 +4522,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 80,
+          "cost": 110,
           "label": "1 model"
         }
       ],
@@ -4706,13 +4700,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 80
+            "cost": 110
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 80,
+            "cost": 110,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5033,7 +5027,7 @@
   "rules": {
     "faction": "darkangels",
     "name": "Dark Angels",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Combat Doctrines",
@@ -5116,6 +5110,9 @@
               "Repulsor",
               "Repulsor Executioner",
               "Dreadnought"
+            ],
+            "except": [
+              "Deathwatch Terminator Squad"
             ],
             "keyword": "Deathwing"
           },
@@ -5283,6 +5280,9 @@
               "Repulsor Executioner",
               "Dreadnought"
             ],
+            "except": [
+              "Deathwatch Terminator Squad"
+            ],
             "keyword": "Deathwing"
           },
           {
@@ -5434,7 +5434,9 @@
         "dispositions": [
           "Reconnaissance"
         ],
-        "unique": [],
+        "unique": [
+          "Ironstorm"
+        ],
         "rules": [
           {
             "name": "Black-winged Vigilance",
@@ -5502,6 +5504,9 @@
               "Repulsor",
               "Repulsor Executioner",
               "Dreadnought"
+            ],
+            "except": [
+              "Deathwatch Terminator Squad"
             ],
             "keyword": "Deathwing"
           },
@@ -5652,6 +5657,9 @@
               "Repulsor",
               "Repulsor Executioner",
               "Dreadnought"
+            ],
+            "except": [
+              "Deathwatch Terminator Squad"
             ],
             "keyword": "Deathwing"
           },
@@ -5845,6 +5853,9 @@
               "Repulsor",
               "Repulsor Executioner",
               "Dreadnought"
+            ],
+            "except": [
+              "Deathwatch Terminator Squad"
             ],
             "keyword": "Deathwing"
           },
@@ -6054,6 +6065,9 @@
               "Repulsor Executioner",
               "Dreadnought"
             ],
+            "except": [
+              "Deathwatch Terminator Squad"
+            ],
             "keyword": "Deathwing"
           },
           {
@@ -6186,6 +6200,9 @@
               "Repulsor",
               "Repulsor Executioner",
               "Dreadnought"
+            ],
+            "except": [
+              "Deathwatch Terminator Squad"
             ],
             "keyword": "Deathwing"
           },
@@ -6327,6 +6344,9 @@
               "Repulsor",
               "Repulsor Executioner",
               "Dreadnought"
+            ],
+            "except": [
+              "Deathwatch Terminator Squad"
             ],
             "keyword": "Deathwing"
           },
@@ -6499,6 +6519,9 @@
               "Repulsor Executioner",
               "Dreadnought"
             ],
+            "except": [
+              "Deathwatch Terminator Squad"
+            ],
             "keyword": "Deathwing"
           },
           {
@@ -6639,6 +6662,9 @@
               "Repulsor Executioner",
               "Dreadnought"
             ],
+            "except": [
+              "Deathwatch Terminator Squad"
+            ],
             "keyword": "Deathwing"
           },
           {
@@ -6771,6 +6797,9 @@
               "Repulsor Executioner",
               "Dreadnought"
             ],
+            "except": [
+              "Deathwatch Terminator Squad"
+            ],
             "keyword": "Deathwing"
           },
           {
@@ -6899,6 +6928,9 @@
               "Repulsor",
               "Repulsor Executioner",
               "Dreadnought"
+            ],
+            "except": [
+              "Deathwatch Terminator Squad"
             ],
             "keyword": "Deathwing"
           },
@@ -7064,6 +7096,9 @@
               "Repulsor Executioner",
               "Dreadnought"
             ],
+            "except": [
+              "Deathwatch Terminator Squad"
+            ],
             "keyword": "Deathwing"
           },
           {
@@ -7161,7 +7196,7 @@
         "enhancements": [
           {
             "name": "Furious Assault (Upgrade)",
-            "points": 10,
+            "points": 15,
             "text": "",
             "targets": [
               "adeptus astartes infantry"
@@ -7179,7 +7214,7 @@
           },
           {
             "name": "Imperium’s Sword",
-            "points": 20,
+            "points": 30,
             "text": "",
             "targets": [
               "adeptus astartes"
@@ -7216,6 +7251,9 @@
               "Repulsor",
               "Repulsor Executioner",
               "Dreadnought"
+            ],
+            "except": [
+              "Deathwatch Terminator Squad"
             ],
             "keyword": "Deathwing"
           },
@@ -7348,6 +7386,9 @@
               "Repulsor",
               "Repulsor Executioner",
               "Dreadnought"
+            ],
+            "except": [
+              "Deathwatch Terminator Squad"
             ],
             "keyword": "Deathwing"
           },
@@ -7507,6 +7548,9 @@
               "Repulsor Executioner",
               "Dreadnought"
             ],
+            "except": [
+              "Deathwatch Terminator Squad"
+            ],
             "keyword": "Deathwing"
           },
           {
@@ -7649,6 +7693,9 @@
               "Repulsor Executioner",
               "Dreadnought"
             ],
+            "except": [
+              "Deathwatch Terminator Squad"
+            ],
             "keyword": "Deathwing"
           },
           {
@@ -7778,6 +7825,9 @@
               "Repulsor",
               "Repulsor Executioner",
               "Dreadnought"
+            ],
+            "except": [
+              "Deathwatch Terminator Squad"
             ],
             "keyword": "Deathwing"
           },
@@ -7928,6 +7978,9 @@
               "Repulsor",
               "Repulsor Executioner",
               "Dreadnought"
+            ],
+            "except": [
+              "Deathwatch Terminator Squad"
             ],
             "keyword": "Deathwing"
           },
@@ -8116,17 +8169,45 @@
         "units": [
           {
             "faction": "deathwatch",
-            "targets": [],
+            "targets": [
+              "Kill Team",
+              "Character"
+            ],
             "excludes": []
           }
         ],
         "limit": {
-          "kind": "points",
-          "by_size": {
-            "Incursion": 500,
-            "Strike Force": 500,
-            "Onslaught": 500
-          }
+          "kind": "counts",
+          "groups": [
+            {
+              "name": "Kill Team",
+              "targets": [
+                "Deathwatch Terminator Squad",
+                "Deathwatch Veterans",
+                "Decimus Kill Team",
+                "Fortis Kill Team",
+                "Indomitor Kill Team",
+                "Spectrus Kill Team",
+                "Talonstrike Kill Team"
+              ],
+              "by_size": {
+                "Incursion": 1,
+                "Strike Force": 1,
+                "Onslaught": 1
+              }
+            },
+            {
+              "name": "Character",
+              "targets": [
+                "Character"
+              ],
+              "by_size": {
+                "Incursion": 1,
+                "Strike Force": 1,
+                "Onslaught": 1
+              }
+            }
+          ]
         },
         "warlord": false,
         "enhancements": true,

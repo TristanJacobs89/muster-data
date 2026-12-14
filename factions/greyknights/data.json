@@ -602,7 +602,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 70,
+          "cost": 60,
           "label": "1 model"
         }
       ],
@@ -762,13 +762,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 70
+            "cost": 60
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 70,
+            "cost": 60,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -813,7 +813,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 95,
+          "cost": 85,
           "label": "1 model"
         }
       ],
@@ -1049,13 +1049,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 95
+            "cost": 85
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 95,
+            "cost": 85,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -2222,6 +2222,12 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -2520,15 +2526,6 @@
             "timing": null
           },
           {
-            "name": "Warrior Strategist",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": "round",
-              "when": []
-            }
-          },
-          {
             "name": "Might of Titan",
             "text": "",
             "kind": "other",
@@ -2540,6 +2537,21 @@
                   "phase": "fight"
                 }
               ]
+            }
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
             }
           }
         ],
@@ -3127,19 +3139,25 @@
             "timing": null
           },
           {
-            "name": "Warrior Strategist",
+            "name": "Damaged: 1-4 WOUNDS REMAINING",
+            "text": "",
+            "kind": "damaged",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
               "once_per": "round",
               "when": []
             }
-          },
-          {
-            "name": "Damaged: 1-4 WOUNDS REMAINING",
-            "text": "",
-            "kind": "damaged",
-            "timing": null
           }
         ],
         "transport": "",
@@ -3399,7 +3417,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 130,
+          "cost": 120,
           "label": "1 model"
         }
       ],
@@ -3527,6 +3545,12 @@
             "text": "",
             "kind": "other",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -3573,13 +3597,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 130
+            "cost": 120
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 130,
+            "cost": 120,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -5734,7 +5758,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 205,
+          "cost": 195,
           "label": "1 model"
         }
       ],
@@ -6049,13 +6073,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 205
+            "cost": 195
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 205,
+            "cost": 195,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -6209,12 +6233,12 @@
       "points": [
         {
           "models": 10,
-          "cost": 490,
+          "cost": 460,
           "label": "10 models"
         },
         {
           "models": 8,
-          "cost": 385,
+          "cost": 370,
           "label": "8 models"
         },
         {
@@ -6620,24 +6644,24 @@
           },
           {
             "models": 8,
-            "cost": 385
+            "cost": 370
           },
           {
             "models": 10,
-            "cost": 490
+            "cost": 460
           }
         ],
         "prices": [
           {
             "models": 10,
-            "cost": 490,
+            "cost": 460,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 8,
-            "cost": 385,
+            "cost": 370,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7752,7 +7776,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 75,
+          "cost": 80,
           "label": "1 model"
         }
       ],
@@ -8013,13 +8037,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 75
+            "cost": 80
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 75,
+            "cost": 80,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -8165,7 +8189,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 70,
+          "cost": 75,
           "label": "1 model"
         }
       ],
@@ -8356,13 +8380,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 70
+            "cost": 75
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 70,
+            "cost": 75,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -12578,7 +12602,8 @@
           "Transport",
           "Dedicated Transport",
           "Imperium",
-          "Relic Razorback"
+          "Relic Razorback",
+          "Frame"
         ],
         "factions": [
           "Grey Knights"
@@ -12770,10 +12795,14 @@
   "rules": {
     "faction": "greyknights",
     "name": "Grey Knights",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Gate of Infinity",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
