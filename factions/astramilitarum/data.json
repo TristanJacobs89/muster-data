@@ -4085,6 +4085,12 @@
             "text": "",
             "kind": "special",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -6575,12 +6581,12 @@
       "points": [
         {
           "models": 20,
-          "cost": 145,
+          "cost": 130,
           "label": "20 models"
         },
         {
           "models": 10,
-          "cost": 70,
+          "cost": 65,
           "label": "10 models"
         }
       ],
@@ -7125,24 +7131,24 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 70
+            "cost": 65
           },
           {
             "models": 20,
-            "cost": 145
+            "cost": 130
           }
         ],
         "prices": [
           {
             "models": 20,
-            "cost": 145,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 10,
-            "cost": 70,
+            "cost": 65,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -7154,14 +7160,14 @@
               "Shock Trooper Sergeant": 1,
               "Shock Troopers": 9
             },
-            "cost": 70
+            "cost": 65
           },
           {
             "models": {
               "Shock Trooper Sergeant": 2,
               "Shock Troopers": 18
             },
-            "cost": 145
+            "cost": 130
           }
         ],
         "loadout": [
@@ -9065,12 +9071,12 @@
       "points": [
         {
           "models": 20,
-          "cost": 135,
+          "cost": 120,
           "label": "20 models"
         },
         {
           "models": 10,
-          "cost": 70,
+          "cost": 65,
           "label": "10 models"
         }
       ],
@@ -9301,24 +9307,24 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 70
+            "cost": 65
           },
           {
             "models": 20,
-            "cost": 135
+            "cost": 120
           }
         ],
         "prices": [
           {
             "models": 20,
-            "cost": 135,
+            "cost": 120,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 10,
-            "cost": 70,
+            "cost": 65,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -9330,14 +9336,14 @@
               "Jungle Fighter Sergeant": 1,
               "Jungle Fighters": 9
             },
-            "cost": 70
+            "cost": 65
           },
           {
             "models": {
               "Jungle Fighter Sergeant": 2,
               "Jungle Fighters": 18
             },
-            "cost": 135
+            "cost": 120
           }
         ],
         "loadout": [
@@ -10663,7 +10669,8 @@
         "Imperium",
         "Officer",
         "Commissar Graves",
-        "Frame"
+        "Frame",
+        "Commissar"
       ],
       "points": [
         {
@@ -10844,6 +10851,26 @@
             "text": "",
             "kind": "special",
             "timing": null
+          },
+          {
+            "name": "Rush Them!",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": null,
+              "when": [
+                {
+                  "turn": "your",
+                  "phase": "movement"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Vox-net",
+            "text": "",
+            "kind": "other",
+            "timing": null
           }
         ],
         "transport": "",
@@ -10857,7 +10884,8 @@
           "Imperium",
           "Officer",
           "Commissar Graves",
-          "Frame"
+          "Frame",
+          "Commissar"
         ],
         "factions": [
           "Astra Militarum"
@@ -10930,7 +10958,8 @@
         "Epic Hero",
         "Imperium",
         "Commissar Graves on Foot",
-        "Officer"
+        "Officer",
+        "Commissar"
       ],
       "points": [
         {
@@ -11052,6 +11081,20 @@
             "text": "",
             "kind": "special",
             "timing": null
+          },
+          {
+            "name": "Rush Them!",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": null,
+              "when": [
+                {
+                  "turn": "your",
+                  "phase": "movement"
+                }
+              ]
+            }
           }
         ],
         "transport": "",
@@ -11063,7 +11106,8 @@
           "Epic Hero",
           "Imperium",
           "Commissar Graves on Foot",
-          "Officer"
+          "Officer",
+          "Commissar"
         ],
         "factions": [
           "Astra Militarum"
@@ -11183,12 +11227,13 @@
         "Epic Hero",
         "Imperium",
         "Officer",
-        "Commissar Yarrick"
+        "Commissar Yarrick",
+        "Commissar"
       ],
       "points": [
         {
           "models": 1,
-          "cost": 110,
+          "cost": 130,
           "label": "1 model"
         }
       ],
@@ -11329,29 +11374,21 @@
             "timing": null
           },
           {
-            "name": "Hero of Hades Hive",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": null,
-              "when": [
-                {
-                  "turn": "your",
-                  "phase": "command"
-                }
-              ]
-            }
-          },
-          {
             "name": "Orders",
             "text": "",
             "kind": "special",
             "timing": null
           },
           {
-            "name": "Hero of Hades Hive: Counterstrategist",
+            "name": "Strategic Commander",
             "text": "",
-            "kind": "primarch",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Counterstrategist",
+            "text": "",
+            "kind": "other",
             "timing": {
               "once_per": null,
               "when": [
@@ -11363,15 +11400,18 @@
             }
           },
           {
-            "name": "Hero of Hades Hive: Decisive Command",
+            "name": "Decisive Command (Once per battle round, per army)",
             "text": "",
-            "kind": "primarch",
-            "timing": null
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
+            }
           },
           {
-            "name": "Hero of Hades Hive: Inspiring Hero (Aura)",
+            "name": "Inspiring Hero (Aura)",
             "text": "",
-            "kind": "primarch",
+            "kind": "other",
             "timing": null
           }
         ],
@@ -11384,7 +11424,8 @@
           "Epic Hero",
           "Imperium",
           "Officer",
-          "Commissar Yarrick"
+          "Commissar Yarrick",
+          "Commissar"
         ],
         "factions": [
           "Astra Militarum"
@@ -11458,13 +11499,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 110
+            "cost": 130
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 110,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -11644,12 +11685,12 @@
       "points": [
         {
           "models": 20,
-          "cost": 135,
+          "cost": 130,
           "label": "20 models"
         },
         {
           "models": 10,
-          "cost": 70,
+          "cost": 65,
           "label": "10 models"
         }
       ],
@@ -12385,24 +12426,24 @@
         "sizes": [
           {
             "models": 10,
-            "cost": 70
+            "cost": 65
           },
           {
             "models": 20,
-            "cost": 135
+            "cost": 130
           }
         ],
         "prices": [
           {
             "models": 20,
-            "cost": 135,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
           },
           {
             "models": 10,
-            "cost": 70,
+            "cost": 65,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -12414,14 +12455,14 @@
               "Death Korps Watchmaster": 1,
               "Death Korps Troopers": 9
             },
-            "cost": 70
+            "cost": 65
           },
           {
             "models": {
               "Death Korps Watchmaster": 2,
               "Death Korps Troopers": 18
             },
-            "cost": 135
+            "cost": 130
           }
         ],
         "loadout": [
@@ -15054,7 +15095,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 115,
+          "cost": 105,
           "label": "1 model"
         }
       ],
@@ -15403,13 +15444,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 115
+            "cost": 105
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 115,
+            "cost": 105,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -15584,7 +15625,7 @@
       "points": [
         {
           "models": 2,
-          "cost": 140,
+          "cost": 130,
           "label": "2 models"
         },
         {
@@ -15888,13 +15929,13 @@
           },
           {
             "models": 2,
-            "cost": 140
+            "cost": 130
           }
         ],
         "prices": [
           {
             "models": 2,
-            "cost": 140,
+            "cost": 130,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -20252,7 +20293,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 195,
+          "cost": 180,
           "label": "1 model"
         }
       ],
@@ -20916,6 +20957,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -20945,13 +20992,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 195
+            "cost": 180
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 195,
+            "cost": 180,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -25660,6 +25707,12 @@
             "text": "",
             "kind": "special",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -25853,20 +25906,6 @@
             "timing": null
           },
           {
-            "name": "The Lord Solar",
-            "text": "",
-            "kind": "other",
-            "timing": {
-              "once_per": null,
-              "when": [
-                {
-                  "turn": "your",
-                  "phase": "command"
-                }
-              ]
-            }
-          },
-          {
             "name": "The Collegiate Astrolex",
             "text": "",
             "kind": "other",
@@ -25883,6 +25922,21 @@
             "text": "",
             "kind": "special",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "text": "",
+            "kind": "other",
+            "timing": {
+              "once_per": "round",
+              "when": []
+            }
           }
         ],
         "transport": "",
@@ -26392,7 +26446,7 @@
       "points": [
         {
           "models": 5,
-          "cost": 85,
+          "cost": 90,
           "label": "5 models"
         }
       ],
@@ -27053,20 +27107,20 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 85
+            "cost": 90
           }
         ],
         "prices": [
           {
             "models": 5,
-            "cost": 85,
+            "cost": 90,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
         "extra_cost": {
-          "cost": 10,
+          "cost": 20,
           "after": 2
         },
         "loadout": [
@@ -29251,7 +29305,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 260,
+          "cost": 245,
           "label": "1 model"
         }
       ],
@@ -29662,13 +29716,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 260
+            "cost": 245
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 260,
+            "cost": 245,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -29886,7 +29940,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 290,
+          "cost": 275,
           "label": "1 model"
         }
       ],
@@ -30286,6 +30340,12 @@
             "text": "",
             "kind": "damaged",
             "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
           }
         ],
         "transport": "",
@@ -30315,13 +30375,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 290
+            "cost": 275
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 290,
+            "cost": 275,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -34616,7 +34676,7 @@
         },
         {
           "models": 5,
-          "cost": 75,
+          "cost": 70,
           "label": "5 models"
         }
       ],
@@ -35172,7 +35232,7 @@
         "sizes": [
           {
             "models": 5,
-            "cost": 75
+            "cost": 70
           },
           {
             "models": 10,
@@ -35189,16 +35249,12 @@
           },
           {
             "models": 5,
-            "cost": 75,
+            "cost": 70,
             "keyword": null,
             "faction": null,
             "detachment": null
           }
         ],
-        "extra_cost": {
-          "cost": 10,
-          "after": 2
-        },
         "loadout": [
           "Hot-shot laspistol",
           "Chainsword",
@@ -35474,7 +35530,7 @@
       "points": [
         {
           "models": 1,
-          "cost": 85,
+          "cost": 70,
           "label": "1 model"
         }
       ],
@@ -35563,19 +35619,25 @@
             "timing": null
           },
           {
-            "name": "Tactical Genius",
+            "name": "Orders",
+            "text": "",
+            "kind": "special",
+            "timing": null
+          },
+          {
+            "name": "Strategic Commander",
+            "text": "",
+            "kind": "faction",
+            "timing": null
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
             "text": "",
             "kind": "other",
             "timing": {
               "once_per": "round",
               "when": []
             }
-          },
-          {
-            "name": "Orders",
-            "text": "",
-            "kind": "special",
-            "timing": null
           }
         ],
         "transport": "",
@@ -35621,13 +35683,13 @@
         "sizes": [
           {
             "models": 1,
-            "cost": 85
+            "cost": 70
           }
         ],
         "prices": [
           {
             "models": 1,
-            "cost": 85,
+            "cost": 70,
             "keyword": null,
             "faction": null,
             "detachment": null
@@ -44433,7 +44495,6 @@
         "Regiment",
         "Vehicle",
         "Walker",
-        "Frame",
         "Imperium",
         "Squadron"
       ],
@@ -44511,7 +44572,6 @@
           "Regiment",
           "Vehicle",
           "Walker",
-          "Frame",
           "Imperium",
           "Squadron"
         ],
@@ -58270,10 +58330,14 @@
   "rules": {
     "faction": "astramilitarum",
     "name": "Astra Militarum",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Voice of Command",
+        "text": ""
+      },
+      {
+        "name": "Strategic Commander",
         "text": ""
       }
     ],
@@ -58498,19 +58562,7 @@
         "rules": [
           {
             "name": "Masters of Camouflage",
-            "text": "",
-            "modifiers": [
-              {
-                "who": {
-                  "with": [
-                    "Astra Militarum"
-                  ]
-                },
-                "except": "Titanic",
-                "kind": "ability",
-                "name": "Stealth"
-              }
-            ]
+            "text": ""
           }
         ],
         "enhancements": [
@@ -59312,6 +59364,17 @@
                 },
                 "kind": "keyword",
                 "keyword": "Abhuman"
+              },
+              {
+                "who": {
+                  "with": [
+                    "Commissar",
+                    "Ratlings"
+                  ],
+                  "units": true
+                },
+                "kind": "ability",
+                "name": "Enemy Position Identified"
               }
             ]
           }
@@ -59468,6 +59531,17 @@
                 },
                 "kind": "ability",
                 "name": "Signal Flares"
+              },
+              {
+                "who": {
+                  "with": [
+                    "Scout Sentinels",
+                    "Astra Militarum+Infantry+Smoke"
+                  ],
+                  "units": true
+                },
+                "kind": "ability",
+                "name": "Enemy Position Identified"
               }
             ]
           }
@@ -59576,8 +59650,8 @@
         "name": "Grizzled Company",
         "dp": 3,
         "dispositions": [
-          "Priority Assets",
-          "Purge the Foe"
+          "Purge the Foe",
+          "Take and Hold"
         ],
         "unique": [
           "Abhuman"
@@ -59791,7 +59865,19 @@
         "rules": [
           {
             "name": "Fire Zone Purge",
-            "text": ""
+            "text": "",
+            "modifiers": [
+              {
+                "who": {
+                  "with": [
+                    "Militarum Tempestus Command Squad"
+                  ],
+                  "units": true
+                },
+                "kind": "ability",
+                "name": "Enemy Position Identified"
+              }
+            ]
           }
         ],
         "enhancements": [
