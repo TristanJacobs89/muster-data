@@ -521,7 +521,7 @@
   "rules": {
     "faction": "whitescars",
     "name": "White Scars",
-    "data_version": "2026-11-12 23:45:38",
+    "data_version": "2026-12-12 23:11:07",
     "army_rules": [
       {
         "name": "Combat Doctrines",
@@ -2124,7 +2124,7 @@
         "enhancements": [
           {
             "name": "Furious Assault (Upgrade)",
-            "points": 10,
+            "points": 15,
             "text": "",
             "targets": [
               "adeptus astartes infantry"
@@ -2142,7 +2142,7 @@
           },
           {
             "name": "Imperium’s Sword",
-            "points": 20,
+            "points": 30,
             "text": "",
             "targets": [
               "adeptus astartes"
@@ -2935,17 +2935,45 @@
         "units": [
           {
             "faction": "deathwatch",
-            "targets": [],
+            "targets": [
+              "Kill Team",
+              "Character"
+            ],
             "excludes": []
           }
         ],
         "limit": {
-          "kind": "points",
-          "by_size": {
-            "Incursion": 500,
-            "Strike Force": 500,
-            "Onslaught": 500
-          }
+          "kind": "counts",
+          "groups": [
+            {
+              "name": "Kill Team",
+              "targets": [
+                "Deathwatch Terminator Squad",
+                "Deathwatch Veterans",
+                "Decimus Kill Team",
+                "Fortis Kill Team",
+                "Indomitor Kill Team",
+                "Spectrus Kill Team",
+                "Talonstrike Kill Team"
+              ],
+              "by_size": {
+                "Incursion": 1,
+                "Strike Force": 1,
+                "Onslaught": 1
+              }
+            },
+            {
+              "name": "Character",
+              "targets": [
+                "Character"
+              ],
+              "by_size": {
+                "Incursion": 1,
+                "Strike Force": 1,
+                "Onslaught": 1
+              }
+            }
+          ]
         },
         "warlord": false,
         "enhancements": true,
