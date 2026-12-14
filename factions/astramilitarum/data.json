@@ -44495,6 +44495,7 @@
         "Regiment",
         "Vehicle",
         "Walker",
+        "Frame",
         "Imperium",
         "Squadron"
       ],
@@ -44572,6 +44573,7 @@
           "Regiment",
           "Vehicle",
           "Walker",
+          "Frame",
           "Imperium",
           "Squadron"
         ],
