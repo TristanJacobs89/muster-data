@@ -158,8 +158,7 @@
                 "ap": "-1",
                 "d": "1",
                 "keywords": [
-                  "TWIN-LINKED",
-                  "CLOSE-QUARTERS"
+                  "TWIN-LINKED"
                 ]
               }
             ]
@@ -5769,7 +5768,7 @@
           }
         ],
         "transport": "",
-        "base_size": "50mm",
+        "base_size": "40mm",
         "imperial_armour": false,
         "keywords": [
           "Captain",
@@ -8943,7 +8942,8 @@
                 "d": "1",
                 "keywords": [
                   "TWIN-LINKED",
-                  "RAPID FIRE 2"
+                  "RAPID FIRE 2",
+                  "ASSAULT"
                 ]
               }
             ]
@@ -18856,7 +18856,7 @@
                 "skill": "3+",
                 "s": "10",
                 "ap": "-3",
-                "d": "D3+3",
+                "d": "D3+2",
                 "keywords": [
                   "MELTA 3"
                 ]
@@ -23447,7 +23447,7 @@
                 "name": "Twin Bolt Rifle",
                 "range": "24\"",
                 "a": "2",
-                "skill": "2+",
+                "skill": "3+",
                 "s": "5",
                 "ap": "-1",
                 "d": "1",

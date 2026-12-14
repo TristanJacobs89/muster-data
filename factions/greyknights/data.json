@@ -10038,7 +10038,7 @@
                 "range": "Melee",
                 "a": "3",
                 "skill": "3+",
-                "s": "5",
+                "s": "4",
                 "ap": "0",
                 "d": "1",
                 "keywords": []
@@ -12260,8 +12260,7 @@
         "Transport",
         "Dedicated Transport",
         "Imperium",
-        "Relic Razorback",
-        "Frame"
+        "Relic Razorback"
       ],
       "points": [
         {

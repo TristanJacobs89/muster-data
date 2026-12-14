@@ -3072,7 +3072,7 @@
           }
         ],
         "invul": {
-          "value": "3+",
+          "value": "4+",
           "condition": ""
         },
         "ranged": [
@@ -5434,7 +5434,9 @@
         "dispositions": [
           "Reconnaissance"
         ],
-        "unique": [],
+        "unique": [
+          "Ironstorm"
+        ],
         "rules": [
           {
             "name": "Black-winged Vigilance",

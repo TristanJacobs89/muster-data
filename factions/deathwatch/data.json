@@ -797,7 +797,7 @@
                 "range": "36\"",
                 "a": "3",
                 "skill": "3+",
-                "s": "9",
+                "s": "7",
                 "ap": "-2",
                 "d": "2",
                 "keywords": [
@@ -809,7 +809,7 @@
                 "range": "36\"",
                 "a": "3",
                 "skill": "3+",
-                "s": "10",
+                "s": "8",
                 "ap": "-3",
                 "d": "3",
                 "keywords": [
@@ -1654,9 +1654,7 @@
                 "s": "7",
                 "ap": "-2",
                 "d": "2",
-                "keywords": [
-                  "MELTA 2"
-                ]
+                "keywords": []
               },
               {
                 "name": "Combi-weapon – Damnatus",
@@ -1666,7 +1664,9 @@
                 "s": "9",
                 "ap": "-3",
                 "d": "D3+2",
-                "keywords": []
+                "keywords": [
+                  "MELTA 2"
+                ]
               },
               {
                 "name": "Combi-weapon – Infernus",
@@ -6114,14 +6114,14 @@
           },
           {
             "name": "Kill Team Heavy Intercessor with Jump Pack",
-            "min": 4,
-            "max": 4,
+            "min": 5,
+            "max": 5,
             "statline": "Kill Team Heavy Intercessor with Jump Pack"
           },
           {
             "name": "Kill Team Intercessor with Jump Pack",
-            "min": 5,
-            "max": 5,
+            "min": 4,
+            "max": 4,
             "statline": "Kill Team Intercessor with Jump Pack"
           }
         ],
