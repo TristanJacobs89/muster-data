@@ -7785,6 +7785,19 @@
                   "min": 3,
                   "max": 3
                 }
+              },
+              {
+                "who": {
+                  "with": [
+                    "War Dog"
+                  ]
+                },
+                "kind": "ability",
+                "name": "Strategic Commander",
+                "pick": {
+                  "min": 3,
+                  "max": 3
+                }
               }
             ]
           }
