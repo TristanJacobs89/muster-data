@@ -1,8 +1,8 @@
 {
-  "data_version": 1060,
-  "schema": 58,
+  "data_version": 1061,
+  "schema": 59,
   "sha": "01a9e1fe37546aacfde91392cf9d0a1c8249fe7b",
-  "date": "2026-12-14",
+  "date": "2026-12-20",
   "factions": [
     {
       "key": "adeptasororitas",
@@ -214,5 +214,5 @@
     "updated": "2026-12-12 23:11:07",
     "sha": "01a9e1fe37546aacfde91392cf9d0a1c8249fe7b"
   },
-  "bundle": "1060-da5d186faef5"
+  "bundle": "1061-9ff279a26486"
 }
