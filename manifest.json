@@ -1,11 +1,11 @@
 {
-  "dataVersion": 1061,
-  "date": "2026-12-20",
+  "dataVersion": 1062,
+  "date": "2026-12-21",
   "changes": {
     "changed": [],
     "new": [],
     "gone": []
   },
   "revision": "f772e5a1347d",
-  "from": 1060
+  "from": 1061
 }
